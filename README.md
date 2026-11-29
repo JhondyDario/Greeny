@@ -42,9 +42,10 @@ Play your games as usual and Greeny lets you know **the moment you earn an achie
 ## In action
 
 <p align="center">
-<img src="docs/img/wonder_achievement.gif" alt="An achievement unlocking in Super Mario Bros. Wonder" width="32%">
-<img src="docs/img/sm64_port_achievement.gif" alt="An achievement unlocking in the Super Mario 64 port" width="32%">
-<img src="docs/img/jamboree_achievement.gif" alt="An achievement unlocking in Super Mario Party Jamboree" width="32%">
+<img src="docs/img/wonder_achievement.gif" alt="An achievement unlocking in Super Mario Bros. Wonder" width="49%">
+<img src="docs/img/smash_achievement.gif" alt="An achievement unlocking in Super Smash Bros. Ultimate" width="49%">
+<img src="docs/img/jamboree_achievement.gif" alt="An achievement unlocking in Super Mario Party Jamboree" width="49%">
+<img src="docs/img/sm64_port_achievement.gif" alt="An achievement unlocking in the Super Mario 64 port" width="49%">
 </p>
 
 ## Screenshots
@@ -231,11 +232,24 @@ GitHub and want achievements in it, open an issue and we'll help you set it up.
     <td width="50%"><img src="docs/img/sm64_achievements_on.jpg" alt="Achievements on when the Super Mario 64 port starts"><br><sub><b>Super Mario 64 (sm64ex)</b> – the first port with Greeny: 46 achievements.</sub></td>
     <td width="50%"><img src="docs/img/app_my_games_sm64.jpg" alt="The Super Mario 64 port next to Switch games in the Greeny app"><br><sub><b>Right next to your games</b> – ports show in the app with their own tab.</sub></td>
   </tr>
+  <tr>
+    <td width="50%"><img src="docs/img/port_cavestory_en.jpg" alt="Achievement unlocked in the Cave Story port"><br><sub><b>Cave Story</b> – 31 achievements, ready to play: no building needed.</sub></td>
+    <td width="50%"><img src="docs/img/port_super_metroid_en.jpg" alt="Achievement unlocked in the Super Metroid port"><br><sub><b>Super Metroid</b> – 33 achievements: bosses, items and 100%.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/img/port_zelda3_en.jpg" alt="Achievement unlocked in the Zelda: A Link to the Past port"><br><sub><b>Zelda: A Link to the Past</b> – 31 achievements: pendants, crystals, swords and Ganon.</sub></td>
+    <td width="50%"><sub><b>Coming next</b> – Ocarina of Time (Ship of Harkinian), Star Fox 64 (Starship), Perfect Dark and Sonic Mania.</sub></td>
+  </tr>
 </table>
 
-Play it: **[JhondyDario/greeny-sm64](https://github.com/JhondyDario/greeny-sm64)** has the source and a
-[one-click builder for Windows](https://github.com/JhondyDario/greeny-sm64/releases/latest) that uses your own
-copy of the game. Ports show with a **Port** tag and don't add points to the global ranking.
+Play them:
+
+- **[JhondyDario/greeny-ports](https://github.com/JhondyDario/greeny-ports)** – Cave Story, Super Metroid and Zelda: A Link to the Past.
+  Cave Story is ready to play, Super Metroid just needs your own ROM, and a one-click builder for Windows covers the rest.
+- **[JhondyDario/greeny-sm64](https://github.com/JhondyDario/greeny-sm64)** – Super Mario 64, with its
+  [one-click builder](https://github.com/JhondyDario/greeny-sm64/releases/latest).
+
+Ports of commercial games use **your own** copy of the game (Cave Story is freeware). Ports show with a **Port** tag and don't add points to the global ranking.
 
 ## License
 
