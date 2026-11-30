@@ -1075,3 +1075,14 @@ a.card:hover .marquee > span, a.card:focus-visible .marquee > span { animation: 
 .ct-state { position: absolute; inset: 0 0 auto 0; aspect-ratio: 1; display: none; place-items: center; border-radius: 12px; background: rgba(0, 0, 0, .55); color: #fff; font-weight: 700; }
 .ct.busy .ct-state { display: grid; }
 @media (max-width: 600px) { .cover-grid { grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 10px; } }
+
+/* Filtros de logros: progreso y dificultad, uno debajo del otro */
+.ach-filters { margin: 14px 0 18px; display: grid; gap: 8px; }
+.ach-filters .status-filter { margin: 0; }
+.tier-tab::before { content: ""; width: 12px; height: 12px; border-radius: 50%; flex: none; background: var(--tier-dot); }
+.tier-tab.tier-bronce { --tier-dot: radial-gradient(circle at 35% 30%, #f6c08f, #b56a2c 70%); --tier-ink: #f2b483; --tier-bg: rgba(205, 127, 50, .16); --tier-line: rgba(224, 146, 80, .6); }
+.tier-tab.tier-plata { --tier-dot: radial-gradient(circle at 35% 30%, #ffffff, #9aa5b1 70%); --tier-ink: #dde5ec; --tier-bg: rgba(210, 220, 230, .12); --tier-line: rgba(210, 220, 230, .55); }
+.tier-tab.tier-oro { --tier-dot: radial-gradient(circle at 35% 30%, #fff3a8, #d9a400 70%); --tier-ink: #ffd84d; --tier-bg: rgba(247, 201, 30, .14); --tier-line: rgba(247, 201, 30, .6); }
+.status-filter .tier-tab.on { background: var(--tier-bg); color: var(--tier-ink); box-shadow: inset 0 0 0 1.5px var(--tier-line); }
+.status-filter .tab[data-v=""].on { background: rgba(255, 255, 255, .16); color: #fff; box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, .55); }
+@media (max-width: 720px) { .ach-filters .status-filter:has(.tier-tab) { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
