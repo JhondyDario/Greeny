@@ -1054,3 +1054,24 @@ a.card:hover .marquee > span, a.card:focus-visible .marquee > span { animation: 
 }
 @media (prefers-reduced-motion: reduce) { .avatar-fx > .avatar, .avatar-fx > .avatar-edit, .avatar-fx .sparkle { animation: none; } }
 .stats.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+/* Panel: carátulas en cuadrícula */
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.cover-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; }
+.cover-tools input[type=search] { flex: 1 1 220px; max-width: 320px; }
+.cover-tools .check { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; white-space: nowrap; }
+.cover-tools .check input { width: auto; margin: 0; }
+.cover-bulk { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; border: 2px dashed var(--line); border-radius: 12px; cursor: pointer; }
+.cover-bulk:hover { border-color: var(--green); }
+.cover-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 14px; }
+.ct { position: relative; display: flex; font-weight: 400; flex-direction: column; gap: 2px; cursor: pointer; min-width: 0; }
+.ct .cover { margin: 0 0 4px; transition: transform .15s, box-shadow .15s; }
+.ct:hover .cover, .ct:focus-within .cover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(0, 0, 0, .18); }
+.ct:focus-within .cover { outline: 2px solid var(--green); outline-offset: 2px; }
+.ct-empty { background: transparent !important; border: 2px dashed var(--line); color: var(--muted); font-size: .85rem; font-weight: 600; text-align: center; }
+.ct.missing .ct-empty { border-color: #d98c2b; color: #b86e12; }
+.ct-name { font-weight: 600; font-size: .9rem; line-height: 1.2; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ct-kind { color: var(--muted); font-size: .75rem; }
+.ct-state { position: absolute; inset: 0 0 auto 0; aspect-ratio: 1; display: none; place-items: center; border-radius: 12px; background: rgba(0, 0, 0, .55); color: #fff; font-weight: 700; }
+.ct.busy .ct-state { display: grid; }
+@media (max-width: 600px) { .cover-grid { grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 10px; } }
