@@ -788,6 +788,8 @@ form.stack.review-form { max-width: none; width: 100%; box-sizing: border-box; }
 .side-row { display: grid; gap: 2px; }
 .side-label { color: var(--muted); font-size: .78rem; text-transform: uppercase; letter-spacing: .05em; }
 .side-value { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-weight: 600; }
+.side-pair { display: grid; gap: inherit; }
+@media (max-width: 720px) { .side-pair { grid-template-columns: auto auto; justify-content: space-between; column-gap: 16px; align-items: start; } }
 .side-btn, .profile-side > .btn { width: 100%; box-sizing: border-box; justify-content: center; text-align: center; margin-top: 4px; }
 /* tocar tu foto = cambiarla */
 .avatar-edit { position: relative; display: block; border-radius: 50%; line-height: 0; }
