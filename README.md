@@ -178,34 +178,6 @@ Yes! Join the <a href="https://discord.gg/4KU8C9bEHy">Discord</a> to become a te
 
 </div>
 
-## Support the project
-
-<div align="center">
-
-Greeny is free and made by one person in their spare time.<br>
-There are many ways to help, and most of them cost nothing.
-
-<table>
-  <tr>
-    <td align="center" width="25%">⭐<br><b>Star the repo</b><br><sub>It helps more people find Greeny.</sub></td>
-    <td align="center" width="25%">📣<br><b>Share it</b><br><sub>Forums, Discord servers, friends.</sub></td>
-    <td align="center" width="25%">🎮<br><b>Test games</b><br><sub>Help us bring new games to Greeny. Ask on Discord.</sub></td>
-    <td align="center" width="25%">🐞<br><b>Report achievements</b><br><sub>From the app or the website, in one tap.</sub></td>
-  </tr>
-</table>
-
-<br>
-
-<img src="docs/img/donador.png" alt="Donor badge" width="96"><br>
-<b>Donate and get the donor badge</b>
-
-<a href="https://www.paypal.com/donate/?hosted_button_id=B82PT4TEHBG3G"><img src="https://img.shields.io/badge/Donate-PayPal-00457C?logo=paypal&logoColor=white&style=for-the-badge" alt="Donate with PayPal"></a>
-
-<sub>Write your Greeny username in the donation note. The badge shows on your profile, on the website and in the app.<br>
-It is added by hand, so it can take a little while. It is only a badge: no achievements or ranking advantage.</sub>
-
-</div>
-
 ## Integrations
 
 Greeny is built to be extended. HOME menus, launchers, overlays and other homebrew can show Greeny achievements
@@ -259,3 +231,31 @@ to protect fair rankings. © Jhondy. All rights reserved. See [LICENSE](LICENSE)
 The Tesla overlay source code is published with each release under GPL-2.0. The [Greeny SDK](sdk/) is under the MIT license. Third-party components: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 <sub>Greeny is a fan project. It is not affiliated with, endorsed or sponsored by Nintendo. All trademarks belong to their respective owners.</sub>
+
+## Support the project
+
+<div align="center">
+
+Greeny is free and made by one person in their spare time.<br>
+There are many ways to help, and most of them cost nothing.
+
+<table>
+  <tr>
+    <td align="center" width="25%">⭐<br><b>Star the repo</b><br><sub>It helps more people find Greeny.</sub></td>
+    <td align="center" width="25%">📣<br><b>Share it</b><br><sub>Forums, Discord servers, friends.</sub></td>
+    <td align="center" width="25%">🎮<br><b>Test games</b><br><sub>Help us bring new games to Greeny. Ask on Discord.</sub></td>
+    <td align="center" width="25%">🐞<br><b>Report achievements</b><br><sub>From the app or the website, in one tap.</sub></td>
+  </tr>
+</table>
+
+<br>
+
+<img src="docs/img/donador.png" alt="Donor badge" width="96"><br>
+<b>Donate and get the donor badge</b>
+
+<a href="https://www.paypal.com/donate/?hosted_button_id=B82PT4TEHBG3G"><img src="https://img.shields.io/badge/Donate-PayPal-00457C?logo=paypal&logoColor=white&style=for-the-badge" alt="Donate with PayPal"></a>
+
+<sub>Write your Greeny username in the donation note. The badge shows on your profile, on the website and in the app.<br>
+It is added by hand, so it can take a little while. It is only a badge: no achievements or ranking advantage.</sub>
+
+</div>
