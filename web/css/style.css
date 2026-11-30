@@ -1038,3 +1038,19 @@ a.card:hover .marquee > span, a.card:focus-visible .marquee > span { animation: 
 .pill.gh-pill:hover { background: rgba(0, 0, 0, .55); }
 .pill.gh-pill svg { width: 15px; height: 15px; fill: currentColor; }
 .btn.with-icon { display: inline-flex; align-items: center; gap: 6px; }
+
+/* foto del perfil: pop al entrar y estrellitas alrededor, como en la app */
+.avatar-fx { position: relative; display: inline-block; line-height: 0; }
+.avatar-fx > .avatar, .avatar-fx > .avatar-edit { animation: avatar-pop .55s cubic-bezier(.2, 1.4, .4, 1) both; }
+.avatar-fx .sparkle { position: absolute; left: 50%; top: 50%; width: var(--s); height: var(--s); margin: calc(var(--s) / -2) 0 0 calc(var(--s) / -2);
+  pointer-events: none; opacity: 0; animation: sparkle 2.2s linear infinite; animation-delay: var(--d); }
+.avatar-fx .sparkle::before, .avatar-fx .sparkle::after { content: ""; position: absolute; inset: 0; background: #fff; border-radius: 50%;
+  clip-path: polygon(50% 0, 58% 42%, 100% 50%, 58% 58%, 50% 100%, 42% 58%, 0 50%, 42% 42%); filter: drop-shadow(0 0 3px rgba(255, 255, 255, .9)); }
+@keyframes avatar-pop { 0% { transform: scale(.6); opacity: 0; } 70% { transform: scale(1.06); opacity: 1; } 100% { transform: scale(1); } }
+@keyframes sparkle {
+  0%   { opacity: 0; transform: rotate(var(--a)) translateX(64px) rotate(calc(-1 * var(--a))) scale(.4); }
+  40%  { opacity: 1; }
+  100% { opacity: 0; transform: rotate(var(--a)) translateX(92px) rotate(calc(-1 * var(--a))) translateY(-16px) scale(1); }
+}
+@media (prefers-reduced-motion: reduce) { .avatar-fx > .avatar, .avatar-fx > .avatar-edit, .avatar-fx .sparkle { animation: none; } }
+.stats.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
