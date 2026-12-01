@@ -1092,3 +1092,9 @@ a.card:hover .marquee > span, a.card:focus-visible .marquee > span { animation: 
 .tier-tab.tier-oro { --tier-dot: radial-gradient(circle at 35% 30%, #fff3a8, #d9a400 70%); --tier-ink: #ffd84d; --tier-bg: rgba(247, 201, 30, .14); --tier-line: rgba(247, 201, 30, .6); }
 .status-filter .tier-tab.on { background: var(--tier-bg); color: var(--tier-ink); box-shadow: inset 0 0 0 1.5px var(--tier-line); }
 .status-filter .tab[data-v=""].on { background: rgba(255, 255, 255, .16); color: #fff; box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, .55); }
+.role-tag.role-moderador { color: #2b7bd6; }
+.role-tag.role-arte { color: #d0548f; }
+.role-tag.role-musica { color: #c98a12; }
+@media (prefers-color-scheme: dark) { .role-tag.role-moderador { color: #8cc2ff; } .role-tag.role-arte { color: #ff9cc8; } .role-tag.role-musica { color: #ffd166; } }
+.role-tag .role-x { border: 0; background: none; color: inherit; font: inherit; font-weight: 700; cursor: pointer; padding: 0 0 0 5px; line-height: 1; }
+.role-tag .role-x:hover { color: #ff6b6b; }
