@@ -1133,3 +1133,16 @@ div.ach-tile:hover { transform: none; }
   .foot-social a { width: 30px; height: 30px; }
   .foot-social svg { width: 16px; height: 16px; }
 }
+
+/* Titulo de seccion con "Ver todos" / "Ver detalles" al lado, en vez de un boton abajo */
+.sec-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.sec-head { margin-top: 36px; }
+.sec-head h2 { margin: 0 0 12px; }
+.sec-head .btn { flex: none; margin-bottom: 12px; padding: 7px 14px; font-size: .85rem; }
+@media (max-width: 600px) {
+  .sec-head .btn { padding: 6px 11px; font-size: .78rem; }
+  /* pie centrado en celular */
+  .foot-card, .foot-top > :first-child { text-align: center; }
+  .foot-brand { justify-content: center; }
+  .foot-top, .foot-bottom, .foot-social { justify-content: center; }
+}
