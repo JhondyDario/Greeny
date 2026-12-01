@@ -1098,3 +1098,38 @@ a.card:hover .marquee > span, a.card:focus-visible .marquee > span { animation: 
 @media (prefers-color-scheme: dark) { .role-tag.role-moderador { color: #8cc2ff; } .role-tag.role-arte { color: #ff9cc8; } .role-tag.role-musica { color: #ffd166; } }
 .role-tag .role-x { border: 0; background: none; color: inherit; font: inherit; font-weight: 700; cursor: pointer; padding: 0 0 0 5px; line-height: 1; }
 .role-tag .role-x:hover { color: #ff6b6b; }
+
+/* Logros del juego en casillas (como "Últimos logros" del perfil) */
+.ach-tile.ach-row { flex-wrap: nowrap; }
+div.ach-tile:hover { transform: none; }
+.ach-tile-top .pill { font-size: .72rem; }
+.ach-tile-desc { line-height: 1.35; }
+.ach-tile .friends-have { margin: 0; }
+.ach-tile-foot { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; padding-top: 2px; }
+.ach-tile-foot .report-btn { margin: 0; }
+@media (max-width: 720px) {
+  .ach-tile { padding: 12px; gap: 5px; }
+  .ach-tile-top .pill { font-size: .66rem; padding: 2px 7px; }
+  .ach-tile-desc { font-size: .78rem; }
+  .ach-tile-foot { font-size: .74rem; }
+}
+
+/* Pie de página en celular: compacto, enlaces en una sola tanda y sin títulos */
+@media (max-width: 600px) {
+  .foot { margin-top: 36px; padding-bottom: 16px; }
+  .foot-card { padding: 16px 16px 12px; border-radius: 16px; }
+  .foot-top { display: flex; flex-wrap: wrap; gap: 0 14px; }
+  .foot-top > :first-child { flex: 1 1 100%; margin-bottom: 4px; }
+  .foot-brand { font-size: 1.05rem; gap: 8px; }
+  .foot-brand img { width: 30px; height: 30px; }
+  .foot-about { display: none; }
+  .foot-col { display: contents; }
+  .foot-col h4 { display: none; }
+  .foot-col a { padding: 3px 0; font-size: .8rem; }
+  .foot-bottom { flex-direction: row; align-items: center; margin-top: 10px; padding-top: 10px; gap: 8px; }
+  .foot-legal { font-size: .64rem; line-height: 1.4; flex: 1 1 100%; order: 2; }
+  .foot-social { gap: 6px; font-size: .78rem; }
+  .foot-social > span { display: none; }
+  .foot-social a { width: 30px; height: 30px; }
+  .foot-social svg { width: 16px; height: 16px; }
+}
