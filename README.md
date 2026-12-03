@@ -99,6 +99,9 @@ New games are added regularly. See the **[Games](https://jhondydario.github.io/G
 
 - 🤝 Group achievements to earn together with your friends.
 - 🎮 Many more achievements in many more games.
+- 💻 Achievements in the PC and Android ports of games that came out on Switch (decompilations and recompilations,
+  the same way Greeny's Switch ports already do it).
+- 🖥️ PC and mobile emulator support.
 - 🔥 Hardcore achievements.
 - 🌐 Achievements for playing online, compatible with [Nextendo Network](https://github.com/NextendoNetwork).
 - 🆕 Achievements for Switch 2 games.
