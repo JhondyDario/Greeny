@@ -74,6 +74,7 @@ p { margin: 0 0 12px; }
 /* piezas */
 .card { background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); padding: 18px 20px; }
 .grid { display: grid; gap: 14px; }
+[hidden] { display: none !important; } /* si no, .grid y otros display le ganan al atributo hidden */
 .grid.games { grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
 .stack { display: grid; gap: 10px; grid-template-columns: minmax(0, 1fr); }
 .grid > *, .stack > * { min-width: 0; }
