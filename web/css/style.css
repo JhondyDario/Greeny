@@ -1183,3 +1183,7 @@ div.ach-tile:hover { transform: none; }
 @keyframes live-breathe { 0%, 100% { opacity: 1; } 50% { opacity: .6; } }
 @keyframes live-ping { 0% { transform: scale(1); opacity: .55; } 100% { transform: scale(2.6); opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .live-dot, .live-dot::after { animation: none; } }
+
+/* panel dev: archivos que mandan los testers desde la app */
+.dev-file { max-height: 420px; overflow: auto; margin: 8px 0 0; padding: 10px 12px; border-radius: 10px; background: var(--bg); border: 1px solid var(--line); color: var(--ink); font-size: 12px; line-height: 1.45; white-space: pre; }
+.how-files summary { cursor: pointer; }
