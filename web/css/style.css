@@ -1208,3 +1208,6 @@ div.ach-tile:hover { transform: none; }
 .mine-game { display: flex; gap: 14px; align-items: flex-start; color: inherit; text-decoration: none; }
 .mine-game .cover.small { width: 84px; flex: none; }
 @media (max-width: 420px) { .mine-games { grid-template-columns: 1fr; } }
+.mine-reports summary { cursor: pointer; list-style: none; }
+.mine-reports summary::-webkit-details-marker { display: none; }
+.mine-reports ul { margin: 6px 0 0 18px; }
