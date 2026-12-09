@@ -1211,3 +1211,15 @@ div.ach-tile:hover { transform: none; }
 .mine-reports summary { cursor: pointer; list-style: none; }
 .mine-reports summary::-webkit-details-marker { display: none; }
 .mine-reports ul { margin: 6px 0 0 18px; }
+
+/* resumen de track.txt en Archivos */
+.track-sum { padding: 10px 0 2px; border-top: 1px solid var(--line); overflow-x: auto; }
+.track-table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 13px; }
+.track-table th { text-align: left; font-weight: 600; color: var(--muted, inherit); padding: 4px 8px; border-bottom: 1px solid var(--line); }
+.track-table td { padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.track-table code { font-size: 12px; word-break: break-all; }
+.track-v { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 12px; font-weight: 600; white-space: nowrap; }
+.track-v.ok { background: var(--green-lt); color: var(--green-dk); }
+.track-v.warn { background: rgba(230, 160, 20, .18); color: #a86b00; }
+.track-v.bad { background: rgba(201, 52, 58, .14); color: var(--red); }
+@media (prefers-color-scheme: dark) { .track-v.ok { color: #9fe0a6; } .track-v.warn { color: #f2c063; } }
