@@ -14,5 +14,6 @@ Greeny uses these components. Each one keeps its own license.
 | QR Code generator (Project Nayuki) | app | MIT |
 | Twemoji (Mozilla twemoji-colr font) | app, emoji in text | Graphics CC-BY 4.0 (Twitter, Inc. and contributors); font build MIT |
 | supabase-js | website | MIT |
+| Fredoka (The Fredoka Project Authors) | app and website, titles and numbers | SIL Open Font License 1.1 |
 
 Nintendo Switch is a trademark of Nintendo. Greeny is not affiliated with Nintendo.
