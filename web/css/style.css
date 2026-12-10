@@ -904,6 +904,9 @@ input.switch:focus-visible { outline: 2px solid var(--yellow); outline-offset: 2
 .btn.discord svg, .btn.github svg, .btn.download svg { width: 20px; height: 20px; fill: currentColor; flex: none; }
 /* catalogo: version y logros en una sola fila */
 .game-meta { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-top: 6px; flex-wrap: wrap; }
+.status-row { display: flex; align-items: center; gap: 8px; margin: 4px 0; min-width: 0; }
+.status-row > .pill { flex: none; }
+.status-row > .clip { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
 /* portada: "¿Nuevo por aqui?" a lo ancho con los botones a la derecha */
 .home-welcome { display: flex; align-items: center; gap: 16px; margin-top: 18px; flex-wrap: wrap; }
