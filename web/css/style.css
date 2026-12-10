@@ -710,9 +710,11 @@ h1 .flag { vertical-align: -3px; }
 .lang-menu .lang-long { display: none; }
 .lang-list { position: absolute; right: 0; top: calc(100% + 10px); min-width: 170px; display: grid; gap: 2px; padding: 8px; border-radius: 14px;
   background: #10231a; border: 1px solid var(--line); box-shadow: 0 16px 40px rgba(0, 0, 0, .45); z-index: 50; }
-.lang-list button { text-align: left; padding: 10px 12px; border-radius: 10px; border: 0; background: none; color: var(--ink); font: inherit; font-weight: 600; cursor: pointer; }
+.lang-list button { display: flex; align-items: center; gap: 10px; text-align: left; padding: 10px 12px; border-radius: 10px; border: 0; background: none; color: var(--ink); font: inherit; font-weight: 600; cursor: pointer; }
 .lang-list button:hover, .lang-list button[aria-current="true"] { background: rgba(255, 255, 255, .1); }
 .lang-list button[aria-current="true"]::after { content: " ✓"; color: #43d058; }
+.lang-flag { width: 20px; height: 20px; border-radius: 50%; object-fit: cover; flex: none; vertical-align: middle; box-shadow: 0 0 0 1px rgba(255, 255, 255, .18); }
+.lang-menu summary .lang-flag { width: 18px; height: 18px; }
 .avatar:has(img) { background: transparent; }
 .user-menu .avatar.tiny { width: 30px; height: 30px; }
 @media (max-width: 1080px) {
@@ -722,7 +724,7 @@ h1 .flag { vertical-align: -3px; }
   .lang-menu .lang-long { display: inline; }
   .lang-menu summary .caret { margin-left: auto; }
   .lang-list { position: static; background: none; border: 0; box-shadow: none; padding: 2px 0 0; min-width: 0; }
-  .lang-list button { text-align: right; padding: 11px 14px; }
+  .lang-list button { text-align: right; justify-content: flex-end; padding: 11px 14px; }
   /* submenu del usuario: a la derecha */
   .top .nav .user-menu-list { padding: 2px 0 0; }
   .top .nav .user-menu-list a, .top .nav .user-menu-list button { text-align: right; justify-content: flex-end; }
@@ -887,9 +889,10 @@ input.switch:focus-visible { outline: 2px solid var(--yellow); outline-offset: 2
     background: rgba(255, 255, 255, .06) !important; border: 1px solid var(--line) !important; font-size: .9rem !important; }
   .nav-quick .lang-quick .lang-long, .nav-quick .lang-quick .caret { display: none !important; }
   .nav-quick .lang-quick .lang-short { display: inline !important; }
+  .nav-quick .lang-quick summary .lang-flag { display: none; } /* en el boton chico solo cabe el codigo */
   .nav-quick .lang-quick .lang-list { position: absolute !important; right: 0; top: calc(100% + 8px); min-width: 150px !important; padding: 8px !important;
     background: #10231a !important; border: 1px solid var(--line) !important; border-radius: 14px; box-shadow: 0 16px 40px rgba(0, 0, 0, .5) !important; z-index: 70; }
-  .nav-quick .lang-quick .lang-list button { text-align: left !important; justify-content: flex-start !important; display: block; width: 100%; }
+  .nav-quick .lang-quick .lang-list button { text-align: left !important; justify-content: flex-start !important; display: flex !important; width: 100%; }
 }
 
 /* Desarrollador: en computadora va dentro del menu de tu perfil; en celular sigue en el menu */
