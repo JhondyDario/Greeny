@@ -1494,16 +1494,25 @@ main.wrap h2:has(> img)::before { display: none; }
 .tabs.side .tab.on { box-shadow: 0 3px 0 #17702a; }
 
 /* meta de 150 juegos */
-.road150 { display: grid; gap: 10px; margin: 16px 0; }
-.road-head { display: flex; align-items: center; gap: 12px; }
-.road-head p { margin: 2px 0 0; }
-.road-head .grow { flex: 1; }
-.road-pct { font-family: "Fredoka", system-ui, sans-serif; font-size: 1.8rem; color: var(--green); }
-.road-total { margin: 0; }
-.road-parts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
-.road-part { display: grid; gap: 4px; }
-.road-part .bar { height: 8px; }
-@media (max-width: 640px) { .road-parts { grid-template-columns: 1fr; } }
+.road150 { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 22px 32px; margin: 16px 0; }
+.road-main { display: flex; align-items: center; gap: 22px; }
+.road-info { display: grid; gap: 6px; }
+.road-head { display: flex; align-items: center; gap: 10px; font-family: "Fredoka", system-ui, sans-serif; font-size: 1.25rem; }
+.road-total { margin: 0; color: var(--muted); }
+.road-ring { position: relative; flex: none; }
+.road-ring svg { display: block; transform: rotate(-90deg); }
+.ring-track { fill: none; stroke: rgba(255, 255, 255, .08); }
+.ring-val { fill: none; stroke: var(--green); stroke-linecap: round; transition: stroke-dashoffset 1.4s cubic-bezier(.22, 1, .36, 1); filter: drop-shadow(0 0 6px rgba(67, 208, 88, .45)); }
+.ring-in { position: absolute; inset: 0; display: grid; place-content: center; text-align: center; line-height: 1.1; }
+.road-pct { font-family: "Fredoka", system-ui, sans-serif; font-size: 2rem; color: var(--ink); }
+.road-parts { display: flex; justify-content: space-around; gap: 16px; flex-wrap: wrap; }
+.road-part { display: grid; justify-items: center; gap: 6px; text-align: center; }
+.road-part .ring-in b { font-family: "Fredoka", system-ui, sans-serif; font-size: .95rem; }
+.road-third .ring-val { stroke: var(--yellow); filter: drop-shadow(0 0 6px rgba(247, 201, 30, .45)); }
+.road-port .ring-val { stroke: #4fb3ff; filter: drop-shadow(0 0 6px rgba(79, 179, 255, .45)); }
+@media (prefers-reduced-motion: reduce) { .ring-val { transition: none; } }
+@media (max-width: 760px) { .road150 { grid-template-columns: 1fr; justify-items: center; } .road-main { flex-direction: column; text-align: center; } .road-head { justify-content: center; }
+  .road-parts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); width: 100%; gap: 8px; } .road-part > .small { font-size: .72rem; } }
 
 /* My Room (proximamente) */
 .myroom-teaser { display: flex; align-items: center; gap: 18px; margin: 16px 0; overflow: hidden; position: relative; }
