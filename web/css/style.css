@@ -75,7 +75,7 @@ p { margin: 0 0 12px; }
 .card { background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); padding: 18px 20px; }
 .grid { display: grid; gap: 14px; }
 [hidden] { display: none !important; } /* si no, .grid y otros display le ganan al atributo hidden */
-.grid.games { grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
+.grid.games { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
 .stack { display: grid; gap: 10px; grid-template-columns: minmax(0, 1fr); }
 .grid > *, .stack > * { min-width: 0; }
 .row { display: flex; align-items: center; gap: 14px; }
@@ -1484,3 +1484,24 @@ main.wrap > section > h2:first-child::before {
 .podium-name { display: inline-flex; align-items: center; gap: 6px; max-width: 100%; min-width: 0; }
 main.wrap h2:has(> img)::before { display: none; }
 .tabs.side .tab.on { box-shadow: 0 3px 0 #17702a; }
+
+/* meta de 150 juegos */
+.road150 { display: grid; gap: 10px; margin: 16px 0; }
+.road-head { display: flex; align-items: center; gap: 12px; }
+.road-head p { margin: 2px 0 0; }
+.road-head .grow { flex: 1; }
+.road-pct { font-family: "Fredoka", system-ui, sans-serif; font-size: 1.8rem; color: var(--green); }
+.road-total { margin: 0; }
+.road-parts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.road-part { display: grid; gap: 4px; }
+.road-part .bar { height: 8px; }
+@media (max-width: 640px) { .road-parts { grid-template-columns: 1fr; } }
+
+/* My Room (proximamente) */
+.myroom-teaser { display: flex; align-items: center; gap: 18px; margin: 16px 0; overflow: hidden; position: relative; }
+.myroom-teaser h3 { margin: 6px 0 4px; font-family: "Fredoka", system-ui, sans-serif; font-size: 1.5rem; }
+.myroom-teaser p { margin: 2px 0; }
+.myroom-shadow { flex: none; filter: brightness(0) opacity(.55); animation: myroom-peek 3.2s ease-in-out infinite; }
+@keyframes myroom-peek { 0%, 100% { transform: translateY(4px) rotate(-3deg); } 50% { transform: translateY(-4px) rotate(3deg); } }
+@media (prefers-reduced-motion: reduce) { .myroom-shadow { animation: none; } }
+@media (max-width: 520px) { .myroom-teaser { flex-direction: column; text-align: center; } }

@@ -37,7 +37,7 @@ Play your games as usual and Greeny lets you know **the moment you earn an achie
 - 💬 **Comments** on every supported game.
 - 🎮 **In-game view** through Tesla (optional): check your achievements and progress without leaving the game.
 - 🧩 **Ports & homebrew**: with the open-source [Greeny SDK](sdk/), homebrew games and ports get achievements too.
-- 🌗 Spanish and English, light and dark themes, music and sounds.
+- 🌗 English, Spanish, French, Russian, Simplified Chinese and Polish; light and dark themes, music and sounds.
 
 ## In action
 
