@@ -1501,26 +1501,28 @@ main.wrap h2:has(> img)::before { display: none; }
 .tabs.side .tab.on { box-shadow: 0 3px 0 #17702a; }
 
 /* meta de 150 juegos */
-.road150 { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 22px 32px; margin: 16px 0; }
-.road-main { display: flex; align-items: center; gap: 22px; }
-.road-info { display: grid; gap: 6px; }
-.road-head { display: flex; align-items: center; gap: 10px; font-family: "Fredoka", system-ui, sans-serif; font-size: 1.25rem; }
-.road-total { margin: 0; color: var(--muted); }
+.road150 { display: flex; justify-content: space-around; align-items: center; gap: 12px; margin: 14px 0 18px; flex-wrap: wrap; }
 .road-ring { position: relative; flex: none; }
 .road-ring svg { display: block; transform: rotate(-90deg); }
 .ring-track { fill: none; stroke: rgba(255, 255, 255, .08); }
 .ring-val { fill: none; stroke: var(--green); stroke-linecap: round; transition: stroke-dashoffset 1.4s cubic-bezier(.22, 1, .36, 1); filter: drop-shadow(0 0 6px rgba(67, 208, 88, .45)); }
 .ring-in { position: absolute; inset: 0; display: grid; place-content: center; text-align: center; line-height: 1.1; }
-.road-pct { font-family: "Fredoka", system-ui, sans-serif; font-size: 2rem; color: var(--ink); }
-.road-parts { display: flex; justify-content: space-around; gap: 16px; flex-wrap: wrap; }
+.road-pct { font-family: "Fredoka", system-ui, sans-serif; font-size: 1.7rem; color: var(--ink); }
 .road-part { display: grid; justify-items: center; gap: 6px; text-align: center; }
-.road-part .ring-in b { font-family: "Fredoka", system-ui, sans-serif; font-size: .95rem; }
+.road-part > .small { color: var(--muted); font-weight: 600; }
+.road-part .ring-in b { font-family: "Fredoka", system-ui, sans-serif; font-size: 1rem; }
+.road-all .ring-in b { font-size: 1.7rem; }
 .road-first .ring-val { stroke: #ff4b4b; filter: drop-shadow(0 0 6px rgba(255, 75, 75, .45)); } /* rojo Switch: el verde es del total */
 .road-third .ring-val { stroke: var(--yellow); filter: drop-shadow(0 0 6px rgba(247, 201, 30, .45)); }
 .road-port .ring-val { stroke: #4fb3ff; filter: drop-shadow(0 0 6px rgba(79, 179, 255, .45)); }
 @media (prefers-reduced-motion: reduce) { .ring-val { transition: none; } }
-@media (max-width: 760px) { .road150 { grid-template-columns: 1fr; justify-items: center; } .road-main { flex-direction: column; text-align: center; } .road-head { justify-content: center; }
-  .road-parts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); width: 100%; gap: 8px; } .road-part > .small { font-size: .72rem; } }
+@media (max-width: 760px) { .road150 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px 8px; }
+  .road-all { grid-column: 1 / -1; } .road-part > .small { font-size: .72rem; } }
+/* Juegos: buscador y vista en una fila, estados debajo; sin rayas separadoras */
+.games-bar { display: flex; align-items: center; gap: 10px 14px; flex-wrap: wrap; margin: 0 0 10px; }
+.games-bar .games-search-box { flex: 1 1 300px; margin: 0; }
+.games-bar .tabs { margin: 0; padding: 0; border: 0; }
+.tabs.games-chips { margin: 0 0 18px; padding: 0; border: 0; }
 
 /* My Room (proximamente) */
 .myroom-teaser { display: flex; align-items: center; gap: 18px; margin: 16px 0; overflow: hidden; position: relative; }
