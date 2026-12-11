@@ -1532,3 +1532,18 @@ main.wrap h2:has(> img)::before { display: none; }
 @keyframes myroom-peek { 0%, 100% { transform: translateY(4px) rotate(-3deg); } 50% { transform: translateY(-4px) rotate(3deg); } }
 @media (prefers-reduced-motion: reduce) { .myroom-shadow { animation: none; } }
 @media (max-width: 520px) { .myroom-teaser { flex-direction: column; text-align: center; } }
+
+/* celular estrecho con sesion: logo, idioma, campana, foto y menu siempre en una fila */
+@media (max-width: 420px) {
+  .top > .top-row { padding: 8px 12px; gap: 8px; }
+  .brand { gap: 8px; font-size: 1.35rem; min-width: 0; }
+  .brand-badge, .brand-badge img { width: 32px; height: 32px; }
+  .nav-quick { gap: 6px; margin-right: 0; }
+  .nav-quick .bell, .nav-quick .quick-me, .nav-quick .lang-quick summary, .menu-toggle { width: 40px !important; height: 40px !important; }
+  .nav-quick .bell img { width: 22px; height: 22px; }
+  .nav-quick .quick-me .avatar.tiny { width: 30px; height: 30px; }
+  .menu-toggle { padding: 9px; }
+}
+@media (max-width: 350px) {
+  .brand-name { display: none; } /* en los mas chicos solo el icono */
+}
