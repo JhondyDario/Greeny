@@ -1164,8 +1164,8 @@ div.ach-tile:hover { transform: none; }
 }
 
 /* iconos de logros en el panel: una tarjeta por logro, se suelta, se elige o se pega la imagen */
-.icon-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
-.it { display: flex; flex-direction: column; gap: 4px; padding: 10px; border: 1px solid var(--line); border-radius: 12px; min-width: 0; transition: border-color .2s, box-shadow .2s; }
+.icon-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; }
+.it { display: flex; flex-direction: column; gap: 4px; padding: 8px; border: 1px solid var(--line); border-radius: 12px; min-width: 0; transition: border-color .2s, box-shadow .2s; }
 .it.missing { border-style: dashed; border-color: #d98c2b; }
 .it.ok { border-color: var(--green); box-shadow: 0 0 0 3px rgba(46, 158, 68, .25); }
 .it-drop { position: relative; display: grid; place-items: center; aspect-ratio: 1; border-radius: 10px; background: rgba(127, 127, 127, .08); cursor: pointer; font-weight: 400; }
@@ -1176,7 +1176,7 @@ div.ach-tile:hover { transform: none; }
 .it-name { font-size: .85rem; line-height: 1.2; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .it-id { font-size: .72rem; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .it .tier-select { width: 100%; }
-@media (max-width: 600px) { .icon-grid { grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; } }
+@media (max-width: 760px) { .icon-grid { grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; } }
 
 /* "Revisado por" en la pagina del juego y en el panel */
 .reviewed-by { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin: 8px 0 0; }
