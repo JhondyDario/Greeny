@@ -1437,14 +1437,11 @@ main.wrap > section > h2:first-child::before {
 .stats.three > .stat:nth-last-child(-n+3) { border-bottom: 0; }
 .stats.three > .stat b { font-size: 2.2rem; font-weight: 700; letter-spacing: -.01em; }
 .stats.three > .stat.stat-btn:hover { background: rgba(255, 255, 255, .04); }
+/* en el telefono tambien tres por fila: los tres tipos de juego (first party, third party y ports) van juntos */
 @media (max-width: 620px) {
-  .stats.three { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .stats.three > .stat:nth-child(3n) { border-right: 1px solid rgba(255, 255, 255, .07); }
-  .stats.three > .stat:nth-child(2n) { border-right: 0; }
-  .stats.three > .stat:nth-last-child(-n+3) { border-bottom: 1px solid rgba(255, 255, 255, .07); }
-  .stats.three > .stat:nth-last-child(-n+2) { border-bottom: 0; }
-  .stats.three > .stat { padding: 14px; }
-  .stats.three > .stat b { font-size: 1.6rem; }
+  .stats.three > .stat { padding: 12px 6px; }
+  .stats.three > .stat b { font-size: 1.4rem; }
+  .stats.three > .stat span { font-size: .72rem; line-height: 1.25; }
 }
 
 /* ultimos logros: una sola lista con separadores, como un registro */
