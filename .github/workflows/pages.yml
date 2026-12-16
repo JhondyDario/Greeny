@@ -4,8 +4,11 @@ name: Publicar la web
 on:
   push:
     branches: [main]
-    paths: ["web/**", ".github/workflows/pages.yml"]
+    paths: ["web/**", "scripts/seo_paginas.py", ".github/workflows/pages.yml"]
   workflow_dispatch:
+  # una vez al dia, para que las paginas de juegos (buscadores) tengan los logros nuevos
+  schedule:
+    - cron: "17 9 * * *"
 
 permissions:
   contents: read
@@ -25,6 +28,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      # paginas estaticas por juego + sitemap.xml para Google; si Supabase falla, se publica sin ellas
+      - name: Paginas de juegos para buscadores
+        continue-on-error: true
+        run: python3 scripts/seo_paginas.py web
       - uses: actions/upload-pages-artifact@v3
         with:
           path: web
