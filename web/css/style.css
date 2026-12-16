@@ -1277,6 +1277,14 @@ input[type=checkbox], input[type=radio] { width: auto; margin: 0; accent-color: 
 .switch input:checked + .switch-track { background: var(--green); }
 .switch input:checked + .switch-track::after { transform: translateX(18px); }
 .switch input:focus-visible + .switch-track { outline: 2px solid var(--green); outline-offset: 2px; }
+.switch:hover .switch-track { background: rgba(255, 255, 255, .24); }
+.switch:hover input:checked + .switch-track { filter: brightness(1.08); }
+.switch .tab-count { margin-left: 2px; }
+/* fila de "elige un juego" con su interruptor al lado; en movil, uno debajo del otro */
+.pick-row { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 10px 20px; }
+.pick-row > label:first-child { flex: 1 1 320px; min-width: 0; }
+.pick-row > .switch { padding-bottom: 10px; white-space: nowrap; }
+.cover-tools.spread { justify-content: space-between; }
 
 /* equipo del juego: fichas que se marcan */
 .reviewers-pick { padding: 12px 14px 14px; border-radius: 14px; gap: 10px; }
