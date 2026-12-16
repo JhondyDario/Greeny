@@ -1285,6 +1285,8 @@ input[type=checkbox], input[type=radio] { width: auto; margin: 0; accent-color: 
 .pick-row > label:first-child { flex: 1 1 320px; min-width: 0; }
 .pick-row > .switch { padding-bottom: 10px; white-space: nowrap; }
 .cover-tools.spread { justify-content: space-between; }
+.status-filter.icon-status { margin: 0 0 14px; padding-bottom: 14px; }
+.status-filter .tab:disabled { opacity: .4; cursor: default; }
 
 /* equipo del juego: fichas que se marcan */
 .reviewers-pick { padding: 12px 14px 14px; border-radius: 14px; gap: 10px; }
