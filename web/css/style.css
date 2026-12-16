@@ -1532,7 +1532,7 @@ main.wrap h2:has(> img)::before { display: none; }
   .road-all { grid-column: 1 / -1; } .road-part > .small { font-size: .72rem; } }
 /* Juegos: buscador y vista en una fila, estados debajo; sin rayas separadoras */
 .games-bar { display: flex; align-items: center; gap: 10px 14px; flex-wrap: wrap; margin: 0 0 10px; }
-.games-bar .games-search-box { flex: 1 1 300px; margin: 0; }
+.games-bar .games-search-box { flex: 1 1 300px; max-width: none; margin: 0; }
 .games-bar .tabs { margin: 0; padding: 0; border: 0; }
 .tabs.games-chips { margin: 0 0 18px; padding: 0; border: 0; }
 
@@ -1558,4 +1558,35 @@ main.wrap h2:has(> img)::before { display: none; }
 }
 @media (max-width: 350px) {
   .brand-name { display: none; } /* en los mas chicos solo el icono */
+}
+
+/* ---------- aprovechar el ancho (pantallas anchas) ---------- */
+/* textos largos justificados, sin huecos grandes a la derecha */
+.lead { max-width: none; }
+.lead, .faq-item p, .how-section-body p, .legal p, .contrib-card > p, .donor-note p { text-align: justify; hyphens: auto; }
+/* numeros del juego, a la derecha de la cabecera */
+.game-head { align-items: flex-start; flex-wrap: wrap; }
+.game-stats { flex: none; display: grid; grid-template-columns: repeat(3, auto); gap: 6px 22px; padding: 16px 20px; align-self: center; }
+.gs-box b { display: block; font-size: 1.6rem; line-height: 1.1; }
+.gs-box span { color: var(--muted); font-size: .85rem; }
+.gs-tiers { grid-column: 1 / -1; display: flex; gap: 14px; padding-top: 8px; border-top: 1px solid var(--line); font-weight: 700; font-size: .9rem; }
+.gs-tier { display: inline-flex; align-items: center; gap: 6px; }
+.gs-tier i { width: 10px; height: 10px; border-radius: 50%; }
+.gs-tier.t-bronce i { background: #c98a4b; }
+.gs-tier.t-plata i { background: #c9d2d8; }
+.gs-tier.t-oro i { background: #f7c91e; }
+@media (max-width: 760px) { .game-stats { width: 100%; grid-template-columns: repeat(3, 1fr); } }
+/* contribuir: el Discord va debajo del equipo, en la columna derecha */
+.contrib-side { display: grid; gap: 20px; }
+.contrib-discord { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 6px 16px; align-items: center; }
+.contrib-discord .btn { grid-column: 1 / -1; justify-self: start; margin-top: 8px; }
+@media (max-width: 899px) { .contrib-discord { grid-template-columns: auto minmax(0, 1fr) auto; } .contrib-discord .btn { grid-column: auto; margin-top: 0; } }
+@media (min-width: 900px) {
+  /* preguntas y secciones de "Como funciona" en dos columnas; la abierta ocupa todo el ancho */
+  .faq { display: grid; grid-template-columns: 1fr 1fr; column-gap: 12px; align-items: start; }
+  .faq > h2, .faq > .faq-more { grid-column: 1 / -1; }
+  .how-grid { display: grid; grid-template-columns: 1fr 1fr; column-gap: 14px; align-items: start; }
+  .how-grid > .how-section[open] { grid-column: 1 / -1; }
+  /* ranking: del 4 en adelante, dos por fila */
+  .rank-list { grid-template-columns: 1fr 1fr; }
 }
