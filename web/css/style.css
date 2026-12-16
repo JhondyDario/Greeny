@@ -1609,3 +1609,39 @@ main.wrap h2:has(> img)::before { display: none; }
   /* ranking: del 4 en adelante, dos por fila */
   .rank-list { grid-template-columns: 1fr 1fr; }
 }
+
+/* ---- ranking en tabla (1.0.6): una fila por jugador con sus numeros en columnas ---- */
+.rank-table { padding: 6px 0; overflow: hidden; }
+.rank-thead, .rank-trow { display: grid; grid-template-columns: 48px minmax(0, 1fr) 30px 104px 112px 84px 100px 118px; align-items: center; gap: 0 12px; padding: 10px 18px; }
+.rank-thead { padding-top: 8px; padding-bottom: 10px; border-bottom: 1px solid var(--line); color: var(--muted); font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
+.rank-thead span:nth-child(n+4), .rank-trow > :nth-child(n+4) { text-align: right; justify-content: flex-end; }
+.rank-trow { text-decoration: none; color: inherit; border-bottom: 1px solid var(--line); transition: background .15s ease; }
+.rank-trow:last-child { border-bottom: 0; }
+.rank-trow:hover { background: rgba(125, 207, 107, .08); }
+.rank-trow.me { background: rgba(247, 201, 30, .08); box-shadow: inset 4px 0 0 var(--yellow); }
+.rank-trow.me .rank-who strong { color: var(--yellow); }
+.rank-trow .rank-pos { display: grid; place-items: center; font-size: 1.05rem; }
+.rank-trow .rank-pos img { display: block; filter: drop-shadow(0 2px 3px rgba(0, 0, 0, .4)); }
+.rank-who { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.rank-who .avatar { width: 40px; height: 40px; flex: none; font-size: 1rem; }
+.rank-who strong { font-family: var(--display); font-weight: 600; }
+.rank-flag { display: flex; justify-content: center; }
+.rank-num, .rank-pct, .rank-date { font-variant-numeric: tabular-nums; white-space: nowrap; display: flex; align-items: center; gap: 6px; }
+.rank-pct { color: var(--green); font-weight: 700; }
+.rank-pct.full { color: var(--yellow); }
+.rank-check { display: inline-grid; place-items: center; width: 18px; height: 18px; border-radius: 50%; background: var(--green); color: #0c1a12; font-size: .72rem; line-height: 1; }
+.rank-pct.full .rank-check { background: var(--yellow); }
+.rank-achs img { opacity: .9; }
+.rank-pts { color: var(--yellow); font-family: var(--display); }
+.rank-time { color: var(--muted); }
+.rank-date { color: var(--blue, #4fb3e8); font-size: .92rem; }
+.rank-gap { padding: 12px 18px 6px; color: var(--muted); font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; border-bottom: 1px solid var(--line); }
+@media (max-width: 860px) {
+  .rank-thead, .rank-trow { grid-template-columns: 40px minmax(0, 1fr) 26px 92px 76px; padding: 10px 12px; gap: 0 8px; }
+  .rank-thead span:nth-child(5), .rank-trow > :nth-child(5), .rank-thead span:nth-child(n+7), .rank-trow > :nth-child(n+7) { display: none; }
+}
+@media (max-width: 520px) {
+  .rank-thead, .rank-trow { grid-template-columns: 34px minmax(0, 1fr) 84px 64px; }
+  .rank-thead span:nth-child(3), .rank-trow > :nth-child(3) { display: none; }
+  .rank-who .avatar { width: 32px; height: 32px; }
+}
