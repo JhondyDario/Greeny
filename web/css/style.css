@@ -1564,18 +1564,37 @@ main.wrap h2:has(> img)::before { display: none; }
 /* textos largos justificados, sin huecos grandes a la derecha */
 .lead { max-width: none; }
 .lead, .faq-item p, .how-section-body p, .legal p, .contrib-card > p, .donor-note p { text-align: justify; hyphens: auto; }
-/* numeros del juego, a la derecha de la cabecera */
-.game-head { align-items: flex-start; flex-wrap: wrap; }
-.game-stats { flex: none; display: grid; grid-template-columns: repeat(3, auto); gap: 6px 22px; padding: 16px 20px; align-self: center; }
-.gs-box b { display: block; font-size: 1.6rem; line-height: 1.1; }
+/* cabecera del juego: una tarjeta con caratula | datos | numeros, y tu progreso abajo */
+.game-hero { display: grid; grid-template-columns: 168px minmax(0, 1fr) auto; gap: 18px 28px; align-items: center; padding: 22px 24px; }
+.game-hero > .cover { width: 168px; border-radius: 18px; margin: 0; }
+.gh-info { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.gh-info .game-title { display: block; margin: 0; font-size: clamp(1.6rem, 2.5vw, 2.2rem); line-height: 1.12; }
+.gh-info .ver-pill { font-size: .8rem; padding: 5px 10px; }
+.gh-info .pill-row { margin: 0; }
+.gh-help { margin: -4px 0 0; }
+.gh-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
+.gh-meta .reviewed-by { margin: 0; }
+.game-stats { display: grid; grid-template-columns: repeat(3, auto); gap: 10px 26px; align-self: stretch; align-content: center;
+  padding-left: 28px; border-left: 1px solid var(--line); }
+.gs-box b { display: block; font-size: 1.9rem; line-height: 1.05; }
 .gs-box span { color: var(--muted); font-size: .85rem; }
-.gs-tiers { grid-column: 1 / -1; display: flex; gap: 14px; padding-top: 8px; border-top: 1px solid var(--line); font-weight: 700; font-size: .9rem; }
+.gs-tiers { grid-column: 1 / -1; display: flex; gap: 16px; padding-top: 10px; border-top: 1px solid var(--line); font-weight: 700; font-size: .9rem; }
 .gs-tier { display: inline-flex; align-items: center; gap: 6px; }
 .gs-tier i { width: 10px; height: 10px; border-radius: 50%; }
 .gs-tier.t-bronce i { background: #c98a4b; }
 .gs-tier.t-plata i { background: #c9d2d8; }
 .gs-tier.t-oro i { background: #f7c91e; }
-@media (max-width: 760px) { .game-stats { width: 100%; grid-template-columns: repeat(3, 1fr); } }
+.gh-progress { grid-column: 1 / -1; padding-top: 16px; border-top: 1px solid var(--line); }
+@media (max-width: 900px) {
+  /* celular y tablet: la caratula al lado del titulo; lo demas debajo, a todo el ancho */
+  .game-hero { grid-template-columns: 96px minmax(0, 1fr); padding: 16px; gap: 12px 16px; align-items: center; }
+  .game-hero > .cover { width: 96px; border-radius: 14px; }
+  .gh-info { display: contents; }
+  .gh-info .game-title { grid-column: 2; font-size: clamp(1.3rem, 5vw, 1.8rem); }
+  .gh-info > :not(.game-title) { grid-column: 1 / -1; }
+  .gh-help { margin: 0; }
+  .game-stats { grid-column: 1 / -1; padding: 14px 0 0; border-left: 0; border-top: 1px solid var(--line); grid-template-columns: repeat(3, 1fr); }
+}
 /* contribuir: el Discord va debajo del equipo, en la columna derecha */
 .contrib-side { display: grid; gap: 20px; }
 .contrib-discord { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 6px 16px; align-items: center; }
