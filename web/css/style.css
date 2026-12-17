@@ -1814,3 +1814,26 @@ html, body { overflow-x: clip; } /* los premios que flotan no deben abrir scroll
 @keyframes cover-in { 0% { opacity: 0; transform: perspective(700px) rotateY(-85deg) scale(.7); } 60% { opacity: 1; transform: perspective(700px) rotateY(10deg) scale(1.04); } 100% { transform: none; } }
 @keyframes cover-shine { to { transform: translateX(120%); } }
 @media (prefers-reduced-motion: reduce) { .cover-enter, .cover-enter::after, .avatar-fx .avatar.boing, .cover-enter.boing { animation: none; } .cover-enter::after { display: none; } }
+
+/* Tarjetas de juego estilo "grid" (1.0.6): la caratula llena la parte de arriba de borde a borde,
+ * el texto va debajo en la misma tarjeta, y al pasar por encima se enciende un aro verde. */
+.grid.games > .card, .shelf-item { padding: 0; overflow: hidden; border-radius: 20px; display: flex; flex-direction: column; gap: 0;
+  transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease; }
+.grid.games > .card > .cover, .shelf-item > .cover { margin: 0; border-radius: 0; width: 100%; aspect-ratio: 1; }
+.grid.games > .card > :not(.cover) { margin-left: 14px; margin-right: 14px; }
+.grid.games > .card > strong { margin-top: 12px; }
+.grid.games > .card > :last-child { margin-bottom: 14px; }
+.shelf-item { gap: 6px; }
+.shelf-item > .shelf-name { margin: 10px 12px 0; }
+.shelf-item > .shelf-sub { margin: 0 12px 12px; }
+.grid.games > .card:hover, .shelf-item:hover, .grid.games > .card:focus-visible, .shelf-item:focus-visible {
+  transform: translateY(-3px); border-color: transparent; box-shadow: 0 0 0 3px var(--green), 0 10px 24px rgba(0, 0, 0, .35); }
+@media (max-width: 600px) {
+  .grid.games > .card { padding: 0; border-radius: 16px; }
+  .grid.games > .card > .cover { border-radius: 0; margin: 0; }
+  .grid.games > .card > :not(.cover) { margin-left: 10px; margin-right: 10px; }
+  .grid.games > .card > strong { margin-top: 9px; }
+  .grid.games > .card > :last-child { margin-bottom: 10px; }
+}
+.shelf-sub { white-space: nowrap; }
+@media (max-width: 600px) { .shelf-sub { font-size: .76rem; } }
