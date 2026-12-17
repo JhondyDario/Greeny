@@ -810,7 +810,7 @@ form.stack.review-form { max-width: none; width: 100%; box-sizing: border-box; }
 /* tocar tu foto = cambiarla */
 .avatar-edit { position: relative; display: block; border-radius: 50%; line-height: 0; }
 .avatar-edit .avatar { transition: filter .15s ease; }
-.avatar-edit:hover .avatar { filter: brightness(.75); }
+.avatar-edit-badge:hover { filter: brightness(1.15); }
 .avatar-edit-badge { position: absolute; right: 0; bottom: 0; width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center;
   background: linear-gradient(180deg, #43d058, #27a23a); border: 3px solid #13241a; color: #fff; }
 .avatar-edit-badge svg { width: 16px; height: 16px; fill: currentColor; }
@@ -1792,3 +1792,25 @@ html, body { overflow-x: clip; } /* los premios que flotan no deben abrir scroll
 }
 .rank-strip .rt-head .btn { white-space: nowrap; flex: none; }
 .rt-title .hot-dot { margin-right: 2px; }
+
+/* "boing" al tocar la foto de perfil o la caratula del juego, y la rafaga de premios que sale de ahi */
+.avatar-fx .avatar.boing, .cover-enter.boing { animation: boing .7s cubic-bezier(.3, 1.6, .5, 1) both; }
+@keyframes boing {
+  0% { transform: scale(1); } 15% { transform: scale(.82, 1.12); } 35% { transform: scale(1.18, .86); }
+  55% { transform: scale(.94, 1.06) rotate(-4deg); } 75% { transform: scale(1.04, .97) rotate(2deg); } 100% { transform: none; }
+}
+.fun-burst { position: fixed; z-index: 60; width: 0; height: 0; pointer-events: none; }
+.fun-burst img { position: absolute; left: 0; top: 0; width: var(--sz); height: var(--sz); opacity: 0;
+  filter: drop-shadow(0 4px 6px rgba(0, 0, 0, .45)); animation: fun-fly 1.25s cubic-bezier(.15, .7, .4, 1) both; }
+@keyframes fun-fly {
+  0% { opacity: 1; transform: translate(-50%, -50%) scale(.2); }
+  45% { opacity: 1; transform: translate(calc(var(--x) - 50%), calc(var(--y) - 50%)) rotate(calc(var(--r) * .6)) scale(1.05); }
+  100% { opacity: 0; transform: translate(calc(var(--x) * 1.2 - 50%), calc(var(--y) + 110px - 50%)) rotate(var(--r)) scale(.7); }
+}
+/* la caratula entra como una carta que se voltea, con un brillo que la cruza */
+.cover-enter { position: relative; overflow: hidden; cursor: pointer; animation: cover-in .8s cubic-bezier(.2, 1.3, .4, 1) both; }
+.cover-enter::after { content: ""; position: absolute; inset: 0; pointer-events: none; transform: translateX(-120%);
+  background: linear-gradient(105deg, transparent 30%, rgba(255, 255, 255, .55) 48%, transparent 66%); animation: cover-shine 1s .55s ease-out both; }
+@keyframes cover-in { 0% { opacity: 0; transform: perspective(700px) rotateY(-85deg) scale(.7); } 60% { opacity: 1; transform: perspective(700px) rotateY(10deg) scale(1.04); } 100% { transform: none; } }
+@keyframes cover-shine { to { transform: translateX(120%); } }
+@media (prefers-reduced-motion: reduce) { .cover-enter, .cover-enter::after, .avatar-fx .avatar.boing, .cover-enter.boing { animation: none; } .cover-enter::after { display: none; } }
