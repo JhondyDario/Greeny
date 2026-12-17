@@ -263,8 +263,8 @@ a.stat-btn { text-decoration: none; }
 .pill.st-jugable { background: rgba(59, 130, 246, .2); border-color: rgba(96, 165, 250, .6); color: #a5cdff; }
 .pill.st-perfecto { background: rgba(67, 208, 88, .18); border-color: rgba(67, 208, 88, .6); color: #8ff09c; }
 /* frases sugeridas (Desarrollador) */
-.preset-row { display: grid; grid-template-columns: 1fr 1fr auto auto; gap: 8px; align-items: center; }
-@media (max-width: 620px) { .preset-row { grid-template-columns: 1fr; } }
+.preset-block { display: grid; gap: 8px; padding-bottom: 12px; border-bottom: 1px solid var(--line, rgba(127,127,127,.2)); }
+.preset-langs { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 8px; }
 .btn.small { padding: 4px 12px; font-size: .85rem; }
 /* medalla del logro: chip suave con un punto metalico; los puntos, en texto dorado sin relleno */
 .pill.tier-bronce, .pill.tier-plata, .pill.tier-oro {
