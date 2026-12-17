@@ -1645,3 +1645,92 @@ main.wrap h2:has(> img)::before { display: none; }
   .rank-thead span:nth-child(3), .rank-trow > :nth-child(3) { display: none; }
   .rank-who .avatar { width: 32px; height: 32px; }
 }
+
+/* ============================================================================
+ * Portada: consola portatil en 3D con Greeny en la pantalla (todo en em: se escala cambiando el font-size)
+ * ========================================================================== */
+html, body { overflow-x: clip; } /* los premios que flotan no deben abrir scroll de lado */
+.cs-scene { position: relative; font-size: 15px; width: 30em; height: 17.5em; perspective: 70em; perspective-origin: 50% 30%; z-index: 1; margin-top: -1em; }
+.cs-shadow { position: absolute; left: 14%; right: 14%; top: 14.6em; height: 2.6em; border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(0, 0, 0, .65), transparent); filter: blur(6px); }
+.cs-body { --rx: 10deg; --ry: -16deg; position: absolute; left: 1em; top: 3.4em; width: 28em; height: 13em; transform-style: preserve-3d;
+  transform: rotateX(var(--rx)) rotateY(var(--ry)); transition: transform .5s cubic-bezier(.2, .8, .2, 1); }
+.cs-scene.tracking .cs-body { transition-duration: .12s; }
+@media (prefers-reduced-motion: no-preference) {
+  .cs-scene:not(.tracking) .cs-body { animation: cs-sway 9s ease-in-out infinite; }
+}
+@keyframes cs-sway {
+  0%, 100% { transform: rotateX(10deg) rotateY(-16deg) translateY(0); }
+  50% { transform: rotateX(6deg) rotateY(12deg) translateY(-.5em); }
+}
+/* el grosor: copias de la silueta hacia atras, cada vez mas oscuras */
+.cs-layer, .cs-face { position: absolute; inset: 0; border-radius: 6.5em / 6.5em; }
+.cs-layer { transform: translateZ(calc(var(--i) * -.13em)); background: hsl(145 22% calc(16% - var(--i) * .9%)); }
+.cs-layer:last-of-type { box-shadow: 0 1.5em 2.5em rgba(0, 0, 0, .55); }
+.cs-face { background:
+    radial-gradient(70% 90% at 30% 0%, rgba(255, 255, 255, .13), transparent 60%),
+    linear-gradient(180deg, #24392c 0%, #172820 55%, #0f1c15 100%);
+  box-shadow: inset 0 .12em 0 rgba(255, 255, 255, .14), inset 0 -.25em .6em rgba(0, 0, 0, .45), inset 0 0 0 .08em rgba(155, 225, 93, .14); }
+/* pantalla */
+.cs-bezel { position: absolute; left: 50%; top: 50%; width: 15.6em; height: 9.6em; transform: translate(-50%, -50%) translateZ(.05em); border-radius: 1em;
+  background: #050a07; padding: .55em; box-shadow: inset 0 0 0 .1em rgba(255, 255, 255, .06), 0 0 2.4em rgba(95, 210, 110, .18); }
+.cs-display { position: relative; width: 100%; height: 100%; border-radius: .5em; overflow: hidden; background: #0b1d12; }
+.cs-display::after { content: ""; position: absolute; inset: 0; pointer-events: none; /* reflejo del vidrio */
+  background: linear-gradient(115deg, rgba(255, 255, 255, .16) 0%, rgba(255, 255, 255, 0) 38%, rgba(255, 255, 255, 0) 70%, rgba(255, 255, 255, .05)); }
+.cs-game { position: absolute; inset: -.4em; background: center / cover no-repeat; filter: saturate(1.1) brightness(.82); transition: background-image .4s; }
+.cs-game.empty, .cs-game:not([style*="url"]) { background: radial-gradient(circle at 30% 30%, #2f7d45, #0b1d12 70%); }
+@media (prefers-reduced-motion: no-preference) { .cs-game { animation: cs-pan 14s ease-in-out infinite alternate; } }
+@keyframes cs-pan { from { transform: scale(1.08) translateX(-3%); } to { transform: scale(1.08) translateX(3%); } }
+.cs-hud { position: absolute; left: .45em; bottom: .4em; display: flex; align-items: center; gap: .3em; font-size: .6em; font-weight: 800; color: #dff7d9;
+  padding: .2em .55em .2em .3em; border-radius: 99px; background: rgba(0, 0, 0, .45); }
+.hero .cs-hud img { width: 1.3em; height: 1.3em; }
+/* el aviso de Greeny dentro del juego, como en la consola */
+.cs-pop { position: absolute; right: .45em; top: .45em; width: 10.4em; display: flex; align-items: center; gap: .4em; padding: .35em .5em .35em .35em;
+  border-radius: .55em; background: linear-gradient(180deg, rgba(20, 38, 27, .96), rgba(8, 18, 12, .96)); border: .07em solid rgba(155, 225, 93, .45);
+  box-shadow: 0 .4em 1em rgba(0, 0, 0, .5); opacity: 0; transform: translateX(110%); }
+.cs-pop[data-tier="oro"] { border-color: rgba(247, 201, 30, .7); }
+.cs-pop[data-tier="plata"] { border-color: rgba(210, 220, 230, .6); }
+.cs-pop[data-tier="bronce"] { border-color: rgba(224, 146, 80, .65); }
+.cs-pop.in { animation: cs-pop 4s cubic-bezier(.2, .9, .2, 1) forwards; }
+@keyframes cs-pop { 0% { opacity: 0; transform: translateX(110%); } 10%, 82% { opacity: 1; transform: none; } 100% { opacity: 0; transform: translateX(110%); } }
+.hero .cs-pop .icon { width: 1.9em; height: 1.9em; flex: none; }
+.hero .cs-pop .icon img { width: 1.9em; height: 1.9em; flex: none; order: 0; justify-self: auto; }
+.cs-pop-text { display: grid; min-width: 0; line-height: 1.15; font-size: .58em; color: #f2f7f1; }
+.cs-pop-text b { font-size: .78em; white-space: nowrap; letter-spacing: .08em; text-transform: uppercase; color: #9be15d; }
+/* controles: cruceta y sticks propios, nada de mandos que se separan */
+.cs-dpad { position: absolute; left: 2.9em; top: 2.5em; width: 2.9em; height: 2.9em; transform: translateZ(.15em);
+  background: linear-gradient(#0a120d, #0a120d) center / 1em 100% no-repeat, linear-gradient(#0a120d, #0a120d) center / 100% 1em no-repeat;
+  filter: drop-shadow(0 .12em 0 rgba(0, 0, 0, .6)) drop-shadow(0 -.05em 0 rgba(255, 255, 255, .08)); }
+.cs-stick { position: absolute; bottom: 2em; width: 2.6em; height: 2.6em; border-radius: 50%; transform: translateZ(.3em);
+  background: radial-gradient(circle at 40% 35%, #2e3f34, #0b130e 70%);
+  box-shadow: 0 0 0 .22em #0a120d, 0 0 0 .32em rgba(155, 225, 93, .35), 0 .25em .4em rgba(0, 0, 0, .6); }
+.cs-stick.l { left: 3.05em; }
+.cs-stick.r { right: 3.05em; }
+.cs-abxy { position: absolute; right: 2.65em; top: 2.25em; width: 3.4em; height: 3.4em; transform: translateZ(.15em); }
+.cs-abxy span { position: absolute; width: 1.05em; height: 1.05em; border-radius: 50%; box-shadow: 0 .12em 0 rgba(0, 0, 0, .65), inset 0 .08em 0 rgba(255, 255, 255, .35); }
+.cs-abxy .b1 { left: 1.17em; top: 0; background: #9be15d; }
+.cs-abxy .b2 { right: 0; top: 1.17em; background: #35c24a; }
+.cs-abxy .b3 { left: 1.17em; bottom: 0; background: #1f8f33; }
+.cs-abxy .b4 { left: 0; top: 1.17em; background: #f7c91e; }
+.cs-mini { position: absolute; top: 1.5em; width: .8em; height: .32em; border-radius: 99px; background: #0a120d; transform: translateZ(.08em); }
+.cs-mini.l { left: 7.4em; }
+.cs-mini.r { right: 7.4em; }
+.cs-grille { position: absolute; bottom: 1.1em; display: none; width: 1.6em; height: .9em; opacity: .5;
+  background: radial-gradient(circle, #050a07 .09em, transparent .11em) 0 0 / .32em .3em; }
+.cs-grille.l { left: 2.4em; }
+.cs-grille.r { right: 2.4em; }
+.hero .cs-leaf { position: absolute; left: 50%; bottom: .9em; width: 1.05em; height: 1.05em; margin-left: -.52em; opacity: .85; transform: translateZ(.05em); }
+/* premios que salen de la pantalla hacia fuera */
+.cs-floats { position: absolute; left: 50%; top: 50%; transform-style: preserve-3d; pointer-events: none; }
+.hero .cs-float { position: absolute; left: -1.6em; top: -1.6em; width: 3.2em; height: 3.2em; object-fit: contain; opacity: 0;
+  filter: drop-shadow(0 .6em .8em rgba(0, 0, 0, .45)); animation: cs-out var(--t) cubic-bezier(.15, .7, .3, 1) forwards; }
+@keyframes cs-out {
+  0% { opacity: 0; transform: translate3d(0, 0, .2em) scale(.15) rotate(0); }
+  12% { opacity: 1; }
+  70% { opacity: .95; }
+  100% { opacity: 0; transform: translate3d(var(--dx), var(--dy), var(--dz)) scale(var(--s)) rotate(var(--rot)); }
+}
+@media (max-width: 1100px) { .cs-scene { font-size: 13px; } }
+@media (max-width: 760px) {
+  .cs-scene { font-size: min(13px, calc((100vw - 32px) / 30)); margin: 0 auto -2em; }
+}
