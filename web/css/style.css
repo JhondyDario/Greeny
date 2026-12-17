@@ -1682,16 +1682,10 @@ html, body { overflow-x: clip; } /* los premios que flotan no deben abrir scroll
 .cs-display { position: relative; width: 100%; height: 100%; border-radius: .5em; overflow: hidden; background: #0b1d12; }
 .cs-display::after { content: ""; position: absolute; inset: 0; pointer-events: none; /* reflejo del vidrio */
   background: linear-gradient(115deg, rgba(255, 255, 255, .16) 0%, rgba(255, 255, 255, 0) 38%, rgba(255, 255, 255, 0) 70%, rgba(255, 255, 255, .05)); }
-.cs-game { position: absolute; inset: -.4em; overflow: hidden; filter: saturate(1.1) brightness(.86);
-  background: radial-gradient(circle at 85% 15%, #3a9a55, #14402a 55%, #0b1d12 90%); }
-/* relleno: la caratula borrosa abajo a la izquierda y el verde arriba a la derecha, con un corte en diagonal; encima, la caratula entera sin recortar */
-.cs-game::before, .cs-game::after { content: ""; position: absolute; background: var(--cover, none) center / cover no-repeat; transition: opacity .4s; }
-.cs-game::before { inset: -12%; filter: blur(.9em) saturate(1.3); opacity: .85;
-  -webkit-mask-image: linear-gradient(to top right, #000 47%, transparent 53%); mask-image: linear-gradient(to top right, #000 47%, transparent 53%); }
-.cs-game::after { inset: .4em; background-size: contain; filter: drop-shadow(0 .3em .8em rgba(0, 0, 0, .55)); }
-.cs-game.empty::before, .cs-game.empty::after { opacity: 0; }
+.cs-game { position: absolute; inset: -.4em; background: center / cover no-repeat; filter: saturate(1.1) brightness(.82); transition: background-image .4s; }
+.cs-game.empty, .cs-game:not([style*="url"]) { background: radial-gradient(circle at 30% 30%, #2f7d45, #0b1d12 70%); }
 @media (prefers-reduced-motion: no-preference) { .cs-game { animation: cs-pan 14s ease-in-out infinite alternate; } }
-@keyframes cs-pan { from { transform: scale(1.02); } to { transform: scale(1.07); } }
+@keyframes cs-pan { from { transform: scale(1.08) translateX(-3%); } to { transform: scale(1.08) translateX(3%); } }
 .cs-hud { position: absolute; left: .45em; bottom: .4em; display: flex; align-items: center; gap: .3em; font-size: .6em; font-weight: 800; color: #dff7d9;
   padding: .2em .55em .2em .3em; border-radius: 99px; background: rgba(0, 0, 0, .45); }
 .hero .cs-hud img { width: 1.3em; height: 1.3em; }
@@ -1793,4 +1787,13 @@ html, body { overflow-x: clip; } /* los premios que flotan no deben abrir scroll
   .rt-spot .avatar { width: 44px; height: 44px; } .rt-spot.p1 .avatar { width: 52px; height: 52px; }
   .rt-spot strong { font-size: .85rem; }
   .rt-medal { width: 22px; height: 22px; top: 6px; left: 6px; }
+}
+/* ranking en el celular: la medalla al lado del texto y la cuenta atras sin partirse */
+.rank-me .grow { flex: 1 1 0; min-width: 0; }
+.week-bar { display: block; }
+.week-bar .hot-dot { margin-right: 6px; vertical-align: 1px; }
+.week-bar strong, .rt-head p strong { white-space: nowrap; }
+@media (max-width: 640px) {
+  .rank-me.cta img { width: 40px; height: 40px; }
+  .rank-me.cta .btn { flex: 1 0 100%; }
 }
