@@ -1758,42 +1758,37 @@ html, body { overflow-x: clip; } /* los premios que flotan no deben abrir scroll
   .rank-me.cta .btn { width: 100%; text-align: center; }
 }
 
-.rank-teaser { margin: 28px 0; padding: 22px; background: radial-gradient(circle at 85% 0%, rgba(247, 201, 30, .16), transparent 55%), var(--card); }
-.rt-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
-.rt-head h2 { margin: 2px 0 4px; }
-.rt-head p { margin: 0; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
-.rt-head .hot-dot { margin-right: 2px; }
-.rt-podium { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 18px 0 14px; }
-.rt-spot { position: relative; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 16px 8px 12px; border-radius: 16px; min-width: 0;
-  text-decoration: none; color: var(--ink); background: rgba(255, 255, 255, .04); border: 1px solid var(--line); transition: transform .2s, border-color .2s; }
-.rt-spot:hover { transform: translateY(-3px); border-color: rgba(67, 208, 88, .5); }
-.rt-spot.p1 { background: linear-gradient(180deg, rgba(247, 201, 30, .18), rgba(247, 201, 30, .02)); border-color: rgba(247, 201, 30, .45); }
-.rt-spot.me strong { color: var(--yellow); }
-.rt-spot .avatar { width: 58px; height: 58px; font-size: 1.4rem; }
-.rt-spot.p1 .avatar { width: 70px; height: 70px; }
-.rt-spot strong { font-family: var(--display); font-weight: 600; max-width: 100%; }
-.rt-medal { position: absolute; top: 8px; left: 8px; width: 28px; height: 28px; }
+.rank-strip { margin: 22px 0; padding: 14px 16px; }
+.rank-strip .rt-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.rt-title { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 12px; }
+.rt-title > strong { font-family: var(--display); font-weight: 600; font-size: 1.1rem; }
+.rt-title b { color: #ffb37a; white-space: nowrap; }
+.rt-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 12px 0 10px; }
+.rt-row { display: flex; align-items: center; gap: 8px; min-width: 0; padding: 6px 10px; border-radius: 12px; text-decoration: none; color: var(--ink);
+  background: rgba(255, 255, 255, .04); border: 1px solid var(--line); transition: border-color .2s; }
+.rt-row:hover { border-color: rgba(67, 208, 88, .5); }
+.rt-row .avatar { width: 30px; height: 30px; font-size: .8rem; flex: none; }
+.rt-row strong { flex: 1; min-width: 0; font-weight: 700; font-size: .92rem; }
+.rt-row.me strong { color: var(--yellow); }
+.rt-medal { width: 22px; height: 22px; flex: none; }
 .rt-pts { font-family: var(--display); font-weight: 700; color: var(--yellow); }
-.rt-pts small { color: var(--muted); font-weight: 600; font-size: .75rem; }
-.rt-me { display: block; padding: 10px 14px; border-radius: 12px; text-align: center; text-decoration: none; color: var(--ink);
-  background: rgba(67, 208, 88, .12); border: 1px solid rgba(67, 208, 88, .35); }
-.rt-me:hover { background: rgba(67, 208, 88, .2); }
+.rt-me { display: block; font-size: .92rem; text-decoration: none; color: var(--muted); }
+.rt-me:hover { color: var(--ink); }
 .rt-me strong { color: #7cf08d; }
 @media (max-width: 640px) {
-  .rank-teaser { padding: 16px; }
-  .rt-head { flex-direction: column; }
-  .rt-podium { gap: 6px; }
-  .rt-spot { padding: 14px 4px 10px; }
-  .rt-spot .avatar { width: 44px; height: 44px; } .rt-spot.p1 .avatar { width: 52px; height: 52px; }
-  .rt-spot strong { font-size: .85rem; }
-  .rt-medal { width: 22px; height: 22px; top: 6px; left: 6px; }
+  .rank-strip { padding: 12px; }
+  .rt-list { grid-template-columns: 1fr; gap: 6px; }
+  .rt-row { padding: 5px 10px; }
 }
+
 /* ranking en el celular: la medalla al lado del texto y la cuenta atras sin partirse */
 .rank-me .grow { flex: 1 1 0; min-width: 0; }
 .week-bar { display: block; }
 .week-bar .hot-dot { margin-right: 6px; vertical-align: 1px; }
-.week-bar strong, .rt-head p strong { white-space: nowrap; }
+.week-bar strong { white-space: nowrap; }
 @media (max-width: 640px) {
   .rank-me.cta img { width: 40px; height: 40px; }
   .rank-me.cta .btn { flex: 1 0 100%; }
 }
+.rank-strip .rt-head .btn { white-space: nowrap; flex: none; }
+.rt-title .hot-dot { margin-right: 2px; }
