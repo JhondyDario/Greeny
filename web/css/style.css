@@ -1584,7 +1584,7 @@ main.wrap h2:has(> img)::before { display: none; }
 @media (min-width: 900px) {
   /* preguntas y secciones de "Como funciona" en dos columnas; la abierta ocupa todo el ancho */
   .faq { display: grid; grid-template-columns: 1fr 1fr; column-gap: 12px; align-items: start; }
-  .faq > h2, .faq > .faq-more { grid-column: 1 / -1; }
+  .faq > h2, .faq > .faq-more, .faq > .shelf-head { grid-column: 1 / -1; }
   .how-grid { display: grid; grid-template-columns: 1fr 1fr; column-gap: 14px; align-items: start; }
   .how-grid > .how-section[open] { grid-column: 1 / -1; }
   /* ranking: del 4 en adelante, dos por fila */
