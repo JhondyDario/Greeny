@@ -1342,9 +1342,9 @@ h3, .faq-item summary, .ach-tile-name, .shelf-name { font-weight: 600; }
 .btn, .tab { font-weight: 600; letter-spacing: .01em; }
 
 /* titulos de seccion con una hojita, como la de la mascota */
-main.wrap > h2, .shelf-head h2, .showcase > h2, .faq > h2, .sec-head h2, main.wrap > section > h2:first-child {
+main.wrap > h2, .ach-head h2, .shelf-head h2, .showcase > h2, .faq > h2, .sec-head h2, main.wrap > section > h2:first-child {
   display: flex; align-items: center; gap: 10px; }
-main.wrap > h2::before, .shelf-head h2::before, .showcase > h2::before, .faq > h2::before, .sec-head h2::before,
+main.wrap > h2::before, .ach-head h2::before, .shelf-head h2::before, .showcase > h2::before, .faq > h2::before, .sec-head h2::before,
 main.wrap > section > h2:first-child::before {
   content: ""; width: 13px; height: 13px; flex: none; border-radius: 0 75% 0 75%; transform: rotate(-12deg);
   background: linear-gradient(135deg, var(--leaf), #2fb344); box-shadow: 0 0 14px rgba(155, 225, 93, .45); }
@@ -1967,3 +1967,7 @@ label.set-row { cursor: pointer; }
 .ach-head { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px 16px; margin: 36px 0 18px; padding-bottom: 12px; border-bottom: 2px solid var(--line); }
 .ach-head h2 { margin: 0; }
 .ach-head .ach-filters { margin: 0 0 0 auto; padding: 0; border: 0; justify-content: flex-end; }
+.ach-grid.ach-grid3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 900px) { .ach-grid.ach-grid3 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .ach-grid.ach-grid3 { grid-template-columns: 1fr; } }
+.ach-compact .ach-date { margin-left: auto; }
