@@ -37,7 +37,7 @@ Play your games as usual and Greeny lets you know **the moment you earn an achie
 - 💬 **Comments** on every supported game.
 - 🎮 **In-game view** through Tesla (optional): check your achievements and progress without leaving the game.
 - 🧩 **Ports & homebrew**: with the open-source [Greeny SDK](sdk/), homebrew games and ports get achievements too.
-- 🌗 English, Spanish, French, Russian, Simplified Chinese and Polish; light and dark themes, music and sounds.
+- 🌗 English, Spanish, French, Portuguese, Russian, Simplified Chinese and Polish, achievements included; light and dark themes, music and sounds.
 
 ## In action
 
@@ -83,17 +83,48 @@ Play your games as usual and Greeny lets you know **the moment you earn an achie
 
 <p align="center"><img src="docs/img/juegos_iniciales.png" alt="Greeny mascots celebrating with gold, silver and bronze trophies" width="100%"></p>
 
-<div align="center">
+<p align="center">20 games are already <b>Perfect</b>, with their full achievement list.</p>
+
+<table align="center">
+<tr valign="top">
+<td>
+
 <table>
-  <tr><th>Game</th><th>Achievements</th></tr>
+  <tr><th>Switch games</th><th>Achievements</th></tr>
   <tr><td>Super Mario 3D World + Bowser's Fury</td><td align="center">76</td></tr>
   <tr><td>Mario Kart 8 Deluxe</td><td align="center">54</td></tr>
-  <tr><td>Super Smash Bros. Ultimate</td><td align="center">47</td></tr>
+  <tr><td>Mighty Morphin Power Rangers: Rita's Rewind</td><td align="center">45</td></tr>
+  <tr><td>Super Smash Bros. Ultimate</td><td align="center">44</td></tr>
+  <tr><td>Overcooked! 2</td><td align="center">39</td></tr>
+  <tr><td>Mario Strikers: Battle League</td><td align="center">38</td></tr>
   <tr><td>Super Mario Bros. Wonder</td><td align="center">36</td></tr>
+  <tr><td>Dragon Ball FighterZ</td><td align="center">35</td></tr>
+  <tr><td>Super Mario Party Jamboree</td><td align="center">34</td></tr>
+  <tr><td>Mario Tennis Aces</td><td align="center">34</td></tr>
+  <tr><td>Luigi's Mansion 3</td><td align="center">34</td></tr>
+  <tr><td>Nintendo Switch Sports</td><td align="center">31</td></tr>
 </table>
-</div>
 
-New games are added regularly. See the **[Games](https://jhondydario.github.io/Greeny/#/juegos)** page for the full list and the status of each one.
+</td>
+<td>
+
+<table>
+  <tr><th>Ports</th><th>Achievements</th></tr>
+  <tr><td>Super Mario 64</td><td align="center">46</td></tr>
+  <tr><td>Super Metroid</td><td align="center">33</td></tr>
+  <tr><td>Celeste Classic</td><td align="center">32</td></tr>
+  <tr><td>Sonic Mania</td><td align="center">32</td></tr>
+  <tr><td>The Legend of Zelda: A Link to the Past</td><td align="center">31</td></tr>
+  <tr><td>Cave Story</td><td align="center">31</td></tr>
+  <tr><td>Perfect Dark</td><td align="center">31</td></tr>
+  <tr><td>Mega Man X</td><td align="center">31</td></tr>
+</table>
+
+</td>
+</tr>
+</table>
+
+More games are in testing and new ones are added regularly. See the **[Games](https://jhondydario.github.io/Greeny/#/juegos)** page for the full list and the status of each one.
 
 ## Roadmap
 
