@@ -1962,3 +1962,8 @@ label.set-row { cursor: pointer; }
 .ach-compact .ach-tile-tags { padding-top: 2px; }
 .ach-compact .ach-state { margin-left: auto; font-size: .72rem; }
 @media (max-width: 720px) { .ach-grid:has(.ach-compact) { grid-template-columns: 1fr; } .ach-tile-head { grid-template-columns: 44px minmax(0, 1fr); } .ach-tile-head .icon { width: 44px; height: 44px; } }
+
+/* "Logros" y los filtros de medalla en la misma fila, los filtros pegados a la derecha */
+.ach-head { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px 16px; margin: 36px 0 18px; padding-bottom: 12px; border-bottom: 2px solid var(--line); }
+.ach-head h2 { margin: 0; }
+.ach-head .ach-filters { margin: 0 0 0 auto; padding: 0; border: 0; justify-content: flex-end; }
