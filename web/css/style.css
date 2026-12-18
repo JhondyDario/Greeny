@@ -1837,3 +1837,14 @@ html, body { overflow-x: clip; } /* los premios que flotan no deben abrir scroll
 }
 .shelf-sub { white-space: nowrap; }
 @media (max-width: 600px) { .shelf-sub { font-size: .76rem; } }
+
+/* perfil: juegos en cuadricula con barra; el tipo como iconito de color en la esquina de la caratula */
+.profile-game { position: relative; }
+.profile-game .bar { margin-top: 8px; }
+.profile-game > .game-meta:last-child { margin-top: 6px; }
+.kind-dot { position: absolute; top: 8px; right: 8px; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center;
+  border: 1px solid; backdrop-filter: blur(6px); box-shadow: 0 2px 8px rgba(0, 0, 0, .35); margin: 0 !important; }
+.kind-dot.kind-port { background: rgba(91, 33, 182, .85); border-color: rgba(167, 139, 250, .8); }
+.kind-dot.kind-switch { background: rgba(185, 0, 15, .85); border-color: rgba(255, 90, 100, .8); }
+.kind-dot.kind-third { background: rgba(29, 78, 216, .85); border-color: rgba(96, 165, 250, .8); }
+.kind-dot img { width: 20px; height: 20px; display: block; }
