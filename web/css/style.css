@@ -1509,8 +1509,14 @@ main.wrap h2:has(> img)::before { display: none; }
 .road-third .ring-val { stroke: var(--yellow); filter: drop-shadow(0 0 6px rgba(247, 201, 30, .45)); }
 .road-port .ring-val { stroke: #4fb3ff; filter: drop-shadow(0 0 6px rgba(79, 179, 255, .45)); }
 @media (prefers-reduced-motion: reduce) { .ring-val { transition: none; } }
-@media (max-width: 760px) { .road150 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px 8px; }
-  .road-all { grid-column: 1 / -1; } .road-part > .small { font-size: .72rem; } }
+/* celular: los 4 anillos en una sola fila; el total un poco mas grande y los aros se encogen a su columna */
+@media (max-width: 760px) { .road150 { display: grid; grid-template-columns: minmax(0, 1.3fr) repeat(3, minmax(0, 1fr)); gap: 6px; align-items: start; }
+  .road-part { min-width: 0; }
+  .road-ring svg { width: 100%; height: auto; }
+  .road-part .road-ring { width: 100% !important; height: auto !important; aspect-ratio: 1; max-width: 84px; } .road-all .road-ring { max-width: 104px; }
+  .road-part > .small { font-size: .66rem; line-height: 1.2; }
+  .road-part .ring-in b { font-size: .8rem; } .road-all .ring-in b, .road-pct { font-size: 1.2rem; }
+  .road-all .ring-in .small { font-size: .62rem; } }
 /* Juegos: buscador y vista en una fila, estados debajo; sin rayas separadoras */
 .games-bar { display: flex; align-items: center; gap: 10px 14px; flex-wrap: wrap; margin: 0 0 10px; }
 .games-bar .games-search-box { flex: 1 1 300px; max-width: none; margin: 0; }
