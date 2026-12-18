@@ -1851,3 +1851,96 @@ html, body { overflow-x: clip; } /* los premios que flotan no deben abrir scroll
 .game-ach { text-align: center; margin-top: 6px; font-weight: 600; }
 .game-ach.done { color: #43d058; }
 .profile-level { grid-column: 1 / -1; width: 100%; padding-top: 16px; border-top: 1px solid var(--line); text-align: left; }
+
+/* ---------- Ajustes (2026-12): cabecera con tu foto, menu al lado y grupos con filas ---------- */
+.set-hero { display: flex; align-items: center; gap: 18px; padding: 20px 22px; margin-top: 8px; }
+.set-hero .avatar.big { width: 72px; height: 72px; font-size: 1.8rem; }
+.set-hero-avatar { line-height: 0; flex: none; }
+.set-hero-main { display: grid; gap: 2px; min-width: 0; flex: 1; }
+.set-kicker { font-size: .78rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--leaf, #9be15d); }
+.set-hero-name { font-family: var(--display); font-size: 1.6rem; line-height: 1.15; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.set-group { border: 1px solid var(--line); border-radius: 18px; background: rgba(255, 255, 255, .03); margin: 0 0 16px; overflow: hidden; }
+.set-head { padding: 16px 20px 4px; }
+.set-head h2 { margin: 0; font-size: 1.05rem; }
+.set-head h2::before { display: none !important; }
+.set-head p { margin: 4px 0 0; color: var(--muted); font-size: .9rem; }
+.set-body { padding: 8px 20px 16px; }
+.set-row { display: flex; align-items: center; gap: 14px; padding: 14px 0; border-top: 1px solid var(--line); }
+.set-body > .set-row:first-child { border-top: 0; }
+label.set-row { cursor: pointer; }
+.set-text { display: grid; gap: 2px; flex: 1; min-width: 0; }
+.set-text strong { font-weight: 700; }
+.set-text span { color: var(--muted); font-size: .88rem; }
+.set-empty { margin: 8px 0 4px; }
+.set-row .device-icon { width: 40px; height: 40px; flex: none; }
+.btn.ghost-danger { background: none; color: var(--red); box-shadow: inset 0 0 0 1.5px rgba(255, 128, 133, .45) !important; }
+.btn.ghost-danger:hover { background: rgba(255, 90, 100, .12); }
+/* fotos: mas chicas y en filas parejas; la elegida con anillo amarillo */
+.set-group .avatar-picker { grid-template-columns: repeat(auto-fill, minmax(54px, 1fr)); gap: 10px; max-width: none; padding-top: 6px; }
+/* tu informacion: dos campos por fila, la frase y el pais a lo ancho */
+.set-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 18px; padding-top: 8px; }
+.set-fields .wide { grid-column: 1 / -1; }
+.set-fields label, .set-country { display: grid; gap: 6px; font-weight: 700; }
+.set-fields .hint, .set-country .hint { font-weight: 400; }
+.set-country { margin-top: 16px; }
+.at-input { display: flex; align-items: center; border: 1px solid var(--line); border-radius: 12px; background: rgba(0, 0, 0, .18); padding-left: 12px; }
+.at-input > span { color: var(--muted); font-weight: 700; }
+.at-input input { border: 0 !important; background: none !important; box-shadow: none !important; flex: 1; min-width: 0; padding-left: 4px; }
+.at-input:focus-within { outline: 2px solid var(--green); outline-offset: 1px; }
+.country-pick { border: 1px solid var(--line); border-radius: 14px; background: rgba(0, 0, 0, .12); }
+.country-pick > summary { list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 12px; cursor: pointer; }
+.country-pick > summary::-webkit-details-marker { display: none; }
+.country-pick[open] > summary .btn { visibility: hidden; }
+.country-pick .flag-grid { padding: 4px 12px 12px; max-width: none; }
+.country-now { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; }
+.country-now img { border-radius: 4px; }
+/* el boton de guardar del perfil: abajo a la derecha, despues de los grupos */
+.set-form { gap: 0; }
+.set-form > div:last-child { display: flex; justify-content: flex-end; }
+.set-form [role="status"]:not(:empty) { margin-bottom: 10px; }
+/* formularios de una sola linea: el campo y su boton juntos */
+.set-inline { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 6px 12px; }
+.set-inline > label { grid-column: 1; display: grid; gap: 6px; font-weight: 700; }
+.set-inline > label .hint { font-weight: 400; }
+.set-inline > [role="status"] { grid-column: 1 / -1; grid-row: 2; }
+.set-inline > div:last-child { grid-column: 2; grid-row: 1; }
+.set-inline input.code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 1.3rem; letter-spacing: .3em; text-transform: uppercase; max-width: 260px; }
+.friend-code-big { display: flex; align-items: center; gap: 12px; padding: 8px 0 4px; }
+.friend-code-big code { font-size: 1.6rem; font-weight: 800; letter-spacing: .06em; padding: 8px 16px; border-radius: 12px; background: rgba(0, 0, 0, .25); border: 1px solid var(--line); }
+.set-discord { width: 40px; height: 40px; flex: none; border-radius: 12px; display: grid; place-items: center; background: #5865f2; color: #fff; }
+.danger-zone { border-color: rgba(255, 90, 100, .4); background: rgba(255, 60, 70, .05); }
+.danger-zone .set-head h2 { color: #ff8a90; }
+@media (max-width: 720px) {
+  .set-hero { padding: 16px; gap: 14px; }
+  .set-hero .avatar.big { width: 56px; height: 56px; }
+  .set-hero-name { font-size: 1.25rem; }
+  .set-fields { grid-template-columns: 1fr; }
+  .set-head { padding: 14px 16px 2px; }
+  .set-body { padding: 6px 16px 14px; }
+  .set-row { flex-wrap: wrap; }
+  .set-row > .btn { margin-left: auto; }
+  .set-inline { grid-template-columns: 1fr; }
+  .set-inline > div:last-child { grid-column: 1; grid-row: auto; }
+  .set-inline > [role="status"] { grid-row: auto; }
+  .set-inline input.code { max-width: none; }
+}
+.set-row input.switch { width: 62px !important; min-width: 62px; height: 30px; padding: 0; flex: none; }
+.at-input input:not([type=checkbox]):not([type=radio]) { border: 0 !important; background: none !important; box-shadow: none !important; padding-left: 4px; }
+.set-row .set-text { flex: 1 1 220px; }
+@media (max-width: 720px) {
+  .set-hero { flex-wrap: wrap; }
+  .set-hero > .btn { width: 100%; text-align: center; justify-content: center; }
+}
+
+/* perfil (2026-12): la barra y los puntos sobre el pie de la caratula */
+.grid.games > .profile-game > .pg-art { position: relative; margin: 0; line-height: 0; }
+.profile-game .pg-art > .cover { margin: 0; border-radius: 0; width: 100%; aspect-ratio: 1; }
+.pg-over { position: absolute; left: 0; right: 0; bottom: 0; padding: 34px 10px 10px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px;
+  background: linear-gradient(180deg, transparent, rgba(4, 14, 8, .82) 55%); line-height: 1.2; }
+.pg-over .bar { flex: 1 1 100%; margin: 0; height: 8px; background: rgba(255, 255, 255, .18); }
+.pg-pts { display: inline-flex; align-items: center; gap: 4px; padding: 3px 9px 3px 6px; border-radius: 999px; font-weight: 800; font-size: .8rem;
+  background: rgba(247, 201, 30, .95); color: #2a2000; box-shadow: 0 2px 6px rgba(0, 0, 0, .35); }
+.pg-time { margin-left: auto; font-size: .75rem; font-weight: 700; color: rgba(255, 255, 255, .85); }
+.profile-game .game-ach { margin-top: 4px; }
+.profile-game.done { box-shadow: inset 0 0 0 1.5px rgba(67, 208, 88, .55); }
+.profile-game .pill.no { justify-self: center; margin: 6px auto 0; }
