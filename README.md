@@ -48,7 +48,8 @@ Play your games as usual and Greeny lets you know **the moment you earn an achie
 <img src="docs/img/sm64_port_achievement.gif" alt="An achievement unlocking in the Super Mario 64 port" width="49%">
 </p>
 
-## Screenshots
+<details>
+<summary><b>More screenshots</b> (app, Tesla overlay, pop-ups)</summary>
 
 <p align="center"><img src="docs/img/tesla_demo.webp" alt="Browsing Greeny achievements and progress in Tesla during Super Mario 3D World" width="80%"><br><sub><b>Greeny in Tesla</b> – browse your achievements and your progress on each one in the middle of a game.</sub></p>
 
@@ -79,9 +80,9 @@ Play your games as usual and Greeny lets you know **the moment you earn an achie
   </tr>
 </table>
 
-## Supported games
+</details>
 
-<p align="center"><img src="docs/img/juegos_iniciales.png" alt="Greeny mascots celebrating with gold, silver and bronze trophies" width="100%"></p>
+## Supported games
 
 <p align="center">20 games are already <b>Perfect</b>, with their full achievement list.</p>
 
@@ -128,6 +129,9 @@ More games are in testing and new ones are added regularly. See the **[Games](ht
 
 ## Roadmap
 
+<details>
+<summary><b>What is coming</b></summary>
+
 - 🤝 Group achievements to earn together with your friends.
 - 🎮 Many more achievements in many more games.
 - 💻 Achievements in the PC and Android ports of games that came out on Switch (decompilations and recompilations,
@@ -140,6 +144,8 @@ More games are in testing and new ones are added regularly. See the **[Games](ht
 - 📱 Android and iOS apps.
 - 🏠 A dedicated domain for the website.
 - ✨ And much more.
+
+</details>
 
 ## Installation
 
@@ -190,35 +196,10 @@ Yes! Join the <a href="https://discord.gg/4KU8C9bEHy">Discord</a> to become a te
 **More technical questions** (RAM usage, homebrew games, emulators, Switch 2, save files): see the
 **[Technical FAQ](FAQ.md)**.
 
-## Community
-
-<div align="center">
-
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <a href="https://discord.gg/4KU8C9bEHy"><img src="https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white&style=for-the-badge" alt="Join the Discord"></a><br>
-      <sub>News, help, game requests and testing.</sub>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://jhondydario.github.io/Greeny/"><img src="https://img.shields.io/badge/Website-visit-0EA5E9?style=for-the-badge" alt="Visit the website"></a><br>
-      <sub>Profiles, rankings, comments and every supported game.</sub>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://github.com/JhondyDario/Greeny/issues"><img src="https://img.shields.io/badge/Issues-report-E5484D?logo=github&logoColor=white&style=for-the-badge" alt="Report a problem"></a><br>
-      <sub>Found a bug or an achievement that does not unlock? Tell us.</sub>
-    </td>
-  </tr>
-</table>
-
-</div>
-
 ## Integrations
 
-Greeny is built to be extended. HOME menus, launchers, overlays and other homebrew can show Greeny achievements
-— much like RetroAchievements lives inside many emulators while staying one project — as long as Greeny stays
-the source and is credited as **"Achievements by Greeny"**. See [INTEGRATIONS.md](INTEGRATIONS.md) for what is
-allowed and the files you can read.
+HOME menus, launchers, overlays and other homebrew can show Greeny achievements, as long as Greeny stays the
+source and is credited as **"Achievements by Greeny"**. See [INTEGRATIONS.md](INTEGRATIONS.md).
 
 ## <img src="docs/img/ports.png" alt="" width="36" align="top"> Ports & homebrew: add Greeny to your game
 
@@ -234,6 +215,9 @@ same pop-ups, app, profile and Tesla overlay as with retail games, and it takes 
 Full guide: **[Greeny SDK](sdk/)**. Port and homebrew developers are very welcome: if you maintain a port on
 GitHub and want achievements in it, open an issue and we'll help you set it up.
 
+<details>
+<summary><b>Port screenshots</b></summary>
+
 <table>
   <tr>
     <td width="50%"><img src="docs/img/sm64_achievements_on.jpg" alt="Achievements on when the Super Mario 64 port starts"><br><sub><b>Super Mario 64 (sm64ex)</b> – the first port with Greeny: 46 achievements.</sub></td>
@@ -245,9 +229,10 @@ GitHub and want achievements in it, open an issue and we'll help you set it up.
   </tr>
   <tr>
     <td width="50%"><img src="docs/img/port_zelda3_en.jpg" alt="Achievement unlocked in the Zelda: A Link to the Past port"><br><sub><b>Zelda: A Link to the Past</b> – 31 achievements: pendants, crystals, swords and Ganon.</sub></td>
-    <td width="50%"><sub><b>Coming next</b> – Ocarina of Time (Ship of Harkinian), Star Fox 64 (Starship), Perfect Dark and Sonic Mania.</sub></td>
   </tr>
 </table>
+
+</details>
 
 Play them:
 
@@ -274,16 +259,7 @@ The Tesla overlay source code is published with each release under GPL-2.0. The 
 Greeny is free and made by one person in their spare time.<br>
 There are many ways to help, and most of them cost nothing.
 
-<table>
-  <tr>
-    <td align="center" width="25%">⭐<br><b>Star the repo</b><br><sub>It helps more people find Greeny.</sub></td>
-    <td align="center" width="25%">📣<br><b>Share it</b><br><sub>Forums, Discord servers, friends.</sub></td>
-    <td align="center" width="25%">🎮<br><b>Test games</b><br><sub>Help us bring new games to Greeny. Ask on Discord.</sub></td>
-    <td align="center" width="25%">🐞<br><b>Report achievements</b><br><sub>From the app or the website, in one tap.</sub></td>
-  </tr>
-</table>
-
-<br>
+⭐ Star the repo · 📣 Share it · 🎮 Test new games on Discord · 🐞 Report achievements from the app or the website
 
 <img src="docs/img/donador.png" alt="Donor badge" width="96"><br>
 <b>Donate and get the donor badge</b>
