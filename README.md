@@ -103,7 +103,8 @@ New games are added regularly. See the **[Games](https://jhondydario.github.io/G
   the same way Greeny's Switch ports already do it).
 - 🖥️ PC and mobile emulator support.
 - 🔥 Hardcore achievements.
-- 🌐 Achievements for playing online, compatible with [Nextendo Network](https://github.com/NextendoNetwork).
+- 🌐 Achievements for playing online, compatible with fan-made alternative online services.
+- 🧩 Greeny built into game frontends.
 - 🆕 Achievements for Switch 2 games.
 - 📱 Android and iOS apps.
 - 🏠 A dedicated domain for the website.
@@ -146,7 +147,7 @@ Not to play. An account is only needed for your online profile, the rankings, co
 
 Greeny itself works offline and online. Keep in mind that using Nintendo's online services on a console with custom firmware always carries a risk of a ban, with or without Greeny. Many players use a separate setup for homebrew (emuMMC).
 
-Achievements for playing online are coming, and they will be compatible with [Nextendo Network](https://github.com/NextendoNetwork), a fan-made online service that does not use Nintendo's servers.
+Achievements for playing online are coming, and they will be compatible with fan-made alternative online services that don't use Nintendo's servers.
 </details>
 
 <details>

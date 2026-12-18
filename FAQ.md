@@ -72,9 +72,9 @@ Not yet. It only runs on a real console for now. PC emulator support is on the r
 Greeny runs wherever **Atmosphère** runs. Today that means the original Switch family (Switch, Switch Lite,
 OLED). When homebrew becomes possible on Switch 2, we will look into it.
 
-## Online achievements with Nextendo Network?
+## Online achievements?
 
-It is planned: achievements for playing online that are compatible with Nextendo Network. There is no date
+It is planned: achievements for playing online that are compatible with fan-made alternative online services. There is no date
 yet; announcements will be on Discord and on the website.
 
 ## Is it safe? Can my console get banned?
