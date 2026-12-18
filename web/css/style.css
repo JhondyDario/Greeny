@@ -701,7 +701,7 @@ h1 .flag { vertical-align: -3px; }
 
 /* ---------- avisos (campana) ---------- */
 .bell { position: relative; display: inline-flex !important; align-items: center; justify-content: center; }
-.bell svg { width: 22px; height: 22px; fill: currentColor; }
+.bell svg { width: 22px; height: 22px; fill: currentColor; display: block; }
 .bell-count { position: absolute; top: 0; right: 0; min-width: 18px; height: 18px; padding: 0 5px; border-radius: 9px; background: #ef4444; color: #fff;
   font-size: .7rem; font-weight: 800; display: grid; place-items: center; line-height: 1; box-shadow: 0 0 0 2px #0b2114; }
 .notif { display: flex; gap: 14px; align-items: center; cursor: pointer; text-decoration: none; color: inherit; }
@@ -725,8 +725,8 @@ h1 .flag { vertical-align: -3px; }
 .lang-list button { display: flex; align-items: center; gap: 10px; text-align: left; padding: 10px 12px; border-radius: 10px; border: 0; background: none; color: var(--ink); font: inherit; font-weight: 600; cursor: pointer; }
 .lang-list button:hover, .lang-list button[aria-current="true"] { background: rgba(255, 255, 255, .1); }
 .lang-list button[aria-current="true"]::after { content: " ✓"; color: #43d058; }
-.lang-flag { width: 20px; height: 20px; border-radius: 50%; object-fit: cover; flex: none; vertical-align: middle; box-shadow: 0 0 0 1px rgba(255, 255, 255, .18); }
-.lang-menu summary .lang-flag { width: 18px; height: 18px; }
+.lang-flag { width: 22px; height: 22px; object-fit: contain; flex: none; vertical-align: middle; } /* la bandera entera, sin recortarla en circulo */
+.lang-menu summary .lang-flag { width: 20px; height: 20px; }
 .avatar:has(img) { background: transparent; }
 .user-menu .avatar.tiny { width: 30px; height: 30px; }
 @media (max-width: 1080px) {
@@ -850,7 +850,7 @@ form.stack.review-form { max-width: none; width: 100%; box-sizing: border-box; }
     justify-content: flex-end; text-align: right; }
   .top .nav .lang-menu summary .caret, .top .nav .user-menu summary .caret { margin-left: 0; margin-right: auto; order: -1; }
   .top .nav .bell { justify-content: flex-end; flex-direction: row; }
-  .top .nav .bell img { order: 1; }
+  .top .nav .bell img, .top .nav .bell svg { order: 1; }
   .top .nav .bell::after { order: 2; }
   .top .nav .bell .bell-count { order: 3; margin: 0 0 0 2px; }
 }
