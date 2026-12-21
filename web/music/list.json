@@ -1,7 +1,11 @@
 [
-  { "id": "rest_garden", "title": "Rest garden" },
-  { "id": "cold_in_summer", "title": "Cold in summer" },
-  { "id": "beyond_the_end", "title": "Beyond the end" },
-  { "id": "excited_for_the_last_time", "title": "Excited for the last time" },
-  { "id": "ultraviolet_melody", "title": "Ultraviolet melody" }
+  {"id": "rest_garden", "title": "Rest garden"},
+  {"id": "cold_in_summer", "title": "Cold in summer"},
+  {"id": "beyond_the_end", "title": "Beyond the end"},
+  {"id": "excited_for_the_last_time", "title": "Excited for the last time"},
+  {"id": "ultraviolet_melody", "title": "Ultraviolet melody"},
+  {"id": "welcome_to_my_spot", "title": "Welcome to my spot!"},
+  {"id": "new_generation", "title": "New generation"},
+  {"id": "lunchtime", "title": "Lunchtime"},
+  {"id": "nap_in_the_swamp", "title": "Nap in the swamp"}
 ]
