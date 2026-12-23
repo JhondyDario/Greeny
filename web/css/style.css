@@ -2181,3 +2181,33 @@ label.set-row { cursor: pointer; }
 .mis-empty p { margin: 0; }
 .mis-empty .btn { flex: none; }
 @media (max-width: 640px) { .mis-empty { flex-direction: column; text-align: center; } }
+/* 1.0.7: Ajustes → Perfil: tus monedas y la Tienda en una franja; en las fotos solo las tuyas y una casilla para ver mas */
+.avatar-picker .avatar-option { position: relative; }
+.set-shop-strip { display: flex; align-items: center; gap: 14px; padding: 12px 16px; border-radius: 16px; text-decoration: none; color: inherit;
+  background: linear-gradient(135deg, rgba(255, 210, 63, .12), rgba(255, 210, 63, .03)); border: 1px solid rgba(255, 210, 63, .3); transition: transform .15s ease, border-color .15s ease; }
+.set-shop-strip:hover { transform: translateY(-1px); border-color: rgba(255, 210, 63, .6); }
+.set-shop-strip .grow { display: grid; gap: 2px; min-width: 0; flex: 1; }
+.set-shop-go { font-size: 1.6rem; line-height: 1; color: var(--muted); }
+.avatar-more { display: grid; place-items: center; aspect-ratio: 1; border-radius: 50%; border: 2px dashed var(--line); text-decoration: none; color: var(--ink); }
+.avatar-more:hover { border-color: #ffd23f; }
+.avatar-more-in { display: grid; place-items: center; gap: 2px; line-height: 1; }
+.avatar-more-in img { width: 30px; height: 30px; border-radius: 0; box-shadow: none !important; }
+.avatar-more-in b { font-size: .85rem; }
+.shop-filter { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+.shop-filter .chip { border: 1px solid var(--line); background: rgba(255, 255, 255, .04); color: var(--ink); border-radius: 999px; padding: 6px 14px; font-weight: 700; cursor: pointer; }
+.shop-filter .chip.on { background: var(--green); border-color: var(--green); color: #fff; }
+.shop-none { grid-column: 1 / -1; margin: 6px 0; }
+
+/* 1.0.7: Descargar con dos pestañas */
+.dl-tabs { margin: 22px 0 14px; }
+.dl-pane { display: grid; gap: 16px; }
+.dl-pane > * { margin: 0; }
+.dl-play-wide video { max-height: 420px; }
+.dl-hows { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+.dl-how { display: flex; gap: 16px; align-items: flex-start; padding: 18px 20px; }
+.dl-how img { flex: none; width: 84px; height: 84px; object-fit: contain; }
+.dl-how-text { display: grid; gap: 6px; justify-items: start; }
+.dl-how h3, .dl-how p { margin: 0; }
+.dl-need { text-align: center; font-size: 1.05rem; }
+.dl-cta { text-align: center; }
+@media (max-width: 720px) { .dl-hows { grid-template-columns: 1fr; } .dl-how img { width: 64px; height: 64px; } }
