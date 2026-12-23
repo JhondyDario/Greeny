@@ -1519,8 +1519,8 @@ main.wrap h2:has(> img)::before { display: none; }
 .road-part .ring-in b { font-family: "Fredoka", system-ui, sans-serif; font-size: 1rem; }
 .road-all .ring-in b { font-size: 1.7rem; }
 .road-first .ring-val { stroke: #ff4b4b; filter: drop-shadow(0 0 6px rgba(255, 75, 75, .45)); } /* rojo Switch: el verde es del total */
-.road-third .ring-val { stroke: var(--yellow); filter: drop-shadow(0 0 6px rgba(247, 201, 30, .45)); }
-.road-port .ring-val { stroke: #4fb3ff; filter: drop-shadow(0 0 6px rgba(79, 179, 255, .45)); }
+.road-third .ring-val { stroke: #4fb3ff; filter: drop-shadow(0 0 6px rgba(79, 179, 255, .45)); } /* azul y morado: los mismos de sus íconos y etiquetas */
+.road-port .ring-val { stroke: #a78bfa; filter: drop-shadow(0 0 6px rgba(167, 139, 250, .45)); }
 @media (prefers-reduced-motion: reduce) { .ring-val { transition: none; } }
 /* celular: los 4 anillos en una sola fila; el total un poco mas grande y los aros se encogen a su columna */
 @media (max-width: 760px) { .road150 { display: grid; grid-template-columns: minmax(0, 1.3fr) repeat(3, minmax(0, 1fr)); gap: 6px; align-items: start; }
