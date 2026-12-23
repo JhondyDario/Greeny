@@ -2191,8 +2191,10 @@ label.set-row { cursor: pointer; }
 .avatar-more { display: grid; place-items: center; aspect-ratio: 1; border-radius: 50%; border: 2px dashed var(--line); text-decoration: none; color: var(--ink); }
 .avatar-more:hover { border-color: #ffd23f; }
 .avatar-more-in { display: grid; place-items: center; gap: 2px; line-height: 1; }
-.avatar-more-in img { width: 30px; height: 30px; border-radius: 0; box-shadow: none !important; }
-.avatar-more-in b { font-size: .85rem; }
+.avatar-more-in b { font-size: 1.2rem; color: #ffd23f; }
+.avatar-more-in small { font-size: .75rem; color: var(--muted, #9aa); }
+/* 1.0.7: la Tienda separada de la tarjeta de las fotos */
+.set-shop-strip { margin-bottom: 18px; }
 .shop-filter { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
 .shop-filter .chip { border: 1px solid var(--line); background: rgba(255, 255, 255, .04); color: var(--ink); border-radius: 999px; padding: 6px 14px; font-weight: 700; cursor: pointer; }
 .shop-filter .chip.on { background: var(--green); border-color: var(--green); color: #fff; }
