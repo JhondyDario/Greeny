@@ -1,272 +1,165 @@
 <div align="center">
 
-<img src="web/img/logo.png" alt="Greeny Achievements" width="440">
+<img src="web/img/logo.png" alt="Greeny Achievements" width="380">
 
-# Greeny Achievements
+**Achievements for the games you already play on your Nintendo Switch.**<br>
+Pop-ups while you play, a profile, rankings with friends, and a small green friend who lives in the app.
 
-### The first unofficial achievement system for the Nintendo Switch
+[Download](https://github.com/JhondyDario/Greeny/releases/latest) ·
+[Website](https://jhondydario.github.io/Greeny/) ·
+[Games](https://jhondydario.github.io/Greeny/#/juegos) ·
+[Discord](https://discord.gg/4KU8C9bEHy)
 
-[![Version](https://img.shields.io/github/v/release/JhondyDario/Greeny?label=version&color=2FA63B&style=for-the-badge)](https://github.com/JhondyDario/Greeny/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/JhondyDario/Greeny/total?label=downloads&color=F7A400&style=for-the-badge)](https://github.com/JhondyDario/Greeny/releases)
-[![Discord](https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white&style=for-the-badge)](https://discord.gg/4KU8C9bEHy)
-[![Website](https://img.shields.io/badge/website-visit-0EA5E9?style=for-the-badge)](https://jhondydario.github.io/Greeny/)
+[![Version](https://img.shields.io/github/v/release/JhondyDario/Greeny?label=version&color=2FA63B)](https://github.com/JhondyDario/Greeny/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/JhondyDario/Greeny/total?color=2FA63B)](https://github.com/JhondyDario/Greeny/releases)
+[![Discord](https://img.shields.io/badge/discord-join-5865F2)](https://discord.gg/4KU8C9bEHy)
 
-**[Website](https://jhondydario.github.io/Greeny/)** ·
-**[Download](https://github.com/JhondyDario/Greeny/releases/latest)** ·
-**[Games](https://jhondydario.github.io/Greeny/#/juegos)** ·
-**[Discord](https://discord.gg/4KU8C9bEHy)** ·
-**[Support the project](https://jhondydario.github.io/Greeny/#/contribuir)**
-
-<br>
-
-<img src="docs/img/logro_en_juego.webp" alt="An achievement pop-up appearing in Mario Kart 8 Deluxe" width="49%"> <img src="docs/img/app.webp" alt="Browsing the Greeny app on the Switch" width="49%">
+<img src="docs/img/wonder_achievement.gif" alt="An achievement unlocking in Super Mario Bros. Wonder" width="49%"> <img src="docs/img/smash_achievement.gif" alt="An achievement unlocking in Super Smash Bros. Ultimate" width="49%">
 
 </div>
 
----
+## What makes it different
 
-## What is Greeny?
+**Achievements you can trust.** Greeny follows the game while you play and unlocks each achievement the moment you
+earn it, not by guessing later. Every game shows its real state: *Perfect* (the full list was tested), *Testing*,
+or *Not available*, so you always know what you are getting. Ports never add points to the global ranking.
 
-Play your games as usual and Greeny lets you know **the moment you earn an achievement**, with a pop-up and a sound. Collect points, level up, earn badges and compare yourself with friends and players around the world.
+**Made with players.** Something didn't unlock? Report it from the app or the website. When it gets fixed, you get a
+notice. Testers on Discord try new games before anyone else.
 
-## Features
+**A catalog that keeps growing.** 22 games are *Perfect* today, with 835 achievements between them, and 154 games
+are on the way. Every game has at least 31 achievements: real goals from the game, plus a few for how you play it
+(sessions, hours, coming back).
 
-- 🏆 **Achievements while you play**, with bronze, silver and gold medals.
-- 📱 **The Greeny app** on your Switch: your games, achievements, progress, profile, badges and play time.
-- 🌍 **Online profile and rankings**: link your console, follow your friends and climb the worldwide, country and friends leaderboards.
-- 💬 **Comments** on every supported game.
-- 🎮 **In-game view** through Tesla (optional): check your achievements and progress without leaving the game.
-- 🧩 **Ports & homebrew**: with the open-source [Greeny SDK](sdk/), homebrew games and ports get achievements too.
-- 🌗 English, Spanish, French, Portuguese, Russian, Simplified Chinese and Polish, achievements included; light and dark themes, music and sounds.
+**Greeny, your pet.** Open *My Room* and Greeny is there: celebrating your achievements, handing out missions,
+taking a walk, dancing to your music, or asleep if you haven't visited in a while. Missions and daily visits give coins
+for the shop: themes, music, profile photos and phrases.
 
-## In action
+<p align="center"><img src="docs/img/my_room.webp" alt="Greeny celebrating in My Room" width="80%"></p>
 
-<p align="center">
-<img src="docs/img/wonder_achievement.gif" alt="An achievement unlocking in Super Mario Bros. Wonder" width="49%">
-<img src="docs/img/smash_achievement.gif" alt="An achievement unlocking in Super Smash Bros. Ultimate" width="49%">
-<img src="docs/img/jamboree_achievement.gif" alt="An achievement unlocking in Super Mario Party Jamboree" width="49%">
-<img src="docs/img/sm64_port_achievement.gif" alt="An achievement unlocking in the Super Mario 64 port" width="49%">
-</p>
-
-<details>
-<summary><b>More screenshots</b> (app, Tesla overlay, pop-ups)</summary>
-
-<p align="center"><img src="docs/img/tesla_demo.webp" alt="Browsing Greeny achievements and progress in Tesla during Super Mario 3D World" width="80%"><br><sub><b>Greeny in Tesla</b> – browse your achievements and your progress on each one in the middle of a game.</sub></p>
+## Games
 
 <table>
-  <tr>
-    <td width="50%"><img src="docs/img/mk8d_pocket_change_en.jpg" alt="Achievement unlocked pop-up in Mario Kart 8 Deluxe"><br><sub><b>Achievement unlocked</b> – a pop-up and a sound the moment you earn it.</sub></td>
-    <td width="50%"><img src="docs/img/ssbu_cant_touch_this_en.jpg" alt="Gold achievement pop-up in Super Smash Bros. Ultimate"><br><sub><b>Bronze, silver and gold</b> – harder achievements give more points.</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="docs/img/sm3dw_meow_en.jpg" alt="Achievement pop-up in Super Mario 3D World"><br><sub><b>Made for each game</b> – achievements built around what you actually do in the game.</sub></td>
-    <td width="50%"><img src="docs/img/mk8d_logros_activos.jpg" alt="Achievements on pop-up when Mario Kart 8 Deluxe starts"><br><sub><b>Achievements on</b> – Greeny tells you it is ready when the game starts.</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="docs/img/tesla_mk8d_list.jpg" alt="Greeny achievement list in Tesla over Mario Kart 8 Deluxe"><br><sub><b>Check them mid-game</b> – open Tesla, pick Greeny and see what is left without leaving the game.</sub></td>
-    <td width="50%"><img src="docs/img/tesla_mk8d_detail.jpg" alt="Achievement details in Tesla over Mario Kart 8 Deluxe"><br><sub><b>Every detail</b> – how to earn it, its points and whether you have it.</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="docs/img/tesla_in_game.jpg" alt="Greeny achievement progress in Tesla over Super Mario 3D World"><br><sub><b>Live progress</b> – see how far you are, like 10 of 28 stamps.</sub></td>
-    <td width="50%"><img src="docs/img/app_achievements.jpg" alt="Achievement grid for a game in the Greeny app"><br><sub><b>Every achievement</b> – medals, points and your progress on each one.</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="docs/img/app_my_games.jpg" alt="My games list with progress bars"><br><sub><b>My games</b> – your progress in every game you have played.</sub></td>
-    <td width="50%"><img src="docs/img/app_game.jpg" alt="Game page with rankings and comments"><br><sub><b>Game page</b> – how you rank worldwide, in your country and among friends.</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="docs/img/app_profile.jpg" alt="Player profile with level, points and badges"><br><sub><b>Your profile</b> – level, points, badges and friend code.</sub></td>
-    <td width="50%"><img src="docs/img/app_find.jpg" alt="Find games screen listing supported games on the console"><br><sub><b>Find games</b> – see which of your games already have achievements.</sub></td>
-  </tr>
+<tr valign="top"><td>
+
+| Switch | |
+|---|--:|
+| Super Mario 3D World + Bowser's Fury | 76 |
+| Mario Kart 8 Deluxe | 54 |
+| Mighty Morphin Power Rangers: Rita's Rewind | 45 |
+| Super Smash Bros. Ultimate | 44 |
+| Overcooked! 2 | 39 |
+| Mario Strikers: Battle League | 38 |
+| TMNT: Shredder's Revenge | 37 |
+| Super Mario Bros. Wonder | 36 |
+| Dragon Ball FighterZ | 35 |
+| Super Mario Party Jamboree | 34 |
+| Luigi's Mansion 3 | 34 |
+| Mario Tennis Aces | 34 |
+| Nintendo Switch Sports | 31 |
+| MARVEL Cosmic Invasion | 31 |
+
+</td><td>
+
+| Ports | |
+|---|--:|
+| Super Mario 64 | 46 |
+| Super Metroid | 33 |
+| Celeste Classic | 32 |
+| Sonic Mania | 32 |
+| Zelda: A Link to the Past | 31 |
+| Cave Story | 31 |
+| Perfect Dark | 31 |
+| Mega Man X | 31 |
+
+</td></tr>
 </table>
 
-</details>
+The [Games page](https://jhondydario.github.io/Greeny/#/juegos) has the full catalog and the state of each game.
 
-## Supported games
+## Install
 
-<p align="center">20 games are already <b>Perfect</b>, with their full achievement list.</p>
-
-<table align="center">
-<tr valign="top">
-<td>
-
-<table>
-  <tr><th>Switch games</th><th>Achievements</th></tr>
-  <tr><td>Super Mario 3D World + Bowser's Fury</td><td align="center">76</td></tr>
-  <tr><td>Mario Kart 8 Deluxe</td><td align="center">54</td></tr>
-  <tr><td>Mighty Morphin Power Rangers: Rita's Rewind</td><td align="center">45</td></tr>
-  <tr><td>Super Smash Bros. Ultimate</td><td align="center">44</td></tr>
-  <tr><td>Overcooked! 2</td><td align="center">39</td></tr>
-  <tr><td>Mario Strikers: Battle League</td><td align="center">38</td></tr>
-  <tr><td>Super Mario Bros. Wonder</td><td align="center">36</td></tr>
-  <tr><td>Dragon Ball FighterZ</td><td align="center">35</td></tr>
-  <tr><td>Super Mario Party Jamboree</td><td align="center">34</td></tr>
-  <tr><td>Mario Tennis Aces</td><td align="center">34</td></tr>
-  <tr><td>Luigi's Mansion 3</td><td align="center">34</td></tr>
-  <tr><td>Nintendo Switch Sports</td><td align="center">31</td></tr>
-</table>
-
-</td>
-<td>
-
-<table>
-  <tr><th>Ports</th><th>Achievements</th></tr>
-  <tr><td>Super Mario 64</td><td align="center">46</td></tr>
-  <tr><td>Super Metroid</td><td align="center">33</td></tr>
-  <tr><td>Celeste Classic</td><td align="center">32</td></tr>
-  <tr><td>Sonic Mania</td><td align="center">32</td></tr>
-  <tr><td>The Legend of Zelda: A Link to the Past</td><td align="center">31</td></tr>
-  <tr><td>Cave Story</td><td align="center">31</td></tr>
-  <tr><td>Perfect Dark</td><td align="center">31</td></tr>
-  <tr><td>Mega Man X</td><td align="center">31</td></tr>
-</table>
-
-</td>
-</tr>
-</table>
-
-More games are in testing and new ones are added regularly. See the **[Games](https://jhondydario.github.io/Greeny/#/juegos)** page for the full list and the status of each one.
-
-## Roadmap
-
-<details>
-<summary><b>What is coming</b></summary>
-
-- 🤝 Group achievements to earn together with your friends.
-- 🎮 Many more achievements in many more games.
-- 💻 Achievements in the PC and Android ports of games that came out on Switch (decompilations and recompilations,
-  the same way Greeny's Switch ports already do it).
-- 🖥️ PC and mobile emulator support.
-- 🔥 Hardcore achievements.
-- 🌐 Achievements for playing online, compatible with fan-made alternative online services.
-- 🧩 Greeny built into game frontends.
-- 🆕 Achievements for Switch 2 games.
-- 📱 Android and iOS apps.
-- 🏠 A dedicated domain for the website.
-- ✨ And much more.
-
-</details>
-
-## Installation
-
-1. Download the latest **`greeny-x.y.z.zip`** from **[Releases](https://github.com/JhondyDario/Greeny/releases/latest)**.
-2. Extract it to the **root of your SD card**.
+1. Download `greeny-x.y.z.zip` from [Releases](https://github.com/JhondyDario/Greeny/releases/latest).
+2. Extract it to the root of your SD card.
 3. Restart the console and open **Greeny** from the homebrew menu.
 
-The app **updates itself** when a new version is available.
-
-> **Requirements:** a Nintendo Switch running Atmosphère.
-
-## FAQ
+Needs a Switch running Atmosphère. After that, the app updates itself.
 
 <details>
-<summary><b>Does Greeny change my games or save files?</b></summary>
+<summary><b>More from the app</b></summary>
 
-No. Greeny only watches what happens while you play. It never changes your games or your saves.
+<br>
+
+| | |
+|---|---|
+| <img src="docs/img/app_achievements.jpg" alt="Achievement grid for a game"> | <img src="docs/img/app_game.jpg" alt="Game page with rankings and comments"> |
+| Every achievement, with its medal, points and progress. | World, country and friends rankings, plus comments. |
+| <img src="docs/img/tesla_in_game.jpg" alt="Greeny in Tesla over a game"> | <img src="docs/img/app_profile.jpg" alt="Player profile"> |
+| Check your progress mid-game with the Tesla overlay (optional). | Your profile: level, points, badges and friend code. |
+| <img src="docs/img/jamboree_achievement.gif" alt="An achievement unlocking in Super Mario Party Jamboree"> | <img src="docs/img/sm64_port_achievement.gif" alt="An achievement unlocking in the Super Mario 64 port"> |
+| Super Mario Party Jamboree. | The Super Mario 64 port. |
+
+English, Spanish, French, Portuguese, Russian, Simplified Chinese and Polish, achievements included.
+
 </details>
 
+## Ports and homebrew
+
+Make a homebrew game or a port? Add one C file, [`greeny.h`](sdk/greeny.h) (MIT), report what happens
+(`greeny_stat("stars", 70)`, `greeny_event("boss_beaten")`), and tell us which achievements you want. Your players get
+the same pop-ups, profile and app as retail games. Guide: [Greeny SDK](sdk/).
+
+Ready-made ports with Greeny: [greeny-ports](https://github.com/JhondyDario/greeny-ports) (Cave Story, Celeste
+Classic, Sonic Mania, Super Metroid, Zelda: A Link to the Past, Perfect Dark, Mega Man X) and
+[greeny-sm64](https://github.com/JhondyDario/greeny-sm64). Commercial games use your own copy.
+
+## Questions
+
 <details>
-<summary><b>Is Greeny open source?</b></summary>
+<summary><b>Does Greeny change my games or saves?</b></summary>
 
-Not fully. **Greeny is free, with open integration formats.** The core is closed to protect fair rankings, but any homebrew can read Greeny's data ([INTEGRATIONS.md](INTEGRATIONS.md)), the Tesla overlay is open source (GPL-2.0), and the **[Greeny SDK](sdk/)** (MIT) lets homebrew and ports add their own achievements.
-
-The plan is to open more of Greeny step by step, as the anti-cheat checks and the community grow. Why it is not fully open yet, and how you can contribute today: see the [Technical FAQ](FAQ.md#is-greeny-open-source).
+No. It only watches what happens while you play. In the background it uses about 1.5 MB of system memory and
+nothing from the game.
 </details>
 
 <details>
 <summary><b>Do I need an account?</b></summary>
 
-Not to play. An account is only needed for your online profile, the rankings, comments and following friends.
+No. You only need one for the online profile, rankings, comments and friends.
 </details>
 
 <details>
-<summary><b>Can I play online with Greeny?</b></summary>
+<summary><b>Is it safe to play online?</b></summary>
 
-Greeny itself works offline and online. Keep in mind that using Nintendo's online services on a console with custom firmware always carries a risk of a ban, with or without Greeny. Many players use a separate setup for homebrew (emuMMC).
-
-Achievements for playing online are coming, and they will be compatible with fan-made alternative online services that don't use Nintendo's servers.
+Greeny works offline and online. Any console with custom firmware risks a ban on Nintendo's online services, with or
+without Greeny. Many players keep homebrew on a separate emuMMC.
 </details>
 
 <details>
-<summary><b>My game is not supported yet. Can I help?</b></summary>
+<summary><b>Is Greeny open source?</b></summary>
 
-Yes! Join the <a href="https://discord.gg/4KU8C9bEHy">Discord</a> to become a tester for new games.
+Partly. The core stays closed so the rankings stay fair. The [SDK](sdk/) is MIT, the Tesla overlay is GPL-2.0, and
+any homebrew can read Greeny's data ([INTEGRATIONS.md](INTEGRATIONS.md)). Details in the [Technical FAQ](FAQ.md).
 </details>
-
-**More technical questions** (RAM usage, homebrew games, emulators, Switch 2, save files): see the
-**[Technical FAQ](FAQ.md)**.
-
-## Integrations
-
-HOME menus, launchers, overlays and other homebrew can show Greeny achievements, as long as Greeny stays the
-source and is credited as **"Achievements by Greeny"**. See [INTEGRATIONS.md](INTEGRATIONS.md).
-
-## <img src="docs/img/ports.png" alt="" width="36" align="top"> Ports & homebrew: add Greeny to your game
-
-**Do you make a homebrew game or a port for the Switch? Add Greeny achievements to it.** Your players get the
-same pop-ups, app, profile and Tesla overlay as with retail games, and it takes about 5 minutes:
-
-1. Add **one C file**, [`greeny.h`](sdk/greeny.h) (MIT license, works in open and closed projects).
-2. Report what happens: `greeny_stat("stars", 70)`, `greeny_event("boss_beaten")`.
-3. Tell us on [Discord](https://discord.gg/4KU8C9bEHy) or in an [issue](https://github.com/JhondyDario/Greeny/issues)
-   which achievements you want. We add them to the catalog (names, points, pictures) and they can change
-   without rebuilding your game.
-
-Full guide: **[Greeny SDK](sdk/)**. Port and homebrew developers are very welcome: if you maintain a port on
-GitHub and want achievements in it, open an issue and we'll help you set it up.
 
 <details>
-<summary><b>Port screenshots</b></summary>
+<summary><b>What's next?</b></summary>
 
-<table>
-  <tr>
-    <td width="50%"><img src="docs/img/sm64_achievements_on.jpg" alt="Achievements on when the Super Mario 64 port starts"><br><sub><b>Super Mario 64 (sm64ex)</b> – the first port with Greeny: 46 achievements.</sub></td>
-    <td width="50%"><img src="docs/img/app_my_games_sm64.jpg" alt="The Super Mario 64 port next to Switch games in the Greeny app"><br><sub><b>Right next to your games</b> – ports show in the app with their own tab.</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="docs/img/port_cavestory_en.jpg" alt="Achievement unlocked in the Cave Story port"><br><sub><b>Cave Story</b> – 31 achievements, ready to play: no building needed.</sub></td>
-    <td width="50%"><img src="docs/img/port_super_metroid_en.jpg" alt="Achievement unlocked in the Super Metroid port"><br><sub><b>Super Metroid</b> – 33 achievements: bosses, items and 100%.</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="docs/img/port_zelda3_en.jpg" alt="Achievement unlocked in the Zelda: A Link to the Past port"><br><sub><b>Zelda: A Link to the Past</b> – 31 achievements: pendants, crystals, swords and Ganon.</sub></td>
-  </tr>
-</table>
-
+Achievements from save files, many more games, group achievements with friends, hardcore achievements, emulator and
+PC port support, and achievements for fan-made online services.
 </details>
 
-Play them:
+## Support
 
-- **[JhondyDario/greeny-ports](https://github.com/JhondyDario/greeny-ports)** – Cave Story, Super Metroid and Zelda: A Link to the Past.
-  Cave Story is ready to play, Super Metroid just needs your own ROM, and a one-click builder for Windows covers the rest.
-- **[JhondyDario/greeny-sm64](https://github.com/JhondyDario/greeny-sm64)** – Super Mario 64, with its
-  [one-click builder](https://github.com/JhondyDario/greeny-sm64/releases/latest).
+Greeny is free and made by one person. A star, a share or a report on Discord already helps.
+If you want to donate, write your Greeny username in the note and you'll get the donor badge on your profile
+(it's only a badge, no gameplay advantage).
 
-Ports of commercial games use **your own** copy of the game (Cave Story is freeware). Ports show with a **Port** tag and don't add points to the global ranking.
+<a href="https://www.paypal.com/donate/?hosted_button_id=B82PT4TEHBG3G"><img src="https://img.shields.io/badge/donate-PayPal-00457C" alt="Donate with PayPal"></a>
 
 ## License
 
-Greeny is free for personal use, with open integration formats ([INTEGRATIONS.md](INTEGRATIONS.md)). The core is closed
-to protect fair rankings. © Jhondy. All rights reserved. See [LICENSE](LICENSE).
+Free for personal use. © Jhondy, all rights reserved; see [LICENSE](LICENSE). The SDK is MIT, the Tesla overlay is
+GPL-2.0, and third-party components are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
-The Tesla overlay source code is published with each release under GPL-2.0. The [Greeny SDK](sdk/) is under the MIT license. Third-party components: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
-
-<sub>Greeny is a fan project. It is not affiliated with, endorsed or sponsored by Nintendo. All trademarks belong to their respective owners.</sub>
-
-## Support the project
-
-<div align="center">
-
-Greeny is free and made by one person in their spare time.<br>
-There are many ways to help, and most of them cost nothing.
-
-⭐ Star the repo · 📣 Share it · 🎮 Test new games on Discord · 🐞 Report achievements from the app or the website
-
-<img src="docs/img/donador.png" alt="Donor badge" width="96"><br>
-<b>Donate and get the donor badge</b>
-
-<a href="https://www.paypal.com/donate/?hosted_button_id=B82PT4TEHBG3G"><img src="https://img.shields.io/badge/Donate-PayPal-00457C?logo=paypal&logoColor=white&style=for-the-badge" alt="Donate with PayPal"></a>
-
-<sub>Write your Greeny username in the donation note. The badge shows on your profile, on the website and in the app.<br>
-It is added by hand, so it can take a little while. It is only a badge: no achievements or ranking advantage.</sub>
-
-</div>
+<sub>Greeny is a fan project, not affiliated with or endorsed by Nintendo. All trademarks belong to their owners.</sub>
