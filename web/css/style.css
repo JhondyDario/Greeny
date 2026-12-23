@@ -2213,3 +2213,22 @@ label.set-row { cursor: pointer; }
 .dl-need { text-align: center; font-size: 1.05rem; }
 .dl-cta { text-align: center; }
 @media (max-width: 720px) { .dl-hows { grid-template-columns: 1fr; } .dl-how img { width: 64px; height: 64px; } }
+
+/* 1.0.7: pagina de Greeny en una sola fila: la mascota del cuarto, su nivel y las pendientes en un circulo rojo */
+.gr-head { display: flex; align-items: center; gap: 22px; padding: 18px 24px; border-radius: 22px;
+  background: radial-gradient(120% 140% at 0% 0%, rgba(67, 208, 88, .16), rgba(67, 208, 88, 0) 60%), var(--card, rgba(255, 255, 255, .04));
+  border: 1px solid rgba(67, 208, 88, .25); }
+.gr-head-pet { flex: none; width: 105px; height: auto; filter: drop-shadow(0 6px 10px rgba(20, 90, 35, .35)); }
+.gr-head-main { flex: 1; min-width: 0; display: grid; gap: 8px; }
+.gr-head-title { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.gr-head-title h1 { margin: 0; font-size: 1.8rem; }
+.gr-head-main p { margin: 0; }
+.gr-head .bar { height: 10px; max-width: 520px; }
+.gr-head-facts { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+.gr-pend { flex: none; width: 92px; height: 92px; border-radius: 50%; display: grid; place-content: center; text-align: center; color: #fff;
+  background: radial-gradient(circle at 35% 30%, #ff7a6b, #e0352b 70%); box-shadow: 0 6px 18px rgba(224, 53, 43, .4), inset 0 -4px 0 rgba(0, 0, 0, .15); }
+.gr-pend b { font-size: 2rem; line-height: 1; }
+.gr-pend span { font-size: .7rem; text-transform: uppercase; letter-spacing: .04em; opacity: .9; }
+.gr-pend.zero { background: radial-gradient(circle at 35% 30%, #7a8580, #4d5652 70%); box-shadow: none; }
+.greeny-card-pet.room { animation: none; width: auto; }
+@media (max-width: 640px) { .gr-head { flex-wrap: wrap; justify-content: center; text-align: center; } .gr-head-title, .gr-head-facts { justify-content: center; } .gr-head .bar { margin: 0 auto; width: 100%; } }
