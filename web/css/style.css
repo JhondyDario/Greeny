@@ -1632,6 +1632,8 @@ main.wrap h2:has(> img)::before { display: none; }
 .gs-box b { display: block; font-size: 1.9rem; line-height: 1.05; }
 .gs-box span { color: var(--muted); font-size: .85rem; }
 .gs-tiers { grid-column: 1 / -1; display: flex; gap: 16px; padding-top: 10px; border-top: 1px solid var(--line); font-weight: 700; font-size: .9rem; }
+.game-stats .gs-pills { grid-column: 1 / -1; margin: 0; padding-top: 10px; border-top: 1px solid var(--line); flex-wrap: wrap; gap: 6px; }
+.game-stats .gs-pills .ver-pill { font-size: .8rem; padding: 5px 10px; }
 .gs-tier { display: inline-flex; align-items: center; gap: 6px; }
 .gs-tier i { width: 10px; height: 10px; border-radius: 50%; }
 .gs-tier.t-bronce i { background: #c98a4b; }
