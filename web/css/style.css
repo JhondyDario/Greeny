@@ -1560,17 +1560,18 @@ main.wrap h2:has(> img)::before { display: none; }
 .tabs.side .tab.on { box-shadow: 0 3px 0 #17702a; }
 
 /* meta de 150 juegos */
-.road150 { display: flex; justify-content: space-around; align-items: center; gap: 12px; margin: 14px 0 18px; flex-wrap: wrap; }
+.road150 { display: flex; justify-content: space-around; align-items: center; gap: 12px; margin: 8px 0 12px; flex-wrap: wrap; }
 .road-ring { position: relative; flex: none; }
 .road-ring svg { display: block; transform: rotate(-90deg); }
 .ring-track { fill: none; stroke: rgba(255, 255, 255, .08); }
 .ring-val { fill: none; stroke: var(--green); stroke-linecap: round; transition: stroke-dashoffset 1.4s cubic-bezier(.22, 1, .36, 1); filter: drop-shadow(0 0 6px rgba(67, 208, 88, .45)); }
 .ring-in { position: absolute; inset: 0; display: grid; place-content: center; text-align: center; line-height: 1.1; }
-.road-pct { font-family: "Fredoka", system-ui, sans-serif; font-size: 1.7rem; color: var(--ink); }
-.road-part { display: grid; justify-items: center; gap: 6px; text-align: center; }
+.road-pct { font-family: "Fredoka", system-ui, sans-serif; font-size: 1.35rem; color: var(--ink); }
+.road-part { display: grid; justify-items: center; gap: 4px; text-align: center; }
 .road-part > .small { color: var(--muted); font-weight: 600; }
 .road-part .ring-in b { font-family: "Fredoka", system-ui, sans-serif; font-size: 1rem; }
-.road-all .ring-in b { font-size: 1.7rem; }
+.road-all .ring-in b { font-size: 1.35rem; }
+.road-part .ring-in b { font-size: .88rem; }
 .road-first .ring-val { stroke: #ff4b4b; filter: drop-shadow(0 0 6px rgba(255, 75, 75, .45)); } /* rojo Switch: el verde es del total */
 .road-third .ring-val { stroke: #4fb3ff; filter: drop-shadow(0 0 6px rgba(79, 179, 255, .45)); } /* azul y morado: los mismos de sus íconos y etiquetas */
 .road-port .ring-val { stroke: #a78bfa; filter: drop-shadow(0 0 6px rgba(167, 139, 250, .45)); }
@@ -1588,15 +1589,35 @@ main.wrap h2:has(> img)::before { display: none; }
 .games-bar .games-search-box { flex: 1 1 300px; max-width: none; margin: 0; }
 .games-bar .tabs { margin: 0; padding: 0; border: 0; }
 .tabs.games-chips { margin: 0 0 18px; padding: 0; border: 0; }
+/* 1.0.7: los filtros de estado en una sola fila (en PC); si no caben, se desliza de lado en vez de hacer otra fila */
+@media (min-width: 721px) {
+  .tabs.games-chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; gap: 6px; }
+  .tabs.games-chips::-webkit-scrollbar { display: none; }
+  .tabs.games-chips .tab { flex: none; padding: 7px 14px; font-size: .92rem; gap: 6px; white-space: nowrap; }
+  .tabs.games-chips .tab img { width: 16px; height: 16px; }
+}
+/* Misiones: las pestanas y el enlace de la Tienda en la misma fila */
+.mis-tabs-row { display: flex; align-items: center; gap: 10px 16px; flex-wrap: wrap; border-bottom: 2px solid var(--line); margin: 18px 0 20px; }
+.mis-tabs-row .tabs { margin: 0; border: 0; padding-bottom: 12px; flex: 1 1 auto; }
+.mis-tabs-row .mis-shop-link { margin-left: auto; padding-bottom: 12px; font-weight: 600; }
 
-/* My Room (proximamente) */
-.myroom-teaser { display: flex; align-items: center; gap: 18px; margin: 16px 0; overflow: hidden; position: relative; }
-.myroom-teaser h3 { margin: 6px 0 4px; font-family: "Fredoka", system-ui, sans-serif; font-size: 1.5rem; }
-.myroom-teaser p { margin: 2px 0; }
-.myroom-shadow { flex: none; filter: brightness(0) opacity(.55); animation: myroom-peek 3.2s ease-in-out infinite; }
-@keyframes myroom-peek { 0%, 100% { transform: translateY(4px) rotate(-3deg); } 50% { transform: translateY(-4px) rotate(3deg); } }
-@media (prefers-reduced-motion: reduce) { .myroom-shadow { animation: none; } }
-@media (max-width: 520px) { .myroom-teaser { flex-direction: column; text-align: center; } }
+/* Contribuir: lo logrado, en una linea de tiempo vertical (en PC, en dos columnas) */
+.timeline-card { margin-top: 20px; }
+.timeline { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 0 32px; }
+@media (min-width: 900px) { .timeline { grid-template-columns: 1fr 1fr; grid-auto-flow: column; grid-template-rows: repeat(5, auto); }
+  .tl-item:nth-child(5)::before { display: none; } }
+.tl-item { position: relative; padding: 0 0 12px 28px; }
+.tl-item::before { content: ""; position: absolute; left: 7px; top: 18px; bottom: 0; width: 2px; background: var(--line); }
+.tl-item:last-child::before { display: none; }
+.tl-dot { position: absolute; left: 0; top: 3px; width: 16px; height: 16px; border-radius: 50%; background: var(--green, #3ac25a);
+  box-shadow: 0 0 0 4px rgba(58, 194, 90, .18); }
+.tl-last .tl-dot { animation: tl-pulse 2s ease-in-out infinite; }
+.tl-next .tl-dot { background: transparent; border: 2px dashed var(--muted); box-shadow: none; }
+@keyframes tl-pulse { 0%, 100% { box-shadow: 0 0 0 4px rgba(58, 194, 90, .18); } 50% { box-shadow: 0 0 0 9px rgba(58, 194, 90, .06); } }
+@media (prefers-reduced-motion: reduce) { .tl-last .tl-dot { animation: none; } }
+.tl-head { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+.tl-head .ver-pill { font-size: .78rem; padding: 3px 9px; }
+.tl-title { display: block; margin-top: 4px; font-family: "Fredoka", system-ui, sans-serif; font-size: 1.08rem; }
 
 /* celular estrecho con sesion: logo, idioma, campana, foto y menu siempre en una fila */
 @media (max-width: 420px) {
@@ -1618,18 +1639,18 @@ main.wrap h2:has(> img)::before { display: none; }
 .lead { max-width: none; }
 .lead, .faq-item p, .how-section-body p, .legal p, .contrib-card > p, .donor-note p { text-align: justify; hyphens: auto; }
 /* cabecera del juego: una tarjeta con caratula | datos | numeros, y tu progreso abajo */
-.game-hero { display: grid; grid-template-columns: 168px minmax(0, 1fr) auto; gap: 18px 28px; align-items: center; padding: 22px 24px; }
-.game-hero > .cover { width: 168px; border-radius: 18px; margin: 0; }
-.gh-info { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
-.gh-info .game-title { display: block; margin: 0; font-size: clamp(1.6rem, 2.5vw, 2.2rem); line-height: 1.12; }
+.game-hero { display: grid; grid-template-columns: 128px minmax(0, 1fr) auto; gap: 14px 24px; align-items: center; padding: 16px 20px; }
+.game-hero > .cover { width: 128px; border-radius: 16px; margin: 0; }
+.gh-info { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.gh-info .game-title { display: block; margin: 0; font-size: clamp(1.4rem, 2vw, 1.8rem); line-height: 1.12; }
 .gh-info .ver-pill { font-size: .8rem; padding: 5px 10px; }
 .gh-info .pill-row { margin: 0; }
 .gh-help { margin: -4px 0 0; }
 .gh-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
 .gh-meta .reviewed-by { margin: 0; }
-.game-stats { display: grid; grid-template-columns: repeat(3, auto); gap: 10px 26px; align-self: stretch; align-content: center;
-  padding-left: 28px; border-left: 1px solid var(--line); }
-.gs-box b { display: block; font-size: 1.9rem; line-height: 1.05; }
+.game-stats { display: grid; grid-template-columns: repeat(3, auto); gap: 8px 22px; align-self: stretch; align-content: center;
+  padding-left: 24px; border-left: 1px solid var(--line); }
+.gs-box b { display: block; font-size: 1.55rem; line-height: 1.05; }
 .gs-box span { color: var(--muted); font-size: .85rem; }
 .gs-tiers { grid-column: 1 / -1; display: flex; gap: 16px; padding-top: 10px; border-top: 1px solid var(--line); font-weight: 700; font-size: .9rem; }
 .game-stats .gs-pills { grid-column: 1 / -1; margin: 0; padding-top: 10px; border-top: 1px solid var(--line); flex-wrap: wrap; gap: 6px; }
@@ -1639,7 +1660,7 @@ main.wrap h2:has(> img)::before { display: none; }
 .gs-tier.t-bronce i { background: #c98a4b; }
 .gs-tier.t-plata i { background: #c9d2d8; }
 .gs-tier.t-oro i { background: #f7c91e; }
-.gh-progress { grid-column: 1 / -1; padding-top: 16px; border-top: 1px solid var(--line); }
+.gh-progress { grid-column: 1 / -1; padding-top: 12px; border-top: 1px solid var(--line); }
 @media (max-width: 900px) {
   /* celular y tablet: la caratula al lado del titulo; lo demas debajo, a todo el ancho */
   .game-hero { grid-template-columns: 96px minmax(0, 1fr); padding: 16px; gap: 12px 16px; align-items: center; }
