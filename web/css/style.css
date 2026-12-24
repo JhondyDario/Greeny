@@ -2236,3 +2236,7 @@ label.set-row { cursor: pointer; }
 .gr-pend.zero { background: radial-gradient(circle at 35% 30%, #7a8580, #4d5652 70%); box-shadow: none; }
 .greeny-card-pet.room { animation: none; width: auto; }
 @media (max-width: 640px) { .gr-head { flex-wrap: wrap; justify-content: center; text-align: center; } .gr-head-title, .gr-head-facts { justify-content: center; } .gr-head .bar { margin: 0 auto; width: 100%; } }
+
+/* 1.0.7: panel del desarrollador: juegos Perfecto con logros sin imagen */
+.missing-icons { margin-bottom: 12px; border-left: 4px solid var(--red, #e5484d); }
+.pill.danger-pill { background: var(--red, #e5484d); color: #fff; font-size: .72rem; padding: 1px 8px; }
