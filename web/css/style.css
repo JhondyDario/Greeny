@@ -1948,6 +1948,15 @@ html, body { overflow-x: clip; } /* los premios que flotan no deben abrir scroll
 .kind-dot.kind-switch { background: rgba(185, 0, 15, .85); border-color: rgba(255, 90, 100, .8); }
 .kind-dot.kind-third { background: rgba(29, 78, 216, .85); border-color: rgba(96, 165, 250, .8); }
 .kind-dot img { width: 20px; height: 20px; display: block; }
+/* Juegos: el estado arriba a la derecha; en "Todo junto" el tipo pasa a la izquierda */
+.game-card .kind-dot:not(.st-dot) { right: auto; left: 8px; }
+.kind-dot.st-sin_empezar { background: rgba(60, 64, 72, .85); border-color: rgba(255, 255, 255, .4); }
+.kind-dot.st-prueba { background: rgba(161, 124, 0, .88); border-color: rgba(247, 201, 30, .8); }
+.kind-dot.st-jugable { background: rgba(29, 78, 216, .85); border-color: rgba(96, 165, 250, .8); }
+.kind-dot.st-perfecto { background: rgba(21, 128, 61, .88); border-color: rgba(67, 208, 88, .85); }
+.kind-dot.st-no_jugable { background: rgba(185, 28, 28, .85); border-color: rgba(255, 110, 96, .8); }
+.game-card .gc-name, .game-card .gc-ver { text-align: center; }
+.game-card .gc-ver { margin-top: 2px; }
 .game-ach { text-align: center; margin-top: 6px; font-weight: 600; }
 .game-ach.done { color: #43d058; }
 .profile-level { grid-column: 1 / -1; width: 100%; padding-top: 16px; border-top: 1px solid var(--line); text-align: left; }
@@ -2268,3 +2277,53 @@ label.set-row { cursor: pointer; }
 /* 1.0.7: panel del desarrollador: juegos Perfecto con logros sin imagen */
 .missing-icons { margin-bottom: 12px; border-left: 4px solid var(--red, #e5484d); }
 .pill.danger-pill { background: var(--red, #e5484d); color: #fff; font-size: .72rem; padding: 1px 8px; }
+
+/* ---------- Descargar 1.0.7: los 4 pasos en una linea que se llena ---------- */
+.dl-flow { margin-top: 16px; padding: 18px 22px 20px; }
+.dl-flow-head { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px 20px; }
+.dl-flow-head h1 { margin: 0; font-size: clamp(1.6rem, 3vw, 2.2rem); }
+.dl-flow-head p { margin: 4px 0 0; }
+.dl-flow-cta { display: grid; justify-items: center; gap: 4px; }
+.dl-flow { margin-top: 8px; padding: 22px 24px 24px; }
+.dl-flow-steps { margin-top: 26px !important; }
+@media (max-width: 720px) { .dl-flow-head, .dl-flow-cta { width: 100%; } .dl-flow-cta .btn { width: 100%; text-align: center; } }
+.dl-flow-steps { list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: 0 16px; position: relative; }
+/* la linea de fondo y la que se llena, a la altura del centro de los circulos */
+.dl-flow-steps::before, .dl-flow-steps::after { content: ""; position: absolute; top: 31px; left: calc(100% / var(--n) / 2); right: calc(100% / var(--n) / 2);
+  height: 4px; border-radius: 4px; background: var(--line); }
+.dl-flow-steps::after { background: linear-gradient(90deg, #3ac25a, #8ff09c); transform: scaleX(0); transform-origin: left; transition: transform 2.4s cubic-bezier(.4, 0, .2, 1); }
+.dl-flow.go .dl-flow-steps::after { transform: scaleX(1); }
+.dl-fs { position: relative; z-index: 1; text-align: center; }
+.dl-fs-dot { position: relative; display: grid; place-items: center; width: 66px; height: 66px; margin: 0 auto 10px; border-radius: 50%;
+  background: var(--card, #17251c); border: 3px solid var(--line); transition: border-color .4s, box-shadow .4s, transform .4s; }
+.dl-fs-dot img { width: 44px; height: 44px; object-fit: contain; }
+.dl-fs-num { position: absolute; top: -6px; right: -6px; width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center;
+  font-size: .8rem; font-weight: 800; background: var(--line); color: var(--ink); transition: background .4s, color .4s; }
+/* cada circulo se enciende cuando la linea llega a el */
+.dl-flow.go .dl-fs-dot { border-color: #3ac25a; box-shadow: 0 0 0 5px rgba(58, 194, 90, .16); transform: scale(1.04);
+  transition-delay: calc(var(--i) * .7s); }
+.dl-flow.go .dl-fs-num { background: #3ac25a; color: #08120b; transition-delay: calc(var(--i) * .7s); }
+.dl-fs strong { display: block; }
+.dl-fs p { margin: 4px auto 0; max-width: 220px; }
+@media (max-width: 720px) {
+  .dl-flow-steps { grid-template-columns: 1fr; gap: 14px; }
+  .dl-flow-steps::before, .dl-flow-steps::after { top: 33px; bottom: 33px; left: 31px; right: auto; width: 4px; height: auto; }
+  .dl-flow-steps::after { transform: scaleY(0); transform-origin: top; }
+  .dl-flow.go .dl-flow-steps::after { transform: scaleY(1); }
+  .dl-fs { display: grid; grid-template-columns: 66px 1fr; column-gap: 14px; text-align: left; align-items: center; }
+  .dl-fs-dot { grid-row: span 2; margin: 0; }
+  .dl-fs p { margin: 2px 0 0; max-width: none; }
+}
+@media (prefers-reduced-motion: reduce) { .dl-flow-steps::after, .dl-fs-dot, .dl-fs-num { transition: none !important; } }
+.dl-tabs { margin-top: 22px; }
+/* Vincular tu cuenta: pasos numerados y, al lado, las notas */
+.dl-link { display: grid; grid-template-columns: minmax(0, 1fr) 260px; gap: 18px 28px; align-items: start; }
+.dl-link-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+.dl-link-steps li { display: grid; grid-template-columns: 36px 1fr; gap: 12px; align-items: start; }
+.dl-link-steps p { margin: 2px 0 0; }
+.dl-link-num { width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; font-weight: 800;
+  background: rgba(58, 194, 90, .16); border: 2px solid #3ac25a; color: #8ff09c; }
+.dl-link-notes { display: grid; gap: 8px; justify-items: start; padding: 14px 16px; border-radius: 14px; background: rgba(255, 255, 255, .04); border: 1px solid var(--line); }
+.dl-link-notes p { margin: 0; }
+.dl-link-notes img { justify-self: center; }
+@media (max-width: 720px) { .dl-link { grid-template-columns: 1fr; } }
