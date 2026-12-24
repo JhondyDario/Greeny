@@ -2327,3 +2327,25 @@ label.set-row { cursor: pointer; }
 .dl-link-notes p { margin: 0; }
 .dl-link-notes img { justify-self: center; }
 @media (max-width: 720px) { .dl-link { grid-template-columns: 1fr; } }
+
+/* ---------- Tienda web 1.0.7: Música y Temas ---------- */
+.shop-songs { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 12px; }
+.shop-song { display: flex; align-items: center; gap: 14px; padding: 12px 14px; margin: 0; }
+.shop-vinyl { flex: none; width: 54px; height: 54px; border-radius: 50%;
+  background: radial-gradient(circle, #111 0 9%, var(--lbl) 10% 30%, #1a1c1e 31% 38%, #2a2d30 39% 41%, #1a1c1e 42% 56%, #2a2d30 57% 59%, #1a1c1e 60%);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, .4); }
+.shop-song .shop-play { flex: none; width: 38px; height: 38px; border-radius: 50%; border: 1px solid var(--line); background: rgba(255, 255, 255, .06);
+  color: var(--ink); cursor: pointer; font-size: .9rem; }
+.shop-song .shop-play.on { background: #3ac25a; color: #08120b; border-color: #3ac25a; }
+.shop-song:has(.shop-play.on) .shop-vinyl { animation: shop-spin 3s linear infinite; }
+@keyframes shop-spin { to { transform: rotate(360deg); } }
+.shop-buy { flex: none; background: none; border: 0; padding: 0; cursor: pointer; }
+.shop-themes { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
+.shop-theme { display: grid; justify-items: center; gap: 6px; padding: 12px 10px 14px; margin: 0; cursor: pointer; color: var(--ink); font: inherit; text-align: center; }
+.shop-theme-art { display: grid; place-items: center; width: 100%; aspect-ratio: 16 / 10; border-radius: 12px;
+  background: radial-gradient(circle at 30% 30%, #6fd67b, #1f6b2c 70%); }
+.shop-theme-art img { width: 64px; height: 64px; filter: drop-shadow(0 3px 6px rgba(0, 0, 0, .35)); }
+.shop-theme.locked, .shop-song.locked { opacity: .96; }
+.shop-note { margin: 12px 0 0; }
+@media (max-width: 520px) { .shop-songs { grid-template-columns: 1fr; } .shop-song { flex-wrap: wrap; } }
+@media (prefers-reduced-motion: reduce) { .shop-song:has(.shop-play.on) .shop-vinyl { animation: none; } }
