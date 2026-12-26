@@ -27,7 +27,7 @@ or *Not available*, so you always know what you are getting. Ports never add poi
 **Your old saves count** (coming in 1.0.8). Close a game and Greeny reads your save, then adds a stamp to your *Album* for everything you
 have already done, even if it was years ago. Hollow Knight, The Witcher 3, Hades, Stardew Valley, Sonic Frontiers and 45 more
 bring their official achievements; Super Mario Odyssey, both Zeldas, Metroid Dread and 24 more have their
-own. So do 16 ports, read from their saves on the SD card. 4398 stamp achievements in 94 games, with their own ranking.
+own. So do 16 ports, read from their saves on the SD card. 4434 stamp achievements in 95 games, with their own ranking.
 
 **Made with players.** Something didn't unlock? Report it from the app or the website. When it gets fixed, you get a
 notice. Testers on Discord try new games before anyone else.
