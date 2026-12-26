@@ -106,6 +106,19 @@ Greeny **n'écrit jamais** dans une partie, ne l'ouvre jamais pendant que le jeu
 
 Si beaucoup apparaissent d'un coup en très peu de temps, seuls comptent ceux qu'on peut vraiment gagner en jouant : 4, plus un toutes les 3 minutes de jeu. Le reste devient « d'avant ». Ainsi, copier la partie de quelqu'un d'autre ne sert à rien.
 
+## Ce que veulent dire les couleurs {color-estampillas}
+!108
+La couleur d'un timbre indique sa difficulté et les points qu'il donne.
+
+| Couleur | Difficulté | Points |
+|---|---|---|
+| Vert | Facile | jusqu'à 10 |
+| Bleu | Normale | 11 à 20 |
+| Rose | Difficile | 21 à 30 |
+| Doré | Extrême | plus de 30 |
+
+Tu peux n'afficher qu'une difficulté : dans l'app, avec {Y} dans les timbres d'un jeu ; sur le site, avec les boutons de couleur de sa page.
+
 ## Trouver des jeux dans l'Album {filtros-album}
 !108
 Dans l'app, appuie sur {X} pour ouvrir les filtres : jeux où tu as déjà des timbres, où tu n'en as aucun, complets, par type, ceux de ta console, et l'ordre. Avec {Y}, tu cherches par nom.
@@ -205,7 +218,7 @@ Avec un jeu ouvert, appuie sur {L} + bas + {R3} et choisis **Greeny**. L'overlay
 
 ## Ce que tu peux voir {ver-tesla}
 - La liste des succès du jeu, ceux qui manquent d'abord, avec leur progression.
-- Les timbres du jeu.
+- Les timbres du jeu. Avec {X}, tu passes des succès en direct aux timbres et inversement, si le jeu a les deux.
 - Des réglages rapides pour les pop-ups.
 - Le chercheur de valeurs (**Value finder**), si tu l'as activé.
 

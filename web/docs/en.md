@@ -106,6 +106,19 @@ Greeny **never writes** to a save, never opens it while the game is running and 
 
 If many appear at once in very little time, only the ones that can really be earned by playing count: 4, plus one for every 3 minutes of play. The rest stay as “from before”. That way copying someone else's save is useless.
 
+## What the colors mean {color-estampillas}
+!108
+A stamp's color tells you how hard it is and how many points it gives.
+
+| Color | Difficulty | Points |
+|---|---|---|
+| Green | Easy | up to 10 |
+| Blue | Normal | 11 to 20 |
+| Pink | Hard | 21 to 30 |
+| Gold | Extreme | over 30 |
+
+You can see only the ones of one difficulty: in the app, press {Y} inside a game's stamps; on the website, use the color buttons on its page.
+
 ## Finding games in the Album {filtros-album}
 !108
 In the app, press {X} to open the filters: games where you already have stamps, where you have none, complete ones, by type, the ones on your console, and the order. Press {Y} to search by name.
@@ -205,7 +218,7 @@ With a game open, press {L} + down + {R3} and choose **Greeny**.
 
 ## What you can see {ver-tesla}
 - The game's achievement list, the missing ones first, with their progress.
-- The game's stamps.
+- The game's stamps. Press {X} to switch between live achievements and stamps, if the game has both.
 - Quick settings for the pop-ups.
 - The **Value finder**, if you turned it on.
 

@@ -106,6 +106,19 @@ Greeny **nigdy nie zapisuje** niczego w twoim zapisie gry, nigdy nie otwiera go,
 
 Jeśli w bardzo krótkim czasie pojawi się ich naraz dużo, liczą się tylko te, które naprawdę da się zdobyć, grając: 4 oraz jeden na każde 3 minuty gry. Reszta zostaje jako „sprzed Greeny”. Dlatego kopiowanie cudzego zapisu nic nie daje.
 
+## Co oznaczają kolory {color-estampillas}
+!108
+Kolor znaczka pokazuje, jak jest trudny i ile daje punktów.
+
+| Kolor | Trudność | Punkty |
+|---|---|---|
+| Zielony | Łatwe | do 10 |
+| Niebieski | Normalne | 11–20 |
+| Różowy | Trudne | 21–30 |
+| Złoty | Ekstremalne | ponad 30 |
+
+Możesz zobaczyć znaczki tylko jednej trudności: w aplikacji przyciskiem {Y} w znaczkach gry, a na stronie kolorowymi przyciskami na stronie gry.
+
 ## Szukanie gier w Albumie {filtros-album}
 !108
 W aplikacji naciśnij {X}, aby otworzyć filtry: gry, w których masz już znaczki, w których nie masz żadnego, ukończone, według typu, te na konsoli oraz kolejność. Przyciskiem {Y} szukasz po nazwie.
@@ -205,7 +218,7 @@ W otwartej grze naciśnij {L} + dół + {R3} i wybierz **Greeny**. Nakładka dzi
 
 ## Co tam zobaczysz {ver-tesla}
 - Listę osiągnięć gry, najpierw brakujące, z postępem.
-- Znaczki gry.
+- Znaczki gry. Przyciskiem {X} przełączasz osiągnięcia na żywo i znaczki, jeśli gra ma jedno i drugie.
 - Szybkie ustawienia powiadomień.
 - Wyszukiwarkę wartości (**Value finder**), jeśli jest włączona.
 

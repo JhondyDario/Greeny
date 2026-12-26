@@ -106,6 +106,19 @@ O Greeny **nunca escreve** em um save, nunca o abre com o jogo rodando e nunca o
 
 Se aparecerem muitos de uma vez em muito pouco tempo, só contam os que dá para conseguir jogando de verdade: 4, mais um a cada 3 minutos de jogo. O resto fica como “de antes”. Por isso, copiar o save de outra pessoa não adianta nada.
 
+## O que significam as cores {color-estampillas}
+!108
+A cor de um selo mostra a dificuldade e quantos pontos ele dá.
+
+| Cor | Dificuldade | Pontos |
+|---|---|---|
+| Verde | Fácil | até 10 |
+| Azul | Normal | de 11 a 20 |
+| Rosa | Difícil | de 21 a 30 |
+| Dourado | Extremo | mais de 30 |
+
+Você pode ver só os de uma dificuldade: no app, com {Y} dentro dos selos de um jogo; no site, com os botões de cor da página dele.
+
 ## Encontrar jogos no Álbum {filtros-album}
 !108
 No app, aperte {X} para abrir os filtros: jogos em que você já tem selos, em que não tem nenhum, completos, por tipo, os que estão no seu console e a ordem. Com {Y} você busca por nome.
@@ -205,7 +218,7 @@ Com um jogo aberto, aperte {L} + baixo + {R3} e escolha **Greeny**. O overlay es
 
 ## O que dá para ver {ver-tesla}
 - A lista de conquistas do jogo, as que faltam primeiro, com o progresso.
-- Os selos do jogo.
+- Os selos do jogo. Com {X} você alterna entre conquistas ao vivo e selos, se o jogo tiver os dois.
 - Ajustes rápidos dos avisos.
 - O buscador de valores (**Value finder**), se você o ligou.
 

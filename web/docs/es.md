@@ -106,6 +106,19 @@ Greeny **nunca escribe** en una partida, nunca la abre mientras el juego está e
 
 Si en muy poco tiempo aparecen muchas de golpe, solo cuentan las que se pueden sacar jugando: 4, más una por cada 3 minutos de juego. El resto queda como «de antes». Es para que copiar la partida de otra persona no sirva de nada.
 
+## Qué significan los colores {color-estampillas}
+!108
+El color de una estampilla dice qué tan difícil es y cuántos puntos da.
+
+| Color | Dificultad | Puntos |
+|---|---|---|
+| Verde | Fácil | hasta 10 |
+| Azul | Normal | de 11 a 20 |
+| Rosa | Difícil | de 21 a 30 |
+| Dorado | Extremo | más de 30 |
+
+Puedes ver solo las de una dificultad: en la app, con {Y} dentro de las estampillas de un juego; en la web, con los botones de color de su página.
+
 ## Encontrar juegos en el Álbum {filtros-album}
 !108
 En la app, pulsa {X} para abrir los filtros: juegos donde ya tienes estampillas, donde no tienes ninguna, completos, por tipo, los que están en tu consola y el orden. Con {Y} buscas por nombre.
@@ -205,7 +218,7 @@ Con un juego abierto, pulsa {L} + abajo + {R3} y elige **Greeny**.
 
 ## Qué puedes ver {ver-tesla}
 - La lista de logros del juego, los que faltan primero, con su progreso.
-- Las estampillas del juego.
+- Las estampillas del juego. Con {X} pasas de los logros en vivo a las estampillas y al revés, si el juego tiene ambos.
 - Ajustes rápidos de los avisos.
 - El **Buscador de valores**, si lo encendiste.
 
