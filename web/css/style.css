@@ -189,8 +189,10 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fo
   border: 0; border-radius: 6px; background: none; color: var(--muted); cursor: pointer; transition: color .15s ease, background .15s ease; }
 .link-copy:hover, .link-copy:focus-visible { color: var(--ink); background: rgba(255, 255, 255, .08); }
 .link-copy.done { color: #4ade80; }
-.share-btn { display: inline-flex; align-items: center; gap: 6px; }
-.share-btn.done { color: #4ade80; border-color: #4ade80; }
+.share-btn { position: absolute; right: 6px; bottom: 6px; display: grid; place-items: center; width: 34px; height: 34px; padding: 0; border-radius: 50%;
+  color: #fff; background: rgba(8, 26, 14, .78); border: 1px solid rgba(255, 255, 255, .28); cursor: pointer; transition: background .15s ease, transform .15s ease; }
+.share-btn:hover { background: rgba(8, 26, 14, .95); transform: scale(1.08); }
+.share-btn.done { color: #06210f; background: #4ade80; border-color: #4ade80; }
 .link-copy.done::after { content: "✓"; position: absolute; margin: -22px 0 0 18px; font-size: .75rem; font-weight: 800; }
 
 /* seguidores / siguiendo */
@@ -264,8 +266,14 @@ a.stat-btn { text-decoration: none; }
 .pill.st-perfecto { background: rgba(67, 208, 88, .18); border-color: rgba(67, 208, 88, .6); color: #8ff09c; }
 .pill.st-no_jugable { background: rgba(224, 74, 60, .18); border-color: rgba(255, 110, 96, .6); color: #ffb0a6; }
 /* juego que se probo y no se puede: la caratula apagada y un aviso rojo donde irian los logros */
-.game-card.nj .cover img { filter: grayscale(.85) brightness(.55); }
+.game-card.nj { cursor: default; }
+.nj-hero + p { margin-top: 14px; }
+.game-card.nj .cover img, .nj-hero .cover img { filter: grayscale(.85) brightness(.55); }
 .pg-over.pg-nj { background: linear-gradient(transparent, rgba(160, 30, 20, .9)); color: #fff; font-weight: 700; font-size: .85rem; }
+/* 1.0.8: juego que se puede jugar por sus sellos del Pasaporte: el pie en su azul */
+.pg-over.pg-pass { background: linear-gradient(transparent, rgba(24, 56, 122, .95)); color: #fff; font-weight: 700; font-size: .8rem; }
+.pg-over.pg-pass .pg-time { font-size: .8rem; color: #fff; }
+.pill.pp-pill { padding-left: 10px; text-decoration: none; }
 /* frases sugeridas (Desarrollador) */
 .preset-block { display: grid; gap: 8px; padding-bottom: 12px; border-bottom: 1px solid var(--line, rgba(127,127,127,.2)); }
 .preset-langs { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 8px; }
@@ -306,7 +314,7 @@ a.stat-btn { text-decoration: none; }
 .stats:not(.three) .stat.with-icon > div { display: contents; }
 .stats:not(.three) .stat.with-icon img { width: 38px; height: 38px; }
 .stats:not(.three) .stat.with-icon b { min-width: 0; }
-.stats:not(.three) .stat.with-icon span { grid-column: 1 / -1; font-size: .8rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.stats:not(.three) .stat.with-icon span { grid-column: 1 / -1; font-size: .8rem; line-height: 1.25; overflow: hidden; overflow-wrap: anywhere; }
 .pill.with-icon { display: inline-flex; align-items: center; gap: 5px; }
 .hero-logo { width: min(300px, 70vw); height: auto; margin-bottom: 6px; }
 .hero .hero-mascot { width: min(260px, 34vw); height: auto; }
@@ -798,6 +806,9 @@ h1 .flag { vertical-align: -3px; }
   .bell-count { position: static; margin-left: auto; order: 3; }
 }
 a.card.notif { display: flex; }
+.notif-claim { cursor: default; flex-wrap: wrap; }
+.notif-claim .grow { flex: 1; min-width: 160px; }
+.notif-claim .btn { display: inline-flex; align-items: center; gap: 8px; }
 @media (max-width: 1080px) {
   .top .nav .lang-list button, .top .nav .user-menu-list a, .top .nav .user-menu-list button { display: flex; width: 100%; justify-content: flex-end; text-align: right; box-sizing: border-box; }
 }
@@ -1014,19 +1025,9 @@ input.switch:focus-visible { outline: 2px solid var(--yellow); outline-offset: 2
 /* Greeny en accion: videos y tira de capturas */
 .showcase { margin-top: 22px; }
 .showcase h2 { margin-top: 0; }
-.showcase-videos { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-.showcase-video { margin: 0; }
-.showcase-video video { width: 100%; aspect-ratio: 16 / 9; border-radius: 12px; display: block; background: #000; }
-.showcase-video figcaption { margin-top: 6px; text-align: center; }
-.showcase-row { margin-top: 16px; }
-.showcase-shot { flex: 0 0 300px; border-radius: 10px; overflow: hidden; transition: transform .18s ease; }
-.showcase-shot:hover { transform: translateY(-3px); }
-.showcase-shot img { width: 100%; height: auto; display: block; }
 .how-shot { width: 100%; max-width: 640px; height: auto; border-radius: 10px; margin: 8px 0 4px; display: block; }
 @media (max-width: 720px) {
-  .showcase-videos { grid-template-columns: 1fr; }
-  .showcase-shot { flex-basis: 240px; }
-}
+    }
 
 /* cintas que se mueven solas (juegos disponibles y capturas): las mueve el JS y se pueden
    arrastrar con el dedo o el raton; sin barra visible */
@@ -1594,6 +1595,7 @@ main.wrap h2:has(> img)::before { display: none; }
   .tabs.games-chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; gap: 6px; }
   .tabs.games-chips::-webkit-scrollbar { display: none; }
   .tabs.games-chips .tab { flex: none; padding: 7px 14px; font-size: .92rem; gap: 6px; white-space: nowrap; }
+  .tabs.games-chips:has(.tab:nth-child(7)) .tab { padding: 7px 9px; font-size: .85rem; gap: 5px; } /* 1.0.8: con Quiero jugar son siete */
   .tabs.games-chips .tab img { width: 16px; height: 16px; }
 }
 /* Misiones: las pestanas y el enlace de la Tienda en la misma fila */
@@ -1645,7 +1647,8 @@ main.wrap h2:has(> img)::before { display: none; }
 .lead, .faq-item p, .how-section-body p, .legal p, .contrib-card > p, .donor-note p { text-align: justify; hyphens: auto; }
 /* cabecera del juego: una tarjeta con caratula | datos | numeros, y tu progreso abajo */
 .game-hero { display: grid; grid-template-columns: 128px minmax(0, 1fr) auto; gap: 14px 24px; align-items: center; padding: 16px 20px; }
-.game-hero > .cover { width: 128px; border-radius: 16px; margin: 0; }
+.gh-cover { position: relative; width: 128px; }
+.gh-cover > .cover { width: 128px; border-radius: 16px; margin: 0; }
 .gh-info { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
 .gh-info .game-title { display: block; margin: 0; font-size: clamp(1.4rem, 2vw, 1.8rem); line-height: 1.12; }
 .gh-info .ver-pill { font-size: .8rem; padding: 5px 10px; }
@@ -1659,6 +1662,7 @@ main.wrap h2:has(> img)::before { display: none; }
 .gs-box span { color: var(--muted); font-size: .85rem; }
 .gs-tiers { grid-column: 1 / -1; display: flex; gap: 16px; padding-top: 10px; border-top: 1px solid var(--line); font-weight: 700; font-size: .9rem; }
 .game-stats .gs-pills { grid-column: 1 / -1; margin: 0; padding-top: 10px; border-top: 1px solid var(--line); flex-wrap: wrap; gap: 6px; }
+.game-stats .gs-pills:first-child { padding-top: 0; border-top: 0; } /* sin números arriba no hace falta la línea */
 .game-stats .gs-pills .ver-pill { font-size: .8rem; padding: 5px 10px; }
 .gs-tier { display: inline-flex; align-items: center; gap: 6px; }
 .gs-tier i { width: 10px; height: 10px; border-radius: 50%; }
@@ -1669,7 +1673,8 @@ main.wrap h2:has(> img)::before { display: none; }
 @media (max-width: 900px) {
   /* celular y tablet: la caratula al lado del titulo; lo demas debajo, a todo el ancho */
   .game-hero { grid-template-columns: 96px minmax(0, 1fr); padding: 16px; gap: 12px 16px; align-items: center; }
-  .game-hero > .cover { width: 96px; border-radius: 14px; }
+  .gh-cover, .gh-cover > .cover { width: 96px; border-radius: 14px; }
+  .share-btn { right: 4px; bottom: 4px; }
   .gh-info { display: contents; }
   .gh-info .game-title { grid-column: 2; font-size: clamp(1.3rem, 5vw, 1.8rem); }
   .gh-info > :not(.game-title) { grid-column: 1 / -1; }
@@ -1926,7 +1931,7 @@ html, body { overflow-x: clip; } /* los premios que flotan no deben abrir scroll
 .shelf-item { gap: 6px; }
 .shelf-item > .shelf-name { margin: 10px 12px 0; }
 .shelf-item > .shelf-sub { margin: 0 12px 12px; }
-.grid.games > .card:hover, .shelf-item:hover, .grid.games > .card:focus-visible, .shelf-item:focus-visible {
+.grid.games > .card:not(.nj):hover, .shelf-item:hover, .grid.games > .card:focus-visible, .shelf-item:focus-visible {
   transform: translateY(-3px); border-color: transparent; box-shadow: 0 0 0 3px var(--green), 0 10px 24px rgba(0, 0, 0, .35); }
 @media (max-width: 600px) {
   .grid.games > .card { padding: 0; border-radius: 16px; }
@@ -2209,6 +2214,7 @@ label.set-row { cursor: pointer; }
 @media (min-width: 1081px) { .profile-head { grid-template-columns: auto minmax(0, 1fr) minmax(240px, 330px); } }
 .profile-side .side-actions { flex-wrap: wrap; }
 .profile-side .side-actions .side-btn { white-space: nowrap; font-size: .95rem; padding: 9px 12px; min-height: 0; }
+@media (max-width: 480px) { .profile-side .side-actions .edit-btn, .profile-side .side-actions .shop-btn { flex: 1 1 auto; width: auto; } } /* labels longer than "Editar perfil" in other languages */
 .profile-side .side-actions .only-mobile { flex-basis: 100%; }
 
 /* 1.0.7: pagina de Greeny con aire entre bloques */
@@ -2272,7 +2278,15 @@ label.set-row { cursor: pointer; }
 .gr-pend span { font-size: .7rem; text-transform: uppercase; letter-spacing: .04em; opacity: .9; }
 .gr-pend.zero { background: radial-gradient(circle at 35% 30%, #7a8580, #4d5652 70%); box-shadow: none; }
 .greeny-card-pet.room { animation: none; width: auto; }
-@media (max-width: 640px) { .gr-head { flex-wrap: wrap; justify-content: center; text-align: center; } .gr-head-title, .gr-head-facts { justify-content: center; } .gr-head .bar { margin: 0 auto; width: 100%; } }
+/* 1.0.8: en el telefono, Greeny y las pendientes arriba y el texto debajo a todo el ancho (el circulo tapaba el texto) */
+@media (max-width: 640px) {
+  .gr-head { flex-wrap: wrap; justify-content: space-evenly; text-align: center; gap: 14px; padding: 18px; }
+  .gr-head-pet { width: 88px; }
+  .gr-head-main { order: 3; flex: 1 0 100%; }
+  .gr-pend { width: 84px; height: 84px; }
+  .gr-head-title, .gr-head-facts { justify-content: center; }
+  .gr-head .bar { margin: 0 auto; width: 100%; }
+}
 
 /* 1.0.7: panel del desarrollador: juegos Perfecto con logros sin imagen */
 .missing-icons { margin-bottom: 12px; border-left: 4px solid var(--red, #e5484d); }
@@ -2349,3 +2363,195 @@ label.set-row { cursor: pointer; }
 .shop-note { margin: 12px 0 0; }
 @media (max-width: 520px) { .shop-songs { grid-template-columns: 1fr; } .shop-song { flex-wrap: wrap; } }
 @media (prefers-reduced-motion: reduce) { .shop-song:has(.shop-play.on) .shop-vinyl { animation: none; } }
+
+/* 1.0.8: globito con el resultado de lo que se hizo; se va solo */
+.toasts { position: fixed; left: 0; right: 0; bottom: calc(22px + env(safe-area-inset-bottom, 0px)); z-index: 1000; display: flex; justify-content: center; padding: 0 16px; pointer-events: none; }
+.toast { pointer-events: auto; cursor: pointer; max-width: 520px; padding: 13px 20px; border-radius: 18px; border: 2px solid var(--green); background: #12241a; color: #f2f7f1; font-weight: 700; box-shadow: 0 12px 34px rgba(0, 0, 0, .4); overflow-wrap: anywhere; }
+.toast.err { border-color: #f7c91e; }
+.toast { display: flex; align-items: center; gap: 14px; }
+.toast-btn { flex: none; border: 0; border-radius: 999px; padding: 7px 14px; margin: -4px -6px -4px 0; background: rgba(155, 225, 93, .18); color: #b9f37c; font: inherit; cursor: pointer; }
+.toast-btn:hover { background: rgba(155, 225, 93, .3); }
+/* 1.0.8: perfil con candado, etiqueta de privacidad, "Quiero jugar" y las opciones de quien ve tu perfil */
+.lock-card { display: flex; align-items: center; gap: 18px; margin-top: 14px; padding: 26px 24px; }
+.lock-card svg { flex: none; color: var(--yellow); }
+.lock-card h2 { margin: 0 0 4px; } .lock-card h2::before { display: none; } .lock-card p { margin: 0; }
+.vis-tag { background: rgba(255, 255, 255, .12); color: inherit; text-decoration: none; }
+.wish-btn { display: inline-flex; align-items: center; gap: 7px; }
+.wish-btn.on { color: #b9f37c; } .wish-btn.on svg { fill: currentColor; }
+.tabs.games-chips .tab svg { flex: none; }
+.set-radio { appearance: none; -webkit-appearance: none; flex: none; width: 26px !important; height: 26px; min-width: 26px; padding: 0 !important; margin: 0; border-radius: 50%; border: 2px solid var(--muted); background: transparent; cursor: pointer; }
+.set-radio:checked { border-color: var(--green); background: radial-gradient(circle, var(--green) 0 45%, transparent 50%); }
+.set-radio:focus-visible { outline: 2px solid var(--yellow); outline-offset: 2px; }
+@media (prefers-reduced-motion: no-preference) {
+  .toast { animation: toast-in .22s ease-out; transition: opacity .22s, transform .22s; }
+  .toast.bye { opacity: 0; transform: translateY(14px); }
+  @keyframes toast-in { from { opacity: 0; transform: translateY(18px); } }
+}
+
+/* 1.0.8: el Álbum (js/passport.js): estampillas de la partida guardada, aparte de los logros */
+.stamp { display: inline-block; width: 84px; height: 84px; flex: none; }
+.stamp svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.stamp.missing { color: #7f8f83; opacity: .75; }
+.pp-hero { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 28px; align-items: center; }
+.pp-hero h1 { margin-bottom: 8px; }
+.pp-hero .lead { font-size: 1.08rem; color: var(--muted); max-width: 60ch; }
+.pp-hero-text > :last-child { margin-bottom: 0; }
+.pp-book { position: relative; border-radius: 10px 18px 18px 10px; padding: 12px 12px 12px 30px; background: linear-gradient(135deg, #236b3c, #0e3a20); box-shadow: 0 16px 30px -14px rgba(0, 0, 0, .75), inset 20px 0 0 -2px rgba(0, 0, 0, .22); }
+.pp-rings { position: absolute; left: -8px; top: 0; bottom: 0; display: flex; flex-direction: column; justify-content: space-around; padding: 34px 0; }
+.pp-rings i { width: 26px; height: 10px; border-radius: 6px; background: linear-gradient(#ffe9a6, #f2cf6b 45%, #97711f); box-shadow: 0 2px 3px rgba(0, 0, 0, .45); }
+.pp-fan { position: relative; display: block; width: 200px; height: 132px; }
+.pp-fan .stamp { position: absolute; top: 18px; left: 0; width: 104px; height: 104px; }
+.pp-fan .stamp:nth-child(2) { left: 96px; }
+.pp-fan .stamp:last-child { left: 34px; top: 0; width: 132px; height: 132px; }
+.pp-book-in { display: flex; flex-direction: column; align-items: center; gap: 10px; min-height: 290px; justify-content: center; padding: 16px 10px; border: 2px solid rgba(242, 207, 107, .55); border-radius: 12px; color: #dcebdd; text-align: center; }
+.pp-book-in > * { max-width: 100%; }
+.pp-book-title { font-family: var(--display); font-weight: 700; font-size: 1.5rem; letter-spacing: .12em; text-transform: uppercase; color: #f2cf6b; }
+.pp-nums { display: flex; gap: 14px; margin-top: 4px; }
+.pp-num { display: flex; flex-direction: column; font-size: .75rem; line-height: 1.25; }
+.pp-num b { font-family: var(--display); font-size: 1.35rem; color: #f2cf6b; }
+.pp-ideas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 16px 0; }
+.pp-idea { display: flex; gap: 12px; padding: 14px; border: 1px solid var(--line); border-radius: 14px; background: rgba(255, 255, 255, .03); }
+.pp-idea ul { margin: 4px 0 0; padding: 0; list-style: none; color: var(--muted); font-size: .9rem; }
+.pp-tabs { margin-top: 26px; }
+.pp-h2 { margin-top: 24px; margin-bottom: 4px; }
+.pp-games { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 12px; }
+.card.pp-game, .card.pp-mini { display: flex; align-items: center; gap: 14px; padding: 12px 14px; text-decoration: none; color: inherit; min-width: 0; transition: transform .18s ease; }
+.pp-game:hover, .pp-mini:hover { transform: translateY(-3px); }
+.pp-game .cover { width: 58px; height: 58px; flex: none; margin: 0; }
+.pp-game-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.pp-game-text .bar { height: 7px; margin-top: 3px; }
+.pp-game-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 2px 10px; }
+.pp-pts { display: inline-flex; align-items: center; gap: 4px; font-weight: 800; font-size: .82rem; color: #f7c91e; }
+.pp-game-stamp .stamp { width: 62px; height: 62px; margin: -6px -8px -6px -4px; display: block; }
+.pp-game.done, .pp-mini.done { border-color: rgba(240, 189, 76, .5); }
+.pp-minis { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+.pp-mini .stamp { width: 62px; height: 62px; margin: -4px -4px -4px -6px; }
+.pp-name { line-height: 1.25; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.pp-idea .stamp { width: 62px; height: 62px; margin: -6px -7px; }
+/* 1.0.8: logros y sellos de cada juego, cada uno con su icono */
+.gc-n { display: inline-flex; align-items: center; gap: 6px; min-width: 0; white-space: nowrap; font-weight: 700; }
+.gc-n img { width: 20px; height: 20px; flex: none; }
+.pg-over.pg-counts { flex-direction: column; flex-wrap: nowrap; align-items: flex-start; gap: 4px; padding-top: 34px; font-size: .84rem; color: #fff; text-shadow: 0 1px 3px rgba(0, 0, 0, .8); }
+.games-totals { display: flex; flex-wrap: wrap; gap: 6px 8px; }
+.games-totals .gc-n { padding: 5px 12px 5px 7px; border-radius: 99px; background: rgba(255, 255, 255, .07); border: 1px solid var(--line); font-family: var(--display); font-size: .95rem; }
+.shelf-sub { flex-wrap: wrap; row-gap: 3px; }
+.shelf-sub .gc-n { font-size: .82rem; gap: 5px; }
+.shelf-sub .gc-n img { width: 18px; height: 18px; }
+.pp-back { margin-bottom: 10px; }
+.pp-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 12px; margin-top: 18px; }
+.pp-tile { display: flex; align-items: center; gap: 14px; padding: 12px 14px; min-width: 0; }
+.pp-tile[hidden] { display: none; }
+.pp-tile.missing strong { color: var(--muted); }
+.pp-tile-text { min-width: 0; display: flex; flex-direction: column; gap: 3px; line-height: 1.35; overflow-wrap: anywhere; }
+.pp-tile-foot { display: flex; flex-wrap: wrap; gap: 4px 10px; margin-top: 3px; }
+.pp-tile-foot .pill.points { padding-left: 0; }
+.pp-tag { padding: 1px 9px; border-radius: 99px; background: rgba(255, 255, 255, .09); font-weight: 700; }
+.pp-tag.new { background: rgba(47, 166, 59, .22); color: #8fe6a0; }
+.pp-note { margin: -6px 0 14px; }
+.card.pp-start { display: flex; align-items: center; gap: 14px; padding: 12px 16px; margin: 0 0 14px; }
+/* un juego con las dos clases de logros: dos pestañas grandes con lo que llevas de cada una */
+.kind-tabs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 18px; }
+.card.kind-tab { display: flex; align-items: center; gap: 16px; padding: 14px 18px; font: inherit; color: inherit; text-align: left; cursor: pointer; opacity: .72; border-width: 2px; transition: opacity .15s ease, transform .15s ease; }
+.card.kind-tab:hover { opacity: 1; transform: translateY(-2px); }
+.card.kind-tab.on { opacity: 1; }
+.card.kind-logros.on { border-color: #46c257; background: linear-gradient(135deg, rgba(47, 166, 59, .30), rgba(47, 166, 59, .06)); }
+.card.kind-sellos.on { border-color: #7f92f0; background: linear-gradient(135deg, rgba(72, 96, 214, .34), rgba(72, 96, 214, .07)); }
+.kind-tab > img { flex: none; }
+.kind-tab .stamp { width: 68px; height: 68px; margin: -6px; }
+.kind-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.kind-text strong { font-family: var(--display); font-size: 1.15rem; }
+.kind-prog { display: flex; align-items: center; gap: 10px; margin-top: 4px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.kind-prog .bar { flex: 1; }
+.kind-sellos .bar i { background: linear-gradient(90deg, #5a6fe0, #a9b7ff); }
+/* lo que ya tienes: su propio grupo, arriba y con luz */
+.got-group + .got-group { margin-top: 26px; }
+.got-head { display: flex; align-items: center; gap: 8px; margin: 0 0 12px; font-size: 1.05rem; }
+.got-group.mine > .got-head { color: #8fe6a0; }
+.ach-tile.got { border-color: rgba(80, 200, 104, .55); background: linear-gradient(160deg, rgba(47, 166, 59, .26), rgba(47, 166, 59, .06) 70%); }
+.ach-tile.got .icon { box-shadow: 0 0 18px rgba(88, 220, 112, .45); }
+.ach-tile.got[data-tier="oro"] { border-color: rgba(247, 201, 30, .6); }
+.pp-tile.got { border-color: rgba(127, 146, 240, .5); background: linear-gradient(160deg, rgba(72, 96, 214, .24), rgba(72, 96, 214, .05) 70%); }
+.pp-tile.got .stamp { width: 96px; height: 96px; margin: -4px; }
+.pp-list .pp-grid { margin-top: 0; }
+.pp-empty { gap: 18px; }
+@media (prefers-reduced-motion: no-preference) { /* cada estampilla cae en su sitio, una detrás de otra */
+  .pp-tile .stamp:not(.missing) svg { animation: pp-thud .34s cubic-bezier(.2, 1.5, .4, 1) both; animation-delay: calc(var(--i, 0) * 35ms + 80ms); }
+  @keyframes pp-thud { from { opacity: 0; transform: scale(1.9) rotate(9deg); } 60% { opacity: 1; } to { opacity: 1; transform: none; } }
+}
+@media (max-width: 760px) {
+  .pp-hero { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+  .pp-book { width: min(280px, 100%); margin: 0 auto; }
+  .pp-book-in { min-height: 230px; }
+  .pp-ideas, .pp-games, .pp-minis, .pp-grid { grid-template-columns: minmax(0, 1fr); }
+  .kind-tabs { gap: 8px; }
+  .card.kind-tab { gap: 10px; padding: 12px; }
+  .kind-tab > img { width: 38px; height: 38px; }
+  .kind-tab .stamp { width: 48px; height: 48px; margin: -5px; }
+  .kind-note { display: none; } /* en el celular basta el nombre */
+  .kind-text strong { font-size: 1rem; }
+}
+
+/* ---------- 1.0.8: la tele de Greeny (portada, js/tv.js) ---------- */
+.gtv-room { position: relative; display: grid; grid-template-columns: minmax(0, 1.95fr) minmax(0, 1fr); gap: 0 22px; padding: 0 30px 24px; border-radius: 28px; overflow: hidden;
+  background: #2c4a1c url("../img/showcase/cuarto_fondo.webp") center bottom / cover no-repeat; box-shadow: inset 0 0 0 2px rgba(255, 255, 255, .08), 0 18px 40px rgba(0, 0, 0, .35); }
+/* el cartel de madera del rincon, con la pantalla dentro: cuelga de dos sogas y se mece un poco */
+.gtv-set { position: relative; margin-top: 58px; padding: 14px 14px 0; border-radius: 18px; background: linear-gradient(180deg, #7b4a22, #5a3216); transform-origin: 50% -58px;
+  box-shadow: inset 0 0 0 3px #3a1f0c, inset 0 0 0 6px #b9803c, 0 14px 26px rgba(0, 0, 0, .45); animation: gtv-swing 7s ease-in-out infinite; }
+@keyframes gtv-swing { 0%, 100% { transform: rotate(-.35deg); } 50% { transform: rotate(.35deg); } }
+.gtv-rope { position: absolute; top: -70px; width: 9px; height: 80px; border-radius: 5px; background: repeating-linear-gradient(155deg, #c99a5b 0 5px, #8a5c2b 5px 9px); box-shadow: 0 2px 4px rgba(0, 0, 0, .4); }
+.gtv-rope.l { left: 12%; } .gtv-rope.r { right: 12%; }
+.gtv-rope::after { content: ""; position: absolute; left: 50%; bottom: -7px; width: 18px; height: 18px; margin-left: -9px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #e6b56d, #8a5c2b); }
+.gtv-screen { position: relative; aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden; background: #050b07; box-shadow: 0 0 0 3px #2a1507; }
+.gtv-screen > * { display: block; width: 100%; height: 100%; object-fit: cover; }
+.gtv-shot { animation: gtv-in .45s ease both; }
+@keyframes gtv-in { from { opacity: 0; transform: scale(1.04); } }
+/* la nieve al cambiar de canal */
+.gtv-screen::after { content: ""; position: absolute; inset: 0; opacity: 0; pointer-events: none; background: repeating-linear-gradient(0deg, rgba(255, 255, 255, .28) 0 2px, rgba(0, 0, 0, .35) 2px 4px), linear-gradient(90deg, #8fd6a0, #dff5e4 50%, #8fd6a0); }
+.gtv-screen.zap::after { animation: gtv-zap .38s steps(5) both; }
+@keyframes gtv-zap { 0% { opacity: .85; background-position: 0 0, 0 0; } 60% { opacity: .55; background-position: 0 11px, 60px 0; } 100% { opacity: 0; background-position: 0 23px, 0 0; } }
+.gtv-label { display: block; padding: 7px 10px 10px; text-align: center; font-family: var(--display); font-weight: 600; font-size: .92rem; line-height: 1.2; color: #f4d9a6; text-shadow: 0 1px 2px rgba(0, 0, 0, .6); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* Greeny, parado en la grama, y lo que dice */
+.gtv-host { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 14px; min-width: 0; padding-top: 40px; }
+.gtv-say { position: relative; display: grid; align-items: center; margin: 0; padding: 14px 18px; border-radius: 20px; background: linear-gradient(180deg, #37b44f, #1f8f3a); color: #fff; font-family: var(--display); font-weight: 600; font-size: 1.12rem; line-height: 1.3; text-align: center;
+  box-shadow: 0 5px 0 #14632a, 0 12px 22px rgba(0, 0, 0, .35); }
+.gtv-say::after { content: ""; position: absolute; left: 50%; bottom: -14px; margin-left: -10px; border: 10px solid transparent; border-bottom-width: 0; border-top: 14px solid #14632a; }
+.gtv-say > span { grid-area: 1 / 1; visibility: hidden; }
+.gtv-say > span.on { visibility: visible; animation: gtv-in .35s ease both; }
+.gtv-pet { width: min(100%, 236px); height: auto; margin-bottom: -4px; cursor: pointer; filter: drop-shadow(0 10px 10px rgba(0, 0, 0, .35)); }
+.gtv-pet.hop { animation: gtv-hop .6s cubic-bezier(.3, 1.5, .5, 1); }
+@keyframes gtv-hop { 0% { transform: scale(1.08, .88); } 40% { transform: translateY(-34px) scale(.95, 1.07); } 75% { transform: translateY(0) scale(1.06, .92); } 100% { transform: none; } }
+/* los cartuchos: uno por canal */
+.gtv-carts { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; margin-top: 24px; }
+.gtv-cart { position: relative; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 18px 6px 14px; border: 0; border-radius: 12px 12px 9px 9px; color: #eaf6ec; font: 600 .98rem/1.15 var(--display); cursor: pointer; overflow: hidden;
+  background: linear-gradient(180deg, #2b3a31, #17231c); box-shadow: inset 0 0 0 2px rgba(255, 255, 255, .1), 0 5px 0 #0b130e, 0 10px 16px rgba(0, 0, 0, .35); transition: transform .2s cubic-bezier(.3, 1.6, .5, 1), background .2s ease; }
+.gtv-cart::before { content: ""; position: absolute; top: 6px; left: 50%; width: 34%; height: 4px; margin-left: -17%; border-radius: 3px; background: rgba(0, 0, 0, .45); }
+.gtv-cart img { width: 44px; height: 44px; }
+.gtv-cart:hover { transform: translateY(-4px); }
+.gtv-cart.on { transform: translateY(-8px); background: linear-gradient(180deg, #2f9e49, #176b30); box-shadow: inset 0 0 0 2px rgba(255, 255, 255, .45), 0 5px 0 #0d4720, 0 14px 22px rgba(0, 0, 0, .4); }
+.gtv-cart:focus-visible { outline: 3px solid #ffd84a; outline-offset: 3px; }
+.gtv-bar { position: absolute; left: 0; bottom: 0; height: 5px; width: 0; background: #ffd84a; opacity: 0; }
+.gtv-cart.on .gtv-bar { opacity: 1; }
+/* la pagina del pasaporte: un sello cae sobre cada juego */
+.gtv-pass { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-rows: repeat(2, minmax(0, 1fr)); gap: 3.2%; padding: 3.4% 4%; background: radial-gradient(circle at 50% 40%, #1c6b3e, #0b3a20); }
+.gtv-visa { position: relative; display: flex; flex-direction: column; min-height: 0; border-radius: 10px; overflow: hidden; color: #fff; text-decoration: none; background: #f6edd6; box-shadow: 0 4px 10px rgba(0, 0, 0, .35); }
+.gtv-visa .cover { flex: 1; min-height: 0; margin: 0; width: 100%; border-radius: 0; aspect-ratio: auto; }
+.gtv-visa .cover img { width: 100%; height: 100%; object-fit: cover; filter: saturate(.75) brightness(.82); }
+.gtv-visa > span:last-child { padding: 4px 6px 5px; text-align: center; font: 700 .82rem/1.2 var(--display); color: #2f3f9e; }
+.gtv-visa .stamp { position: absolute; left: 50%; top: 42%; width: 76%; height: auto; aspect-ratio: 1; margin: -38% 0 0 -38%; animation: gtv-stamp .42s cubic-bezier(.3, 1.4, .5, 1) both; animation-delay: calc(.5s + var(--i) * .55s); }
+@keyframes gtv-stamp { 0% { opacity: 0; transform: scale(2.6) rotate(16deg); } 55% { opacity: 1; transform: scale(.9) rotate(-10deg); } 100% { opacity: 1; transform: scale(1) rotate(-8deg); } }
+@media (max-width: 900px) {
+  .gtv-room { grid-template-columns: minmax(0, 1fr); padding: 0 12px 16px; border-radius: 22px; }
+  .gtv-set { margin-top: 40px; padding: 10px 10px 0; transform-origin: 50% -40px; }
+  .gtv-rope { top: -52px; height: 62px; }
+  .gtv-label { font-size: .84rem; padding: 6px 8px 8px; }
+  .gtv-host { flex-direction: row-reverse; justify-content: center; align-items: center; gap: 18px; padding: 16px 4px 0; }
+  .gtv-say { flex: 1; font-size: 1rem; padding: 11px 14px; }
+  .gtv-say::after { left: -13px; bottom: auto; top: 50%; margin: -10px 0 0; border: 10px solid transparent; border-left-width: 0; border-right: 14px solid #1f8f3a; }
+  .gtv-pet { width: 116px; margin: 0; }
+  .gtv-carts { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px 10px; margin-top: 18px; }
+  .gtv-cart { padding: 15px 4px 12px; font-size: .9rem; }
+  .gtv-cart img { width: 36px; height: 36px; }
+  .gtv-visa > span:last-child { font-size: .62rem; padding: 2px 2px 3px; white-space: nowrap; overflow: hidden; }
+  .gtv-visa { border-radius: 6px; }
+}
+@media (prefers-reduced-motion: reduce) { .gtv-set, .gtv-shot, .gtv-say > span.on, .gtv-pet.hop, .gtv-screen.zap::after, .gtv-visa .stamp { animation: none; } }

@@ -51,6 +51,21 @@ def rest(url, key, table, query):
         start += 1000
 
 
+def sellos(url, key):
+    """Estampillas del Album por juego, y cuales juegos usan los logros de Steam. Si aun no estan, nada."""
+    try:
+        by = {}
+        for s in rest(url, key, "stamps", "select=title_id,stamp_id,name_en,name_es,desc_en,desc_es,sort&order=title_id,sort"):
+            by.setdefault(s["title_id"], []).append(s)
+        req = urllib.request.Request(f"{url}/rest/v1/rpc/stamp_catalog", data=b"{}",
+                                     headers={"apikey": key, "Content-Type": "application/json"})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return by, {g["title_id"] for g in json.load(r) if g["official"]}
+    except OSError as e:
+        print("sin estampillas:", e)
+        return {}, set()
+
+
 def slugify(name):
     s = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode()
     s = re.sub(r"[^a-zA-Z0-9]+", "-", s.lower()).strip("-")
@@ -129,7 +144,7 @@ def page(title, desc, path, body, image=None, ld=None, depth=1):
 {body}
 <section class="about">
 <h2>What is Greeny?</h2>
-<p>Greeny is a free, unofficial achievement system for the Nintendo Switch, made by fans. It runs on your console while you play, unlocks achievements in real time with a pop-up, and syncs them to your profile so you can compare with friends and climb the rankings.</p>
+<p>Greeny is a free achievement system for the Nintendo Switch, made by fans. It runs on your console while you play, unlocks achievements in real time with a pop-up, and syncs them to your profile so you can compare with friends and climb the rankings.</p>
 <p><a class="btn" href="https://github.com/JhondyDario/Greeny/releases/latest">Download Greeny</a><a class="btn alt" href="{up}#/como-funciona">How it works</a></p>
 </section>
 </main>
@@ -147,7 +162,8 @@ def main():
     by = {}
     for a in achs:
         by.setdefault(a["title_id"], []).append(a)
-    games = [g for g in games if by.get(g["title_id"])]  # solo juegos con logros
+    games = [g for g in games if by.get(g["title_id"]) and g["status"] != "no_jugable"]  # solo juegos con logros que se puedan jugar con Greeny
+    stamps, official = sellos(url, key)
     games.sort(key=lambda g: (ORDER.get(g["status"], 9), g["name"].lower()))
 
     out = os.path.join(web, "games")
@@ -178,18 +194,33 @@ def main():
                          f'<span class="pts">{a["points"] or 0} pts{f"<small>{tier}</small>" if tier else ""}</span></li>')
         title = f"{name} Achievements (Nintendo Switch) | Greeny"
         desc = (f"All {len(lst)} achievements for {name} on Nintendo Switch, worth {pts} points. "
-                f"Unlock them on your console with Greeny, the free unofficial achievement system.")
+                f"Unlock them on your console with Greeny, free and fan-made.")
+        extra, seals, main = "", stamps.get(tid, []), g["status"] in ("perfecto", "jugable")
+        intro = f"{E(st_help)} Track every achievement below on your Switch with Greeny: they unlock while you play and show up on your profile."
+        if seals:
+            what = "the same achievements it has on Steam" if tid in official else "made by Greeny"
+            extra = (f'<h2>Stamp achievements</h2><p class="stats"><b>{len(seals)}</b> stamps, {what}. When you close the game, '
+                     f'Greeny reads your save and sticks a stamp in your album for what you have already done, even if it was years ago. Stamps arrive on the console with Greeny 1.0.8.</p><ul class="list">'
+                     + "".join(f'<li class="ach"><div><h3>{E(s["name_en"] or s["name_es"])}</h3><p>{E(s["desc_en"] or s["desc_es"] or "")}</p></div></li>' for s in seals)
+                     + "</ul>")
+            if not main:  # lo bueno de este juego son las estampillas: van primero
+                intro = "Close the game and Greeny adds a stamp to your album for everything your save shows you have done. They are the achievements in your own save, no cheating."
+                title = f"{name} Achievements on Nintendo Switch: {len(seals)} Stamp Achievements | Greeny"
+                desc = (f"{len(seals)} achievements for {name} on Nintendo Switch"
+                        f"{', the same ones it has on Steam' if tid in official else ''}, read from your save. "
+                        f"Everything you already did counts. Free with Greeny.")
         path = f"games/{slug}/"
         app = f"../../#/juego/{tid}"
         body = f"""<p class="crumbs"><a href="../../">Greeny</a> › <a href="../">Games</a> › {E(name)}</p>
 <div class="hero">{f'<img src="{E(cover)}" alt="{E(name)} cover" width="220" height="220">' if cover else ''}
 <div><h1>{E(name)} achievements</h1>
 <span class="pill st-{E(g['status'] or 'sin_empezar')}" title="{E(st_help)}">{st}</span><span class="pill">{kind}</span>
-<p class="stats"><b>{len(lst)}</b> achievements · <b>{pts}</b> points</p>
-<p>{E(st_help)} Track every achievement below on your Switch with Greeny: they unlock while you play and show up on your profile.</p>
+<p class="stats">{f"<b>{len(seals)}</b> stamps · " if seals else ""}<b>{len(lst)}</b> achievements · <b>{pts}</b> points</p>
+<p>{intro}</p>
 <a class="btn" href="{app}">See live stats and who unlocked them</a></div></div>
-<h2>Achievement list</h2>
-<ul class="list">{''.join(items)}</ul>"""
+{"" if main else extra}
+<h2>{"Achievement list" if main or not seals else "Achievements while you play"}</h2>
+<ul class="list">{''.join(items)}</ul>{extra if main else ""}"""
         ld = [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Greeny", "item": SITE},
             {"@type": "ListItem", "position": 2, "name": "Games", "item": SITE + "games/"},
@@ -203,7 +234,7 @@ def main():
             page(title, desc, path, body, image=cover, ld=ld, depth=2))
         urls.append((path, (g["updated_at"] or today)[:10]))
         pic = f'<img src="{E(cover)}" alt="" loading="lazy">' if cover else '<img alt="">'
-        cards.append(f'<li><a href="{slug}/">{pic}<span>{E(name)}<small>{len(lst)} achievements · {st}</small></span></a></li>')
+        cards.append(f'<li><a href="{slug}/">{pic}<span>{E(name)}<small>{len(lst)} achievements{f" · {len(seals)} stamps" if seals else ""} · {st}</small></span></a></li>')
 
     # para el boton Compartir de la web (title_id -> carpeta)
     open(os.path.join(out, "slugs.json"), "w", encoding="utf-8").write(json.dumps(slugs, separators=(",", ":")))
@@ -214,7 +245,7 @@ def main():
 <ul class="games">{''.join(cards)}</ul>"""
     open(os.path.join(out, "index.html"), "w", encoding="utf-8").write(
         page("Nintendo Switch Games with Achievements | Greeny",
-             f"Browse {len(games)} Nintendo Switch games with {total} achievements you can unlock on your console with Greeny, the free unofficial achievement system.",
+             f"Browse {len(games)} Nintendo Switch games with {total} achievements you can unlock on your console with Greeny, free and fan-made.",
              "games/", body, depth=1))
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
           f"<url><loc>{SITE}</loc><lastmod>{today}</lastmod></url>", f"<url><loc>{SITE}games/</loc><lastmod>{today}</lastmod></url>"]

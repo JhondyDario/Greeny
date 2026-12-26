@@ -54,10 +54,21 @@ the global ranking.
 
 If you make homebrew and want achievements, tell us on [Discord](https://discord.gg/4KU8C9bEHy).
 
-## Can achievements unlock from my save file?
+## What is the Album?
 
-No, and that is on purpose. Achievements unlock **live, while you play**, the moment you do the thing.
-Unlocking them by scanning a save file would hand you everything at once and take the fun out of earning them.
+Greeny has two kinds of achievements. The Album arrives with Greeny 1.0.8:
+
+- **Live achievements** pop while you play, the moment you do it. They give you points and raise your level.
+- **Stamp achievements** are the ones in your own saved games, no cheating. When you close a game, Greeny reads your save
+  and sticks a stamp in your Album for everything you have already done, even if it was years ago. Most games bring the official achievements
+  they have on Steam, PlayStation or Xbox, plus some made by Greeny.
+
+Stamps have their own ranking and also raise your level. The ones you get playing with Greeny on your console count there; the ones you already had
+stay in your Album as *from before*.
+
+Greeny only **reads** the save, never while the game is running, never writes to it and never uploads it.
+
+## Why did an achievement give me no points?
 
 If you already met a goal before Greeny started watching (for example, you already had 99 lives), you still get
 the achievement and its pop-up. It is marked as *already had*, though, and gives **no points** and does not

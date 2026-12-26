@@ -24,10 +24,15 @@ Pop-ups while you play, a profile, rankings with friends, and a small green frie
 earn it, not by guessing later. Every game shows its real state: *Perfect* (the full list was tested), *Testing*,
 or *Not available*, so you always know what you are getting. Ports never add points to the global ranking.
 
+**Your old saves count** (coming in 1.0.8). Close a game and Greeny reads your save, then adds a stamp to your *Album* for everything you
+have already done, even if it was years ago. Hollow Knight, The Witcher 3, Hades, Stardew Valley, Sonic Frontiers and 45 more
+bring their official achievements; Super Mario Odyssey, both Zeldas, Metroid Dread and 24 more have their
+own. So do 16 ports, read from their saves on the SD card. 4398 stamp achievements in 94 games, with their own ranking.
+
 **Made with players.** Something didn't unlock? Report it from the app or the website. When it gets fixed, you get a
 notice. Testers on Discord try new games before anyone else.
 
-**A catalog that keeps growing.** 22 games are *Perfect* today, with 835 achievements between them, and 154 games
+**A catalog that keeps growing.** 23 games are *Perfect* today, with 863 achievements between them, and 137 more
 are on the way. Every game has at least 31 achievements: real goals from the game, plus a few for how you play it
 (sessions, hours, coming back).
 
@@ -46,12 +51,12 @@ for the shop: themes, music, profile photos and phrases.
 |---|--:|
 | Super Mario 3D World + Bowser's Fury | 76 |
 | Mario Kart 8 Deluxe | 54 |
-| Mighty Morphin Power Rangers: Rita's Rewind | 45 |
 | Super Smash Bros. Ultimate | 44 |
-| Overcooked! 2 | 39 |
+| Mighty Morphin Power Rangers: Rita's Rewind | 44 |
+| Overcooked! 2 | 38 |
 | Mario Strikers: Battle League | 38 |
 | TMNT: Shredder's Revenge | 37 |
-| Super Mario Bros. Wonder | 36 |
+| Super Mario Bros. Wonder | 35 |
 | Dragon Ball FighterZ | 35 |
 | Super Mario Party Jamboree | 34 |
 | Luigi's Mansion 3 | 34 |
@@ -71,6 +76,7 @@ for the shop: themes, music, profile photos and phrases.
 | Cave Story | 31 |
 | Perfect Dark | 31 |
 | Mega Man X | 31 |
+| Doom | 31 |
 
 </td></tr>
 </table>
@@ -110,7 +116,7 @@ Make a homebrew game or a port? Add one C file, [`greeny.h`](sdk/greeny.h) (MIT)
 the same pop-ups, profile and app as retail games. Guide: [Greeny SDK](sdk/).
 
 Ready-made ports with Greeny: [greeny-ports](https://github.com/JhondyDario/greeny-ports) (Cave Story, Celeste
-Classic, Sonic Mania, Super Metroid, Zelda: A Link to the Past, Perfect Dark, Mega Man X) and
+Classic, Sonic Mania, Super Metroid, Zelda: A Link to the Past, Perfect Dark, Mega Man X, Doom) and
 [greeny-sm64](https://github.com/JhondyDario/greeny-sm64). Commercial games use your own copy.
 
 ## Questions
