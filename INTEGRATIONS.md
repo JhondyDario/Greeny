@@ -39,6 +39,9 @@ read-only and expect it to be missing (Greeny may not be installed, or the game 
 | `progress/<TITLE_ID>.txt` | Progress of locked achievements: `id value` per line (e.g. `coins_100 37`). |
 | `played/<TITLE_ID>.txt` | Unix time when the game was last opened with Greeny. |
 | `info/<TITLE_ID>.txt` | The game's achievement list for display: `[id]` sections with `name`, `desc`, `name.en`, `desc.en`, `points`, `tier` (`bronce`, `plata` or `oro`; when missing it comes from the points). It has no memory addresses. |
+| `stamps/<TITLE_ID>.inf` | The game's stamp achievements (read from the player's own save), in the same format as `info/`. They are a separate list: a game can have live achievements, stamps or both. Ignore the keys you don't know. |
+| `stamped/<TITLE_ID>.txt` | One line per stamp the player has: `id\|unix_time\|verified`. `verified` is `1` when Greeny saw it appear while playing, `0` if it was already done before Greeny (it gives no points). It can change while a game is open. |
+| `games/<TITLE_ID>.lng`, `stamps/<TITLE_ID>.lng` | Names and descriptions in the console's language, only when it is French, Russian, Chinese, Polish or Portuguese. The first line starts with `#` and the language code (`# fr …`); the rest are `id`, name and description separated by tabs. |
 | `config.ini` | Greeny's settings (`lang = es/en/auto`, `theme`, …). |
 
 Points per achievement and medals: bronze up to 10 points, silver up to 25, gold above (unless `tier` says

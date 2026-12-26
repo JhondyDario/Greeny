@@ -27,7 +27,7 @@ Greeny añade logros a los juegos de tu Switch. Mientras juegas mira lo que pasa
 2. Comprueba que tu versión del juego es la que pide su página. Los logros en vivo la necesitan.
 3. Abre el juego como siempre. No hay que dejar Greeny abierto.
 4. Juega. El aviso sale en el momento en que cumples la meta.
-5. Al cerrar el juego, Greeny mira tu partida y pega las estampillas que te tocan.
+5. Cuando el juego guarda, Greeny mira tu partida y pega las estampillas que te tocan.
 
 ## Botones de la app {botones}
 Los botones que sirven en cada pantalla salen siempre abajo. Estos son los de **Mis juegos**:
@@ -59,9 +59,8 @@ Salen **mientras juegas**, en el instante en que cumples la meta: juntar 100 mon
 - Necesitan **la versión exacta** del juego que indica su página.
 
 ## Logros de estampilla {de-estampilla}
-!108
-![Greeny lee la partida al cerrar el juego y pega la estampilla](img/es/estampilla.jpg 440x265)
-Salen de **tu partida guardada**. Cuando cierras un juego, Greeny la lee y pega en tu Álbum una estampilla por cada cosa que ya hiciste, aunque fuera hace años.
+![Greeny lee la partida cuando el juego guarda y pega la estampilla](img/es/estampilla.jpg 440x265)
+Salen de **tu partida guardada**. Cada vez que el juego guarda, Greeny la lee y pega en tu Álbum una estampilla por cada cosa que ya hiciste, aunque fuera hace años.
 
 - Muchos juegos traen aquí los mismos logros que tienen en Steam, PlayStation o Xbox.
 - Las que consigues jugando con Greeny dan **puntos** para tu nivel. No dan monedas.
@@ -71,7 +70,7 @@ Salen de **tu partida guardada**. Cuando cierras un juego, Greeny la lee y pega 
 ## En qué se diferencian {diferencias}
 | | En vivo | De estampilla |
 |---|---|---|
-| Cuándo salen | Mientras juegas | Al cerrar el juego |
+| Cuándo salen | En el momento, mientras juegas | Segundos después de que el juego guarda |
 | De dónde salen | De lo que pasa en pantalla | De tu partida guardada |
 | Versión del juego | La exacta | Casi siempre cualquiera |
 | Dan | Puntos y monedas | Puntos |
@@ -90,24 +89,24 @@ Con las estampillas pasa lo mismo: lo que ya tenías se pega en tu Álbum como *
 > Cómo y cuándo lee Greeny tus partidas.
 
 ## Cuándo se pegan {cuando}
-!108
-- **Al cerrar un juego.** Unos segundos después, Greeny lee la partida y te enseña las estampillas nuevas. Si son más de tres, las demás salen juntas en un solo aviso.
+- **Mientras juegas.** Unos segundos después de que el juego guarda, Greeny lee la partida y te enseña las estampillas nuevas. Si son más de tres, las demás salen juntas en un solo aviso.
+- **Al cerrar el juego.** La mira otra vez, por si quedó algo.
 - **Con la consola en reposo.** Si te quedas en el menú HOME, revisa poco a poco los juegos que nunca ha mirado. Lo que ya habías hecho entra como «de antes», con un solo aviso que te dice cuántas son.
 
-Guarda la partida antes de cerrar: Greeny solo ve lo que quedó guardado.
+Guarda la partida para que salgan: Greeny solo ve lo que quedó guardado.
+
+! Si la consola se apagó justo cuando Greeny leía una partida, deja de mirar mientras juegas y las estampillas salen al cerrar el juego. Para que lo intente otra vez, borra `config/greeny/live_save.txt` de la SD.
 
 ## Es seguro para tus partidas {seguro}
-Greeny **nunca escribe** en una partida, nunca la abre mientras el juego está en marcha y nunca la sube a internet. Solo guarda la lista de estampillas.
+Greeny **nunca escribe** en una partida y nunca la sube a internet. Mientras juegas la lee sin abrirla, así no le estorba al juego. Solo guarda la lista de estampillas.
 
 ## «De antes» y las que cuentan {de-antes}
-!108
 - **De antes:** ya estaba en tu partida cuando Greeny la vio por primera vez. Se queda en tu Álbum, sin puntos ni ranking.
 - **Nueva:** la conseguiste jugando con Greeny. Da de 5 a 50 puntos según lo rara que sea.
 
 Si en muy poco tiempo aparecen muchas de golpe, solo cuentan las que se pueden sacar jugando: 4, más una por cada 3 minutos de juego. El resto queda como «de antes». Es para que copiar la partida de otra persona no sirva de nada.
 
 ## Qué significan los colores {color-estampillas}
-!108
 El color de una estampilla dice qué tan difícil es y cuántos puntos da.
 
 | Color | Dificultad | Puntos |
@@ -120,13 +119,11 @@ El color de una estampilla dice qué tan difícil es y cuántos puntos da.
 Puedes ver solo las de una dificultad: en la app, con {Y} dentro de las estampillas de un juego; en la web, con los botones de color de su página.
 
 ## Encontrar juegos en el Álbum {filtros-album}
-!108
 En la app, pulsa {X} para abrir los filtros: juegos donde ya tienes estampillas, donde no tienes ninguna, completos, por tipo, los que están en tu consola y el orden. Con {Y} buscas por nombre.
 
 En la web están los mismos filtros en **Álbum → Juegos con estampillas**.
 
 ## Apagar las estampillas {apagar-estampillas}
-!108
 En **Opciones → En el juego** puedes apagar la revisión de partidas. Las que ya tienes se quedan.
 
 # Puntos, nivel y premios {puntos}
@@ -332,9 +329,8 @@ Si tu aporte sirve, te llega un aviso y ganas puntos de Greeny y la medalla **Ra
 Tu versión del juego no es la que usan los logros. Actualiza el juego a la versión de su página. Si la tuya es más nueva que la de Greeny, avísanos en Soporte: hay que preparar los logros para esa versión.
 
 ## No aparecen estampillas {no-estampillas}
-!108
-- Guarda la partida y **cierra** el juego: con el juego abierto no se lee.
-- Espera unos segundos en el menú HOME.
+- **Guarda** la partida y espera unos segundos.
+- Si no sale nada, cierra el juego y espera en el menú HOME: ahí Greeny la mira otra vez.
 - Mira en su página que el juego tenga estampillas.
 - Si usas varios perfiles de la consola, juega con el que tiene la partida.
 
@@ -378,7 +374,7 @@ Solo se pide poner **«Achievements by Greeny»** y no escribir en esos archivos
 Greeny no cambia tus juegos, pero el riesgo está en usar un sistema personalizado, con Greeny o sin él. Usa **emuMMC** y no conectes esa consola a los servidores de Nintendo.
 
 ## ¿Pone lento el juego? {rendimiento}
-No. Mira unos pocos números unas cuantas veces por segundo. Usa alrededor de 1.5 MB de memoria del sistema y nada de la del juego.
+No. Mira unos pocos números unas cuantas veces por segundo. Usa alrededor de 1.6 MB de memoria del sistema y nada de la del juego.
 
 ## ¿Necesito Tesla? {necesito-tesla}
 No. Los avisos salen igual. Tesla solo sirve para ver la lista sin salir del juego y para el buscador.

@@ -27,7 +27,7 @@ Greeny adds achievements to the games on your Switch. While you play it watches 
 2. Check that your version of the game is the one its page asks for. Live achievements need it.
 3. Open the game as usual. You don't have to leave Greeny open.
 4. Play. The pop-up shows the moment you reach the goal.
-5. When you close the game, Greeny looks at your save and sticks the stamps you've earned.
+5. When the game saves, Greeny looks at your save and sticks the stamps you've earned.
 
 ## App buttons {botones}
 The buttons that work on each screen are always shown at the bottom. These are the ones in **My games**:
@@ -59,9 +59,8 @@ They show **while you play**, the instant you reach the goal: collecting 100 coi
 - They need **the exact version** of the game shown on its page.
 
 ## Stamp achievements {de-estampilla}
-!108
-![Greeny reads the save when you close the game and sticks the stamp](img/en/estampilla.jpg 440x265)
-They come from **your save**. When you close a game, Greeny reads it and sticks a stamp in your Album for each thing you've already done, even if it was years ago.
+![Greeny reads the save when the game saves and sticks the stamp](img/en/estampilla.jpg 440x265)
+They come from **your save**. Every time the game saves, Greeny reads it and sticks a stamp in your Album for each thing you've already done, even if it was years ago.
 
 - Many games have the same achievements here as on Steam, PlayStation or Xbox.
 - The ones you get playing with Greeny give **points** for your level. They don't give coins.
@@ -71,7 +70,7 @@ They come from **your save**. When you close a game, Greeny reads it and sticks 
 ## How they differ {diferencias}
 | | Live | Stamp |
 |---|---|---|
-| When they show | While you play | When you close the game |
+| When they show | Right away, while you play | Seconds after the game saves |
 | Where they come from | What happens on screen | Your save |
 | Game version | The exact one | Almost always any |
 | They give | Points and coins | Points |
@@ -90,24 +89,24 @@ Stamps work the same way: what you already had goes in your Album as **“from b
 > How and when Greeny reads your saves.
 
 ## When they're added {cuando}
-!108
-- **When you close a game.** A few seconds later, Greeny reads the save and shows you the new stamps. If there are more than three, the rest come together in one pop-up.
+- **While you play.** A few seconds after the game saves, Greeny reads the save and shows you the new stamps. If there are more than three, the rest come together in one pop-up.
+- **When you close the game.** It checks again, in case something was left.
 - **When the console is idle.** If you stay on the HOME Menu, it slowly checks the games it has never looked at. What you had already done goes in as “from before”, with a single pop-up that tells you how many there are.
 
-Save your game before closing it: Greeny only sees what was saved.
+Save your game to get them: Greeny only sees what was saved.
+
+! If the console shut down right while Greeny was reading a save, it stops checking while you play and the stamps come when you close the game. To let it try again, delete `config/greeny/live_save.txt` from the SD card.
 
 ## It's safe for your saves {seguro}
-Greeny **never writes** to a save, never opens it while the game is running and never uploads it. It only keeps the list of stamps.
+Greeny **never writes** to a save and never uploads it. While you play, it reads the save without opening it, so it doesn't get in the game's way. It only keeps the list of stamps.
 
 ## “From before” and the ones that count {de-antes}
-!108
 - **From before:** it was already in your save when Greeny saw it for the first time. It stays in your Album, without points or ranking.
 - **New:** you got it playing with Greeny. It gives 5 to 50 points depending on how rare it is.
 
 If many appear at once in very little time, only the ones that can really be earned by playing count: 4, plus one for every 3 minutes of play. The rest stay as “from before”. That way copying someone else's save is useless.
 
 ## What the colors mean {color-estampillas}
-!108
 A stamp's color tells you how hard it is and how many points it gives.
 
 | Color | Difficulty | Points |
@@ -120,13 +119,11 @@ A stamp's color tells you how hard it is and how many points it gives.
 You can see only the ones of one difficulty: in the app, press {Y} inside a game's stamps; on the website, use the color buttons on its page.
 
 ## Finding games in the Album {filtros-album}
-!108
 In the app, press {X} to open the filters: games where you already have stamps, where you have none, complete ones, by type, the ones on your console, and the order. Press {Y} to search by name.
 
 The website has the same filters in **Album → Games with stamps**.
 
 ## Turning stamps off {apagar-estampillas}
-!108
 In **Options → In-game** you can turn off the save check. The ones you already have stay.
 
 # Points, level and rewards {puntos}
@@ -332,9 +329,8 @@ If your find is useful, you get a notification, Greeny points and the **Tracker*
 Your version of the game isn't the one the achievements use. Update the game to the version on its page. If yours is newer than Greeny's, tell us in Support: the achievements have to be prepared for that version.
 
 ## No stamps show {no-estampillas}
-!108
-- Save and **close** the game: it isn't read while the game is open.
-- Wait a few seconds on the HOME Menu.
+- **Save** the game and wait a few seconds.
+- If nothing shows up, close the game and wait on the HOME Menu: Greeny checks it again there.
 - Check on its page that the game has stamps.
 - If you use several console users, play with the one that has the save.
 
@@ -378,7 +374,7 @@ We only ask you to show **“Achievements by Greeny”** and not to write to tho
 Greeny doesn't change your games, but the risk is in using custom firmware, with or without Greeny. Use **emuMMC** and don't connect that console to Nintendo's servers.
 
 ## Does it slow the game down? {rendimiento}
-No. It looks at a few numbers a few times per second. It uses about 1.5 MB of system memory and none of the game's.
+No. It looks at a few numbers a few times per second. It uses about 1.6 MB of system memory and none of the game's.
 
 ## Do I need Tesla? {necesito-tesla}
 No. Pop-ups show anyway. Tesla is only for seeing the list without leaving the game and for the finder.

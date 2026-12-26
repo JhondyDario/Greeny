@@ -27,7 +27,7 @@ Greeny ajoute des succès aux jeux de ta Switch. Pendant que tu joues, il regard
 2. Vérifie que ta version du jeu est celle que demande sa page. Les succès en direct en ont besoin.
 3. Ouvre le jeu comme d'habitude. Pas besoin de laisser Greeny ouvert.
 4. Joue. Le pop-up sort au moment où tu atteins l'objectif.
-5. Quand tu fermes le jeu, Greeny regarde ta partie et colle les timbres que tu as mérités.
+5. Quand le jeu sauvegarde, Greeny regarde ta partie et colle les timbres que tu as mérités.
 
 ## Boutons de l'app {botones}
 Les boutons utiles sur chaque écran sont toujours affichés en bas. Voici ceux de **Mes jeux** :
@@ -59,9 +59,8 @@ Ils sortent **pendant que tu joues**, à l'instant où tu atteins l'objectif : r
 - Ils ont besoin de **la version exacte** du jeu indiquée sur sa page.
 
 ## Succès timbre {de-estampilla}
-!108
-![Greeny lit la partie quand tu fermes le jeu et colle le timbre](img/en/estampilla.jpg 440x265)
-Ils viennent de **ta sauvegarde**. Quand tu fermes un jeu, Greeny la lit et colle dans ton Album un timbre pour chaque chose que tu as déjà faite, même il y a des années.
+![Greeny lit la partie quand le jeu sauvegarde et colle le timbre](img/en/estampilla.jpg 440x265)
+Ils viennent de **ta sauvegarde**. Chaque fois que le jeu sauvegarde, Greeny la lit et colle dans ton Album un timbre pour chaque chose que tu as déjà faite, même il y a des années.
 
 - Beaucoup de jeux ont ici les mêmes succès que sur Steam, PlayStation ou Xbox.
 - Ceux que tu obtiens en jouant avec Greeny donnent des **points** pour ton niveau. Ils ne donnent pas de pièces.
@@ -71,7 +70,7 @@ Ils viennent de **ta sauvegarde**. Quand tu fermes un jeu, Greeny la lit et coll
 ## Leurs différences {diferencias}
 | | En direct | Timbre |
 |---|---|---|
-| Quand ils sortent | Pendant que tu joues | En fermant le jeu |
+| Quand ils sortent | Tout de suite, pendant que tu joues | Quelques secondes après la sauvegarde du jeu |
 | D'où ils viennent | De ce qui se passe à l'écran | De ta sauvegarde |
 | Version du jeu | L'exacte | Presque toujours n'importe laquelle |
 | Ils donnent | Points et pièces | Points |
@@ -90,24 +89,24 @@ Pour les timbres, c'est pareil : ce que tu avais déjà entre dans ton Album com
 > Comment et quand Greeny lit tes parties.
 
 ## Quand ils se collent {cuando}
-!108
-- **Quand tu fermes un jeu.** Quelques secondes après, Greeny lit la partie et te montre les nouveaux timbres. S'il y en a plus de trois, les autres sortent ensemble dans un seul pop-up.
+- **Pendant que tu joues.** Quelques secondes après la sauvegarde du jeu, Greeny lit la partie et te montre les nouveaux timbres. S'il y en a plus de trois, les autres sortent ensemble dans un seul pop-up.
+- **Quand tu fermes le jeu.** Il regarde encore une fois, au cas où il resterait quelque chose.
 - **Quand la console est au repos.** Si tu restes sur le menu HOME, il vérifie peu à peu les jeux qu'il n'a jamais regardés. Ce que tu avais déjà fait entre comme « d'avant », avec une seule notification qui te dit combien il y en a.
 
-Sauvegarde avant de fermer : Greeny ne voit que ce qui a été sauvegardé.
+Sauvegarde pour les obtenir : Greeny ne voit que ce qui a été sauvegardé.
+
+! Si la console s'est éteinte juste quand Greeny lisait une partie, il ne regarde plus pendant que tu joues et les timbres sortent quand tu fermes le jeu. Pour qu'il réessaie, supprime `config/greeny/live_save.txt` de la carte SD.
 
 ## C'est sans risque pour tes parties {seguro}
-Greeny **n'écrit jamais** dans une partie, ne l'ouvre jamais pendant que le jeu tourne et ne l'envoie jamais sur Internet. Il garde seulement la liste des timbres.
+Greeny **n'écrit jamais** dans une partie et ne l'envoie jamais sur Internet. Pendant que tu joues, il la lit sans l'ouvrir, pour ne pas gêner le jeu. Il garde seulement la liste des timbres.
 
 ## « D'avant » et ceux qui comptent {de-antes}
-!108
 - **D'avant :** il était déjà dans ta partie quand Greeny l'a vue pour la première fois. Il reste dans ton Album, sans points ni classement.
 - **Nouveau :** tu l'as obtenu en jouant avec Greeny. Il donne de 5 à 50 points selon sa rareté.
 
 Si beaucoup apparaissent d'un coup en très peu de temps, seuls comptent ceux qu'on peut vraiment gagner en jouant : 4, plus un toutes les 3 minutes de jeu. Le reste devient « d'avant ». Ainsi, copier la partie de quelqu'un d'autre ne sert à rien.
 
 ## Ce que veulent dire les couleurs {color-estampillas}
-!108
 La couleur d'un timbre indique sa difficulté et les points qu'il donne.
 
 | Couleur | Difficulté | Points |
@@ -120,13 +119,11 @@ La couleur d'un timbre indique sa difficulté et les points qu'il donne.
 Tu peux n'afficher qu'une difficulté : dans l'app, avec {Y} dans les timbres d'un jeu ; sur le site, avec les boutons de couleur de sa page.
 
 ## Trouver des jeux dans l'Album {filtros-album}
-!108
 Dans l'app, appuie sur {X} pour ouvrir les filtres : jeux où tu as déjà des timbres, où tu n'en as aucun, complets, par type, ceux de ta console, et l'ordre. Avec {Y}, tu cherches par nom.
 
 Le site a les mêmes filtres dans **Album → Jeux avec timbres**.
 
 ## Désactiver les timbres {apagar-estampillas}
-!108
 Dans **Options → En jeu**, tu peux désactiver la lecture des parties. Ceux que tu as déjà restent.
 
 # Points, niveau et récompenses {puntos}
@@ -332,9 +329,8 @@ Si ta trouvaille sert, tu reçois une notification, des points de Greeny et la m
 Ta version du jeu n'est pas celle qu'utilisent les succès. Mets le jeu à la version de sa page. Si la tienne est plus récente que celle de Greeny, préviens-nous dans Assistance : il faut préparer les succès pour cette version.
 
 ## Aucun timbre n'apparaît {no-estampillas}
-!108
-- Sauvegarde et **ferme** le jeu : il n'est pas lu tant qu'il est ouvert.
-- Attends quelques secondes sur le menu HOME.
+- **Sauvegarde** et attends quelques secondes.
+- Si rien ne sort, ferme le jeu et attends sur le menu HOME : Greeny y regarde encore une fois.
 - Vérifie sur sa page que le jeu a des timbres.
 - Si tu utilises plusieurs profils sur la console, joue avec celui qui a la partie.
 
@@ -378,7 +374,7 @@ On te demande seulement d'afficher **« Achievements by Greeny »** et de ne pas
 Greeny ne change pas tes jeux, mais le risque vient de l'utilisation d'un système personnalisé, avec ou sans Greeny. Utilise **emuMMC** et ne connecte pas cette console aux serveurs de Nintendo.
 
 ## Ça ralentit le jeu ? {rendimiento}
-Non. Il regarde quelques nombres plusieurs fois par seconde. Il utilise environ 1,5 Mo de la mémoire du système et rien de celle du jeu.
+Non. Il regarde quelques nombres plusieurs fois par seconde. Il utilise environ 1,6 Mo de la mémoire du système et rien de celle du jeu.
 
 ## J'ai besoin de Tesla ? {necesito-tesla}
 Non. Les pop-ups sortent quand même. Tesla sert seulement à voir la liste sans quitter le jeu et au chercheur.

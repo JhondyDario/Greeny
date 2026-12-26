@@ -27,7 +27,7 @@ O Greeny adiciona conquistas aos jogos do seu Switch. Enquanto você joga, ele o
 2. Confira se a sua versão do jogo é a que a página dele pede. As conquistas ao vivo precisam dela.
 3. Abra o jogo como sempre. Não precisa deixar o Greeny aberto.
 4. Jogue. O aviso aparece no momento em que você cumpre a meta.
-5. Ao fechar o jogo, o Greeny olha seu save e cola os selos que você merece.
+5. Quando o jogo salva, o Greeny olha seu save e cola os selos que você merece.
 
 ## Botões do app {botones}
 Os botões que servem em cada tela aparecem sempre embaixo. Estes são os de **Meus jogos**:
@@ -59,9 +59,8 @@ Aparecem **enquanto você joga**, no instante em que cumpre a meta: juntar 100 m
 - Precisam **da versão exata** do jogo indicada na página dele.
 
 ## Conquistas de selo {de-estampilla}
-!108
-![O Greeny lê o save ao fechar o jogo e cola o selo](img/en/estampilla.jpg 440x265)
-Saem do **seu save**. Quando você fecha um jogo, o Greeny lê o save e cola no seu Álbum um selo para cada coisa que você já fez, mesmo que tenha sido há anos.
+![O Greeny lê o save quando o jogo salva e cola o selo](img/en/estampilla.jpg 440x265)
+Saem do **seu save**. Cada vez que o jogo salva, o Greeny lê o save e cola no seu Álbum um selo para cada coisa que você já fez, mesmo que tenha sido há anos.
 
 - Muitos jogos têm aqui as mesmas conquistas que no Steam, no PlayStation ou no Xbox.
 - As que você consegue jogando com o Greeny dão **pontos** para o seu nível. Não dão moedas.
@@ -71,7 +70,7 @@ Saem do **seu save**. Quando você fecha um jogo, o Greeny lê o save e cola no 
 ## Qual é a diferença {diferencias}
 | | Ao vivo | De selo |
 |---|---|---|
-| Quando aparecem | Enquanto você joga | Ao fechar o jogo |
+| Quando aparecem | Na hora, enquanto você joga | Segundos depois que o jogo salva |
 | De onde saem | Do que acontece na tela | Do seu save |
 | Versão do jogo | A exata | Quase sempre qualquer uma |
 | Dão | Pontos e moedas | Pontos |
@@ -90,24 +89,24 @@ Com os selos é igual: o que você já tinha entra no Álbum como **“de antes�
 > Como e quando o Greeny lê seus saves.
 
 ## Quando são colados {cuando}
-!108
-- **Ao fechar um jogo.** Alguns segundos depois, o Greeny lê o save e mostra os selos novos. Se forem mais de três, os outros aparecem juntos em um só aviso.
+- **Enquanto você joga.** Alguns segundos depois que o jogo salva, o Greeny lê o save e mostra os selos novos. Se forem mais de três, os outros aparecem juntos em um só aviso.
+- **Ao fechar o jogo.** Ele olha de novo, caso tenha ficado algo.
 - **Com o console parado.** Se você ficar no menu HOME, ele confere aos poucos os jogos que nunca olhou. O que você já tinha feito entra como “de antes”, com um único aviso que diz quantos são.
 
-Salve antes de fechar: o Greeny só vê o que foi salvo.
+Salve o jogo para ganhar os selos: o Greeny só vê o que foi salvo.
+
+! Se o console desligou bem na hora em que o Greeny lia um save, ele para de olhar enquanto você joga e os selos aparecem ao fechar o jogo. Para ele tentar de novo, apague `config/greeny/live_save.txt` do SD.
 
 ## É seguro para seus saves {seguro}
-O Greeny **nunca escreve** em um save, nunca o abre com o jogo rodando e nunca o envia para a internet. Ele guarda só a lista de selos.
+O Greeny **nunca escreve** em um save e nunca o envia para a internet. Enquanto você joga, ele lê o save sem abri-lo, para não atrapalhar o jogo. Ele guarda só a lista de selos.
 
 ## “De antes” e os que contam {de-antes}
-!108
 - **De antes:** já estava no seu save quando o Greeny o viu pela primeira vez. Fica no Álbum, sem pontos nem ranking.
 - **Novo:** você conseguiu jogando com o Greeny. Dá de 5 a 50 pontos, conforme a raridade.
 
 Se aparecerem muitos de uma vez em muito pouco tempo, só contam os que dá para conseguir jogando de verdade: 4, mais um a cada 3 minutos de jogo. O resto fica como “de antes”. Por isso, copiar o save de outra pessoa não adianta nada.
 
 ## O que significam as cores {color-estampillas}
-!108
 A cor de um selo mostra a dificuldade e quantos pontos ele dá.
 
 | Cor | Dificuldade | Pontos |
@@ -120,13 +119,11 @@ A cor de um selo mostra a dificuldade e quantos pontos ele dá.
 Você pode ver só os de uma dificuldade: no app, com {Y} dentro dos selos de um jogo; no site, com os botões de cor da página dele.
 
 ## Encontrar jogos no Álbum {filtros-album}
-!108
 No app, aperte {X} para abrir os filtros: jogos em que você já tem selos, em que não tem nenhum, completos, por tipo, os que estão no seu console e a ordem. Com {Y} você busca por nome.
 
 O site tem os mesmos filtros em **Álbum → Jogos com selos**.
 
 ## Desligar os selos {apagar-estampillas}
-!108
 Em **Opções → No jogo** você pode desligar a leitura dos saves. Os que você já tem continuam lá.
 
 # Pontos, nível e prêmios {puntos}
@@ -332,9 +329,8 @@ Se o que você achou servir, você recebe um aviso, pontos do Greeny e a medalha
 Sua versão do jogo não é a que as conquistas usam. Atualize o jogo para a versão da página dele. Se a sua for mais nova que a do Greeny, avise no Suporte: é preciso preparar as conquistas para essa versão.
 
 ## Os selos não aparecem {no-estampillas}
-!108
-- Salve e **feche** o jogo: com ele aberto, o save não é lido.
-- Espere alguns segundos no menu HOME.
+- **Salve** o jogo e espere alguns segundos.
+- Se não aparecer nada, feche o jogo e espere no menu HOME: lá o Greeny olha de novo.
 - Veja na página do jogo se ele tem selos.
 - Se você usa vários perfis no console, jogue com o que tem o save.
 
@@ -378,7 +374,7 @@ Só pedimos que você coloque **“Achievements by Greeny”** e não escreva ne
 O Greeny não muda seus jogos, mas o risco está em usar um sistema modificado, com ou sem o Greeny. Use **emuMMC** e não conecte esse console aos servidores da Nintendo.
 
 ## Deixa o jogo lento? {rendimiento}
-Não. Ele olha poucos números algumas vezes por segundo. Usa cerca de 1,5 MB da memória do sistema e nada da memória do jogo.
+Não. Ele olha poucos números algumas vezes por segundo. Usa cerca de 1,6 MB da memória do sistema e nada da memória do jogo.
 
 ## Preciso do Tesla? {necesito-tesla}
 Não. Os avisos aparecem do mesmo jeito. O Tesla só serve para ver a lista sem sair do jogo e para o buscador.

@@ -199,12 +199,12 @@ def main():
         intro = f"{E(st_help)} Track every achievement below on your Switch with Greeny: they unlock while you play and show up on your profile."
         if seals:
             what = "the same achievements it has on Steam" if tid in official else "made by Greeny"
-            extra = (f'<h2>Stamp achievements</h2><p class="stats"><b>{len(seals)}</b> stamps, {what}. When you close the game, '
-                     f'Greeny reads your save and sticks a stamp in your album for what you have already done, even if it was years ago. Stamps arrive on the console with Greeny 1.0.8.</p><ul class="list">'
+            extra = (f'<h2>Stamp achievements</h2><p class="stats"><b>{len(seals)}</b> stamps, {what}. Every time the game saves, '
+                     f'Greeny reads your save and sticks a stamp in your album for what you have already done, even if it was years ago.</p><ul class="list">'
                      + "".join(f'<li class="ach"><div><h3>{E(s["name_en"] or s["name_es"])}</h3><p>{E(s["desc_en"] or s["desc_es"] or "")}</p></div></li>' for s in seals)
                      + "</ul>")
             if not main:  # lo bueno de este juego son las estampillas: van primero
-                intro = "Close the game and Greeny adds a stamp to your album for everything your save shows you have done. They are the achievements in your own save, no cheating."
+                intro = "Every time the game saves, Greeny adds a stamp to your album for everything your save shows you have done. They are the achievements in your own save, no cheating."
                 title = f"{name} Achievements on Nintendo Switch: {len(seals)} Stamp Achievements | Greeny"
                 desc = (f"{len(seals)} achievements for {name} on Nintendo Switch"
                         f"{', the same ones it has on Steam' if tid in official else ''}, read from your save. "

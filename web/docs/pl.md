@@ -27,7 +27,7 @@ Greeny dodaje osiągnięcia do gier na twoim Switchu. Podczas gry patrzy, co si�
 2. Sprawdź, czy twoja wersja gry jest tą, której wymaga jej strona. Osiągnięcia na żywo jej potrzebują.
 3. Otwórz grę jak zwykle. Greeny nie musi być otwarty.
 4. Graj. Powiadomienie pojawia się w chwili, gdy cel jest spełniony.
-5. Po zamknięciu gry Greeny przegląda zapis i wkleja znaczki, które ci się należą.
+5. Gdy gra się zapisze, Greeny przegląda zapis i wkleja znaczki, które ci się należą.
 
 ## Przyciski aplikacji {botones}
 Przyciski działające na danym ekranie są zawsze pokazane na dole. Oto te z ekranu **Moje gry**:
@@ -59,9 +59,8 @@ Pojawiają się **podczas gry**, w chwili spełnienia celu: zebranie 100 monet, 
 - Potrzebują **dokładnej wersji** gry podanej na jej stronie.
 
 ## Osiągnięcia-znaczki {de-estampilla}
-!108
-![Greeny czyta zapis po zamknięciu gry i wkleja znaczek](img/en/estampilla.jpg 440x265)
-Pochodzą z **twojego zapisu gry**. Gdy zamykasz grę, Greeny go czyta i wkleja do Albumu znaczek za każdą rzecz, która jest już zrobiona, nawet sprzed lat.
+![Greeny czyta zapis, gdy gra się zapisze, i wkleja znaczek](img/en/estampilla.jpg 440x265)
+Pochodzą z **twojego zapisu gry**. Za każdym razem, gdy gra się zapisuje, Greeny go czyta i wkleja do Albumu znaczek za każdą rzecz, która jest już zrobiona, nawet sprzed lat.
 
 - Wiele gier ma tu te same osiągnięcia co na Steamie, PlayStation czy Xboksie.
 - Te zdobyte podczas gry z Greeny dają **punkty** do poziomu. Nie dają monet.
@@ -71,7 +70,7 @@ Pochodzą z **twojego zapisu gry**. Gdy zamykasz grę, Greeny go czyta i wkleja 
 ## Czym się różnią {diferencias}
 | | Na żywo | Znaczki |
 |---|---|---|
-| Kiedy się pojawiają | Podczas gry | Po zamknięciu gry |
+| Kiedy się pojawiają | Od razu, podczas gry | Kilka sekund po zapisaniu gry |
 | Skąd się biorą | Z tego, co dzieje się na ekranie | Z twojego zapisu |
 | Wersja gry | Dokładna | Prawie zawsze dowolna |
 | Co dają | Punkty i monety | Punkty |
@@ -90,24 +89,24 @@ Ze znaczkami jest tak samo: to, co już było, trafia do Albumu jako **„sprzed
 > Jak i kiedy Greeny czyta twoje zapisy.
 
 ## Kiedy się pojawiają {cuando}
-!108
-- **Po zamknięciu gry.** Kilka sekund później Greeny czyta zapis i pokazuje nowe znaczki. Jeśli jest ich więcej niż trzy, reszta przychodzi w jednym powiadomieniu.
+- **Podczas gry.** Kilka sekund po zapisaniu gry Greeny czyta zapis i pokazuje nowe znaczki. Jeśli jest ich więcej niż trzy, reszta przychodzi w jednym powiadomieniu.
+- **Po zamknięciu gry.** Sprawdza jeszcze raz, na wypadek gdyby coś zostało.
 - **Gdy konsola odpoczywa.** Jeśli zostaniesz w menu HOME, Greeny stopniowo sprawdza gry, na które jeszcze nie patrzył. To, co było już zrobione, wchodzi jako „sprzed Greeny”, z jednym powiadomieniem, ile ich jest.
 
-Zapisz grę przed zamknięciem: Greeny widzi tylko to, co zostało zapisane.
+Zapisuj grę, żeby je dostać: Greeny widzi tylko to, co zostało zapisane.
+
+! Jeśli konsola wyłączyła się akurat wtedy, gdy Greeny czytał zapis, przestaje zaglądać podczas gry, a znaczki przychodzą po jej zamknięciu. Żeby spróbował znowu, usuń `config/greeny/live_save.txt` z karty SD.
 
 ## To bezpieczne dla zapisów {seguro}
-Greeny **nigdy nie zapisuje** niczego w twoim zapisie gry, nigdy nie otwiera go, gdy gra działa, i nigdy nie wysyła go do internetu. Przechowuje tylko listę znaczków.
+Greeny **nigdy nie zapisuje** niczego w twoim zapisie gry i nigdy nie wysyła go do internetu. Podczas gry czyta zapis bez otwierania go, więc nie przeszkadza grze. Przechowuje tylko listę znaczków.
 
 ## „Sprzed Greeny” i te, które się liczą {de-antes}
-!108
 - **Sprzed Greeny:** był już w zapisie, gdy Greeny zobaczył go po raz pierwszy. Zostaje w Albumie, bez punktów i rankingu.
 - **Nowy:** zdobyty podczas gry z Greeny. Daje od 5 do 50 punktów, zależnie od rzadkości.
 
 Jeśli w bardzo krótkim czasie pojawi się ich naraz dużo, liczą się tylko te, które naprawdę da się zdobyć, grając: 4 oraz jeden na każde 3 minuty gry. Reszta zostaje jako „sprzed Greeny”. Dlatego kopiowanie cudzego zapisu nic nie daje.
 
 ## Co oznaczają kolory {color-estampillas}
-!108
 Kolor znaczka pokazuje, jak jest trudny i ile daje punktów.
 
 | Kolor | Trudność | Punkty |
@@ -120,13 +119,11 @@ Kolor znaczka pokazuje, jak jest trudny i ile daje punktów.
 Możesz zobaczyć znaczki tylko jednej trudności: w aplikacji przyciskiem {Y} w znaczkach gry, a na stronie kolorowymi przyciskami na stronie gry.
 
 ## Szukanie gier w Albumie {filtros-album}
-!108
 W aplikacji naciśnij {X}, aby otworzyć filtry: gry, w których masz już znaczki, w których nie masz żadnego, ukończone, według typu, te na konsoli oraz kolejność. Przyciskiem {Y} szukasz po nazwie.
 
 Na stronie te same filtry są w **Album → Gry ze znaczkami**.
 
 ## Wyłączanie znaczków {apagar-estampillas}
-!108
 W **Opcje → W grze** możesz wyłączyć sprawdzanie zapisów. Te, które już masz, zostają.
 
 # Punkty, poziom i nagrody {puntos}
@@ -332,9 +329,8 @@ Jeśli znalezisko się przyda, dostaniesz powiadomienie, punkty Greeny i medal *
 Twoja wersja gry nie jest tą, której używają osiągnięcia. Zaktualizuj grę do wersji z jej strony. Jeśli twoja jest nowsza niż ta w Greeny, daj nam znać w Pomocy technicznej: trzeba przygotować osiągnięcia dla tej wersji.
 
 ## Nie pojawiają się znaczki {no-estampillas}
-!108
-- Zapisz i **zamknij** grę: gdy jest otwarta, zapis nie jest czytany.
-- Poczekaj kilka sekund w menu HOME.
+- **Zapisz** grę i poczekaj kilka sekund.
+- Jeśli nic się nie pojawi, zamknij grę i poczekaj w menu HOME: tam Greeny sprawdza jeszcze raz.
 - Sprawdź na stronie gry, czy ma znaczki.
 - Jeśli na konsoli jest kilka profili, graj na tym, który ma zapis.
 
@@ -378,7 +374,7 @@ Prosimy tylko o napis **„Achievements by Greeny”** i niezapisywanie niczego 
 Greeny nie zmienia gier, ale ryzyko wynika z używania zmodyfikowanego systemu, z Greeny czy bez. Używaj **emuMMC** i nie łącz takiej konsoli z serwerami Nintendo.
 
 ## Czy spowalnia grę? {rendimiento}
-Nie. Patrzy na kilka liczb kilka razy na sekundę. Zajmuje około 1,5 MB pamięci systemu i nic z pamięci gry.
+Nie. Patrzy na kilka liczb kilka razy na sekundę. Zajmuje około 1,6 MB pamięci systemu i nic z pamięci gry.
 
 ## Czy potrzebuję Tesla? {necesito-tesla}
 Nie. Powiadomienia i tak się pojawiają. Tesla służy tylko do podglądu listy bez wychodzenia z gry i do wyszukiwarki.

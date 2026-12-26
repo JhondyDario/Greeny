@@ -5,7 +5,7 @@ Answers to the questions we get most often on Discord and in forums. For step-by
 
 ## How much RAM does it use?
 
-Very little. The part that runs in the background, while you play, uses **about 1.5 MB** of system memory in
+Very little. The part that runs in the background, while you play, uses **about 1.6 MB** of system memory in
 total (code plus memory). It takes nothing from the game's own memory.
 
 - The **Greeny app** only uses memory while it is open, like any other homebrew app.
@@ -57,17 +57,17 @@ If you make homebrew and want achievements, tell us on [Discord](https://discord
 
 ## What is the Album?
 
-Greeny has two kinds of achievements. The Album arrives with Greeny 1.0.8:
+Greeny has two kinds of achievements:
 
 - **Live achievements** pop while you play, the moment you do it. They give you points and raise your level.
-- **Stamp achievements** are the ones in your own saved games, no cheating. When you close a game, Greeny reads your save
+- **Stamp achievements** are the ones in your own saved games, no cheating. Every time the game saves, Greeny reads your save
   and sticks a stamp in your Album for everything you have already done, even if it was years ago. Most games bring the official achievements
   they have on Steam, PlayStation or Xbox, plus some made by Greeny.
 
 Stamps have their own ranking and also raise your level. The ones you get playing with Greeny on your console count there; the ones you already had
 stay in your Album as *from before*.
 
-Greeny only **reads** the save, never while the game is running, never writes to it and never uploads it.
+Greeny only **reads** the save. It never writes to it and never uploads it. While you play, it reads the save without opening it, so it doesn't get in the game's way.
 
 ## Why did an achievement give me no points?
 

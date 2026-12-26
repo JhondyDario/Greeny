@@ -24,16 +24,16 @@ Pop-ups while you play, a profile, rankings with friends, and a small green frie
 
 | | |
 |--:|---|
-| **27** | games tested from start to end, with 1,015 achievements |
-| **85** | more on the way with 1.0.8, thanks to stamps |
+| **29** | games tested from start to end, with 1,092 achievements |
+| **83** | more ready to play, most of them thanks to stamps |
 | **7** | languages, achievements included |
-| **7,400+** | hours played with Greeny, in 26 countries |
+| **8,000+** | hours played with Greeny, in 26 countries |
 
 - **November 2026.** Greeny is born: pop-ups inside the game, points, levels, badges and rankings.
 - **1.0.2.** The first port with achievements, Super Mario 64.
 - **1.0.5.** A catalog of 150 games, and four more languages.
 - **1.0.7.** *My Room*: Greeny gets a room, gives you missions and celebrates with you.
-- **Next, 1.0.8.** *Stamps*: Greeny reads your saves and counts what you did years ago. 4,434 stamp achievements in 95 games.
+- **1.0.8.** *Stamps*: Greeny reads your saves while you play and counts what you did years ago. 4,434 stamp achievements in 95 games.
 
 <p align="center"><img src="docs/img/my_room.webp" alt="Greeny celebrating in My Room" width="80%"></p>
 
