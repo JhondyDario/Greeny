@@ -8,6 +8,7 @@ Pop-ups while you play, a profile, rankings with friends, and a small green frie
 [Download](https://github.com/JhondyDario/Greeny/releases/latest) ·
 [Website](https://jhondydario.github.io/Greeny/) ·
 [Games](https://jhondydario.github.io/Greeny/#/juegos) ·
+[Documentation](https://jhondydario.github.io/Greeny/#/docs) ·
 [Discord](https://discord.gg/4KU8C9bEHy)
 
 [![Version](https://img.shields.io/github/v/release/JhondyDario/Greeny?label=version&color=2FA63B)](https://github.com/JhondyDario/Greeny/releases/latest)

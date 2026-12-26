@@ -1,6 +1,7 @@
 # Greeny Achievements — Technical FAQ
 
-Answers to the questions we get most often on Discord and in forums.
+Answers to the questions we get most often on Discord and in forums. For step-by-step guides, see the
+[documentation](https://jhondydario.github.io/Greeny/#/docs).
 
 ## How much RAM does it use?
 
