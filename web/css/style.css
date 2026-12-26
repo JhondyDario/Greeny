@@ -2578,7 +2578,7 @@ label.set-row { cursor: pointer; }
 .gh-title .icon-btn:disabled { opacity: .5; }
 /* Juegos: debajo del nombre, una fila con logros en vivo, versión y estampillas; sobre la carátula solo tu barra */
 .gc-row { display: grid; grid-template-columns: minmax(max-content, 1fr) minmax(0, auto) minmax(max-content, 1fr); align-items: center; gap: 4px; margin-top: 7px; font-size: .84rem; }
-.gc-row .gc-n { gap: 3px; }
+.gc-row .gc-n { gap: 3px; font-size: .76rem; font-weight: 400; color: var(--muted); }
 .gc-row .gc-n img { width: 17px; height: 17px; }
 .gc-row .gc-n:last-child { justify-self: end; }
 .gc-row .gc-mid { display: inline-flex; align-items: center; justify-content: center; gap: 3px; font-size: .76rem; min-width: 0; }
