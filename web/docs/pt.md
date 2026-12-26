@@ -92,7 +92,7 @@ Com os selos é igual: o que você já tinha entra no Álbum como **“de antes�
 ## Quando são colados {cuando}
 !108
 - **Ao fechar um jogo.** Alguns segundos depois, o Greeny lê o save e mostra os selos novos. Se forem mais de três, os outros aparecem juntos em um só aviso.
-- **Com o console parado.** Se você ficar no menu HOME, ele confere aos poucos os jogos que nunca olhou. O que você já tinha feito entra em silêncio, como “de antes”.
+- **Com o console parado.** Se você ficar no menu HOME, ele confere aos poucos os jogos que nunca olhou. O que você já tinha feito entra como “de antes”, com um único aviso que diz quantos são.
 
 Salve antes de fechar: o Greeny só vê o que foi salvo.
 

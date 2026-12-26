@@ -92,7 +92,7 @@ Pour les timbres, c'est pareil : ce que tu avais déjà entre dans ton Album com
 ## Quand ils se collent {cuando}
 !108
 - **Quand tu fermes un jeu.** Quelques secondes après, Greeny lit la partie et te montre les nouveaux timbres. S'il y en a plus de trois, les autres sortent ensemble dans un seul pop-up.
-- **Quand la console est au repos.** Si tu restes sur le menu HOME, il vérifie peu à peu les jeux qu'il n'a jamais regardés. Ce que tu avais déjà fait entre en silence, comme « d'avant ».
+- **Quand la console est au repos.** Si tu restes sur le menu HOME, il vérifie peu à peu les jeux qu'il n'a jamais regardés. Ce que tu avais déjà fait entre comme « d'avant », avec une seule notification qui te dit combien il y en a.
 
 Sauvegarde avant de fermer : Greeny ne voit que ce qui a été sauvegardé.
 

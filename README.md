@@ -24,8 +24,8 @@ Pop-ups while you play, a profile, rankings with friends, and a small green frie
 
 | | |
 |--:|---|
-| **26** | games tested from start to end, with 976 achievements |
-| **84** | more on the way with 1.0.8, thanks to stamps |
+| **27** | games tested from start to end, with 1,015 achievements |
+| **85** | more on the way with 1.0.8, thanks to stamps |
 | **7** | languages, achievements included |
 | **7,400+** | hours played with Greeny, in 26 countries |
 

@@ -92,7 +92,7 @@ Con las estampillas pasa lo mismo: lo que ya tenías se pega en tu Álbum como *
 ## Cuándo se pegan {cuando}
 !108
 - **Al cerrar un juego.** Unos segundos después, Greeny lee la partida y te enseña las estampillas nuevas. Si son más de tres, las demás salen juntas en un solo aviso.
-- **Con la consola en reposo.** Si te quedas en el menú HOME, revisa poco a poco los juegos que nunca ha mirado. Lo que ya habías hecho entra en silencio, como «de antes».
+- **Con la consola en reposo.** Si te quedas en el menú HOME, revisa poco a poco los juegos que nunca ha mirado. Lo que ya habías hecho entra como «de antes», con un solo aviso que te dice cuántas son.
 
 Guarda la partida antes de cerrar: Greeny solo ve lo que quedó guardado.
 

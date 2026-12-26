@@ -92,7 +92,7 @@ Ze znaczkami jest tak samo: to, co już było, trafia do Albumu jako **„sprzed
 ## Kiedy się pojawiają {cuando}
 !108
 - **Po zamknięciu gry.** Kilka sekund później Greeny czyta zapis i pokazuje nowe znaczki. Jeśli jest ich więcej niż trzy, reszta przychodzi w jednym powiadomieniu.
-- **Gdy konsola odpoczywa.** Jeśli zostaniesz w menu HOME, Greeny stopniowo sprawdza gry, na które jeszcze nie patrzył. To, co było już zrobione, wchodzi po cichu jako „sprzed Greeny”.
+- **Gdy konsola odpoczywa.** Jeśli zostaniesz w menu HOME, Greeny stopniowo sprawdza gry, na które jeszcze nie patrzył. To, co było już zrobione, wchodzi jako „sprzed Greeny”, z jednym powiadomieniem, ile ich jest.
 
 Zapisz grę przed zamknięciem: Greeny widzi tylko to, co zostało zapisane.
 

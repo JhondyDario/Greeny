@@ -92,7 +92,7 @@ Stamps work the same way: what you already had goes in your Album as **“from b
 ## When they're added {cuando}
 !108
 - **When you close a game.** A few seconds later, Greeny reads the save and shows you the new stamps. If there are more than three, the rest come together in one pop-up.
-- **When the console is idle.** If you stay on the HOME Menu, it slowly checks the games it has never looked at. What you had already done goes in silently, as “from before”.
+- **When the console is idle.** If you stay on the HOME Menu, it slowly checks the games it has never looked at. What you had already done goes in as “from before”, with a single pop-up that tells you how many there are.
 
 Save your game before closing it: Greeny only sees what was saved.
 
