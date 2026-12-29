@@ -1059,7 +1059,9 @@ input.switch:checked { background: url("../img/toggle_on.png") center / contain 
 .standing-tile { display: flex; align-items: center; gap: 12px; padding: 14px; }
 .standing-tile > div { display: flex; flex-direction: column; min-width: 0; }
 .standing-tile strong { font-size: 1.15rem; }
-.standing-devices { display: flex; gap: 8px; margin-top: 4px; }
+.standing-devices { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 4px; }
+.standing-device { display: inline-flex; align-items: center; gap: 6px; min-width: 0; font-weight: 700; font-size: .88rem; line-height: 1.2; }
+.standing-device img { flex: none; }
 @media (max-width: 900px) { .standing { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .review .acts .btn.mini { margin-left: 6px; }
 
@@ -2146,6 +2148,13 @@ label.set-row { cursor: pointer; }
 .greeny-card { flex-wrap: wrap; }
 .greeny-mis-btn { flex: 1 0 100%; display: flex; align-items: center; justify-content: center; gap: 8px; margin: 2px 0 0; padding: 8px 14px; box-sizing: border-box; }
 .nav .nav-mis { align-items: center; gap: 10px; }
+/* los iconos del menu solo salen en el celular, en una columna a la derecha */
+.nav .nav-ic { display: none; }
+@media (max-width: 1080px) {
+  .top .nav .nav-ic { display: block; }
+  .top .nav > a, .top .nav #nav-user > a:not(.cta):not(.bell) { gap: 12px; }
+  .top .nav > a .menu-ic, .top .nav #nav-user > a:not(.bell) .menu-ic { order: 1; width: 24px; height: 24px; flex: none; }
+}
 @media (max-width: 1080px) { /* celular: Misiones de primera y con fondo, para que se vea al abrir el menu */
   .top .nav .nav-mis { order: -1; background: rgba(67, 208, 88, .16); }
 }
