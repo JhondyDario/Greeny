@@ -92,6 +92,8 @@ Con las estampillas pasa lo mismo: lo que ya tenías se pega en tu Álbum como *
 
 ## Cuándo se pegan {cuando}
 - **Mientras juegas.** Unos segundos después de que el juego guarda, Greeny lee la partida y te enseña las estampillas nuevas. Si son más de tres, las demás salen juntas en un solo aviso.
+- **Muchas salen en vivo.** Si el juego guarda solo, como al pasar un nivel, abrir un punto de control o entrar a una zona, el aviso sale ahí mismo, sin cerrar el juego. Suena como un logro de su medalla. Si el juego solo guarda a mano, guarda tú y espera unos segundos.
+- **Al completar el Álbum de un juego** sale una estampilla dorada con el sonido del platino.
 - **Al cerrar el juego.** La mira otra vez, por si quedó algo.
 - **Con la consola en reposo.** Si te quedas en el menú HOME, revisa poco a poco los juegos que nunca ha mirado. Lo que ya habías hecho entra como «de antes», con un solo aviso que te dice cuántas son.
 

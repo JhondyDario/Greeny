@@ -92,6 +92,8 @@ Pour les timbres, c'est pareil : ce que tu avais déjà entre dans ton Album com
 
 ## Quand ils se collent {cuando}
 - **Pendant que tu joues.** Quelques secondes après la sauvegarde du jeu, Greeny lit la partie et te montre les nouveaux timbres. S'il y en a plus de trois, les autres sortent ensemble dans un seul pop-up.
+- **Beaucoup sortent en direct.** Si le jeu sauvegarde tout seul, par exemple à la fin d'un niveau, à un point de contrôle ou en entrant dans une zone, le pop-up sort sur le moment, sans fermer le jeu. Il sonne comme un succès de sa médaille. Si le jeu ne sauvegarde qu'à la main, sauvegarde toi-même et attends quelques secondes.
+- **Quand tu complètes l'Album d'un jeu**, un timbre doré sort avec le son du platine.
 - **Quand tu fermes le jeu.** Il regarde encore une fois, au cas où il resterait quelque chose.
 - **Quand la console est au repos.** Si tu restes sur le menu HOME, il vérifie peu à peu les jeux qu'il n'a jamais regardés. Ce que tu avais déjà fait entre comme « d'avant », avec une seule notification qui te dit combien il y en a.
 

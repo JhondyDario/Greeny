@@ -92,6 +92,8 @@ Stamps work the same way: what you already had goes in your Album as **“from b
 
 ## When they're added {cuando}
 - **While you play.** A few seconds after the game saves, Greeny reads the save and shows you the new stamps. If there are more than three, the rest come together in one pop-up.
+- **Many come out live.** If the game saves on its own, like when you finish a level, reach a checkpoint or enter an area, the pop-up shows right there, without closing the game. It sounds like an achievement of its medal. If the game only saves by hand, save it yourself and wait a few seconds.
+- **When you complete a game's Album**, a gold stamp shows with the platinum sound.
 - **When you close the game.** It checks again, in case something was left.
 - **When the console is idle.** If you stay on the HOME Menu, it slowly checks the games it has never looked at. What you had already done goes in as “from before”, with a single pop-up that tells you how many there are.
 

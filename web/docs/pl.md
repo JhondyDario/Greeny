@@ -92,6 +92,8 @@ Ze znaczkami jest tak samo: to, co już było, trafia do Albumu jako **„sprzed
 
 ## Kiedy się pojawiają {cuando}
 - **Podczas gry.** Kilka sekund po zapisaniu gry Greeny czyta zapis i pokazuje nowe znaczki. Jeśli jest ich więcej niż trzy, reszta przychodzi w jednym powiadomieniu.
+- **Wiele pojawia się na żywo.** Jeśli gra zapisuje się sama, na przykład po ukończeniu poziomu, w punkcie kontrolnym lub po wejściu do nowej strefy, powiadomienie pojawia się od razu, bez zamykania gry. Brzmi jak osiągnięcie z jego medalem. Jeśli gra zapisuje się tylko ręcznie, zapisz ją i poczekaj kilka sekund.
+- **Gdy uzupełnisz Album gry**, pojawia się złoty znaczek z dźwiękiem platyny.
 - **Po zamknięciu gry.** Sprawdza jeszcze raz, na wypadek gdyby coś zostało.
 - **Gdy konsola odpoczywa.** Jeśli zostaniesz w menu HOME, Greeny stopniowo sprawdza gry, na które jeszcze nie patrzył. To, co było już zrobione, wchodzi jako „sprzed Greeny”, z jednym powiadomieniem, ile ich jest.
 

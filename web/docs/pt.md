@@ -92,6 +92,8 @@ Com os selos é igual: o que você já tinha entra no Álbum como **“de antes�
 
 ## Quando são colados {cuando}
 - **Enquanto você joga.** Alguns segundos depois que o jogo salva, o Greeny lê o save e mostra os selos novos. Se forem mais de três, os outros aparecem juntos em um só aviso.
+- **Muitos saem ao vivo.** Se o jogo salva sozinho, como ao terminar uma fase, chegar a um ponto de controle ou entrar em uma área, o aviso aparece na hora, sem fechar o jogo. Ele toca como uma conquista da sua medalha. Se o jogo só salva manualmente, salve você e espere alguns segundos.
+- **Ao completar o Álbum de um jogo**, sai um selo dourado com o som da platina.
 - **Ao fechar o jogo.** Ele olha de novo, caso tenha ficado algo.
 - **Com o console parado.** Se você ficar no menu HOME, ele confere aos poucos os jogos que nunca olhou. O que você já tinha feito entra como “de antes”, com um único aviso que diz quantos são.
 
