@@ -1,7 +1,7 @@
 # Greeny Achievements — Technical FAQ
 
 Answers to the questions we get most often on Discord and in forums. For step-by-step guides, see the
-[documentation](https://jhondydario.github.io/Greeny/#/docs).
+[documentation](https://jhondydario.github.io/Greeny/docs/en/).
 
 ## How much RAM does it use?
 
@@ -55,12 +55,16 @@ the global ranking.
 
 If you make homebrew and want achievements, tell us on [Discord](https://discord.gg/4KU8C9bEHy).
 
+## Does Greeny read my saved games?
+
+Yes, since version 1.0.8. That is how stamp achievements work: what you did years ago counts too. See the next question.
+
 ## What is the Album?
 
 Greeny has two kinds of achievements:
 
-- **Live achievements** pop while you play, the moment you do it. They give you points and raise your level.
-- **Stamp achievements** are the ones in your own saved games, no cheating. Every time the game saves, Greeny reads your save
+- **Live achievements (LA)** pop while you play, the moment you do it. They give you points and raise your level.
+- **Stamp achievements (SA)** are the ones in your own saved games, no cheating. Every time the game saves, Greeny reads your save
   and sticks a stamp in your Album for everything you have already done, even if it was years ago. Most games bring the official achievements
   they have on Steam, PlayStation or Xbox, plus some made by Greeny.
 
@@ -75,9 +79,12 @@ If you already met a goal before Greeny started watching (for example, you alrea
 the achievement and its pop-up. It is marked as *already had*, though, and gives **no points** and does not
 count for rankings.
 
-## Does it work on emulators (Ryujinx, Eden, Citron…)?
+## Does it work on emulators (Ryubing, Eden, Citron…)?
 
-Not yet. It only runs on a real console for now. PC emulator support is on the roadmap, but there is no date.
+On Windows, with **Eden** and **Ryubing**, as a first test version: a separate program shows the live achievements over the game.
+Eden also gets a panel and stamps. The steps are in [emulators/](emulators/). Other emulators have not been tested.
+
+Points earned on an emulator are kept apart and have their own ranking.
 
 ## Does it work on Switch 2?
 

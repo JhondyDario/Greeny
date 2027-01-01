@@ -1,0 +1,55 @@
+# Greeny for emulators
+
+The same achievements as on the Switch, in **Eden** and **Ryubing** on Windows. It is a separate program, `greeny_pc.exe`, that runs next to the emulator. It never changes the game or your save file.
+
+> Test version. Tested with Eden 0.2.1 and Ryubing 1.4.0.
+
+## Download
+
+Get `greeny-pc-vX.Y.Z.zip` from the [releases page](https://github.com/JhondyDario/Greeny/releases). `greeny-x.y.z.zip` is the one for the console.
+
+## Set up
+
+1. Unzip the folder anywhere.
+2. Open `greeny_pc.exe` and press the green button at the bottom left. The first time, choose your emulator's program.
+3. Start a game. It connects by itself.
+
+Greeny turns the emulator's connection (the **GDB Stub**) on for you, and turns it off when you close Greeny.
+Before the first change it keeps a copy of the emulator's settings next to them, ending in `.greeny`.
+
+Did you open the emulator yourself? The green button says **Connect**: it closes the emulator and opens it again, connected.
+
+To do it by hand, turn on the GDB Stub and open Greeny before the game:
+
+| Emulator | Where | Port |
+|---|---|---|
+| Eden | Emulation > Configure > General > Debug > Enable GDB Stub | 6543 |
+| Ryubing | Options > Settings > Debug > Enable GDB Stub | 55555 |
+
+With the GDB Stub on and Greeny closed, games stay black. Open Greeny or turn it off.
+
+## What you get
+
+| | Eden | Ryubing |
+|---|---|---|
+| Live achievements, with notice and sound | Yes | Yes |
+| Panel over the game (F1, or L + down + R3) | Yes | No |
+| Stamps, read from your save file | Yes | No |
+| Your Greeny account | Yes | Yes |
+
+- The Greeny window has your games, the game finder, the Album, rankings, the community, missions, the Shop, alerts and your profile. A short introduction opens the first time, and you can skip it.
+- It works with a controller, the keyboard or the mouse, in English, Spanish, French, Polish, Brazilian Portuguese, Russian and Simplified Chinese.
+- Emulator points are kept apart from console points and have their own ranking.
+- Stamps earned on an emulator go to your account too, apart from the console ones: they are counted, but give no points, because a save file on a PC is easy to edit.
+
+## Full screen
+
+Notices and the panel show in a window or in borderless full screen. In **exclusive** full screen Windows does not let another program draw on top: the achievement is saved and the sound plays, but you will not see it.
+
+## Another emulator
+
+If it has a GDB Stub, add its port and name to `emuladores.txt`. Only Eden and Ryubing have been tested.
+
+## Something fails
+
+Open an issue and attach `greeny_pc.log`.
