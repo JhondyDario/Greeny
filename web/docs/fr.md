@@ -230,6 +230,8 @@ Avec un jeu ouvert, appuie sur {L} + bas + {R3} et choisis **Greeny**. L'overlay
 ## Le préparer {emu-preparar}
 C'est un programme à part, `greeny.exe`, qui s'ouvre à côté de l'émulateur.
 
+![F1 affiche tes succès sur le jeu, sans le quitter](img/en/panel.jpg 440x248)
+
 1. Extrais `greeny-pc-vX.Y.Z.zip` dans n'importe quel dossier.
 2. Ouvre **greeny.exe** et appuie sur le bouton vert en bas à gauche. La première fois, choisis le programme de ton émulateur. Greeny active la connexion pour toi et la coupe quand tu le fermes.
 3. Lance un jeu. La connexion se fait toute seule.
@@ -419,7 +421,7 @@ Oui. Les succès en direct comptent depuis que Greeny est installé ; ce que tu 
 En partie. Le SDK est sous MIT et l'overlay de Tesla sous GPL-2.0. Le reste est fermé pour que le classement reste juste.
 
 ## Ça marche sur émulateur ? {emuladores}
-Oui, sous Windows, avec Eden et Ryubing. Les étapes sont dans [Sur un émulateur](#emulador).
+Oui, sous Windows, avec Eden, Citron, Citron Neo, Ryubing et Kenji-NX. Les étapes sont dans [Sur un émulateur](#emulador).
 
 ## Ça marche sur Switch 2 ? {switch2}
 Ça marche là où marche Atmosphère, c'est-à-dire aujourd'hui la famille de la première Switch : normale, Lite et OLED.

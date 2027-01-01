@@ -2497,7 +2497,7 @@ label.set-row { cursor: pointer; }
 .gtv-pet.hop { animation: gtv-hop .6s cubic-bezier(.3, 1.5, .5, 1); }
 @keyframes gtv-hop { 0% { transform: scale(1.08, .88); } 40% { transform: translateY(-34px) scale(.95, 1.07); } 75% { transform: translateY(0) scale(1.06, .92); } 100% { transform: none; } }
 /* los cartuchos: uno por canal */
-.gtv-carts { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; margin-top: 24px; }
+.gtv-carts { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 12px; margin-top: 24px; }
 .gtv-cart { position: relative; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 18px 6px 14px; border: 0; border-radius: 12px 12px 9px 9px; color: #eaf6ec; font: 600 .98rem/1.15 var(--display); cursor: pointer; overflow: hidden;
   background: linear-gradient(180deg, #2b3a31, #17231c); box-shadow: inset 0 0 0 2px rgba(255, 255, 255, .1), 0 5px 0 #0b130e, 0 10px 16px rgba(0, 0, 0, .35); transition: transform .2s cubic-bezier(.3, 1.6, .5, 1), background .2s ease; }
 .gtv-cart::before { content: ""; position: absolute; top: 6px; left: 50%; width: 34%; height: 4px; margin-left: -17%; border-radius: 3px; background: rgba(0, 0, 0, .45); }
@@ -2524,7 +2524,10 @@ label.set-row { cursor: pointer; }
   .gtv-say { flex: 1; font-size: 1rem; padding: 11px 14px; }
   .gtv-say::after { left: -13px; bottom: auto; top: 50%; margin: -10px 0 0; border: 10px solid transparent; border-left-width: 0; border-right: 14px solid #1f8f3a; }
   .gtv-pet { width: 116px; margin: 0; }
-  .gtv-carts { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px 10px; margin-top: 18px; }
+  /* siete cartuchos: cuatro arriba y tres centrados debajo */
+  .gtv-carts { grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 12px 6px; margin-top: 18px; }
+  .gtv-cart { grid-column: span 2; }
+  .gtv-cart:nth-child(5) { grid-column: 2 / span 2; }
   .gtv-cart { padding: 15px 4px 12px; font-size: .9rem; }
   .gtv-cart img { width: 36px; height: 36px; }
   .gtv-visa > span:last-child { font-size: .75rem; padding: 2px 2px 3px; white-space: nowrap; overflow: hidden; }
@@ -2714,3 +2717,17 @@ label.set-row { cursor: pointer; }
   .rank-thead, .rank-trow { grid-template-columns: 30px minmax(0, 1fr) 84px 86px; gap: 0 6px; }
   .rank-thead { font-size: .75rem; letter-spacing: 0; }
 }
+
+/* capturas de Greeny en la PC (Descargar) */
+.pc-shots { max-width: 860px; margin: 28px auto 0; }
+.pc-shots figure { margin: 0; }
+.pc-shots img { display: block; width: 100%; height: auto; }
+.pc-shots figure img { border: 1px solid var(--line); border-radius: 14px; }
+.pc-shots figcaption { margin: 10px 0 14px; text-align: center; font-weight: 600; }
+.pc-thumbs { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 10px; }
+.pc-thumbs button { padding: 0; border: 2px solid var(--line); border-radius: 10px; overflow: hidden; background: none; cursor: pointer; }
+.pc-thumbs button:hover { border-color: var(--muted); }
+.pc-thumbs button[aria-pressed="true"] { border-color: var(--green); }
+.pc-thumbs button:focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; }
+@media (max-width: 720px) { .pc-thumbs { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (max-width: 480px) { .gtv-cart { padding-inline: 1px; font-size: .75rem; } }

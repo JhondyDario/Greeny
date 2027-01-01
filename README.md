@@ -40,6 +40,17 @@ Greeny only reads. It never changes your games or your saves, and it never uploa
 
 Same account everywhere. Emulator points and stamps are kept apart, each with its own ranking, so the console ones stay fair.
 
+<p align="center"><img src="docs/img/pc_logro.webp" alt="An achievement unlocked in Mario Kart 8 Deluxe on Eden" width="80%"><br>Achievements show up over the emulator, right when you earn them.</p>
+
+| | |
+|---|---|
+| <img src="docs/img/pc_panel.webp" alt="Greeny's panel open over Mario Kart 8 Deluxe in Eden"> | <img src="docs/img/pc_logros.webp" alt="Achievement grid of Super Smash Bros. Ultimate in Greeny for Windows"> |
+| Press F1 to see what you have and what is left without leaving the game. | Every achievement, with your progress. |
+| <img src="docs/img/pc_estampillas.webp" alt="Stamps of Super Smash Bros. Ultimate in Greeny for Windows"> | <img src="docs/img/pc_juego.webp" alt="Mario Kart 8 Deluxe page in Greeny for Windows, with what comes next and your screenshots"> |
+| Stamps read from your save. | Each game, with what comes next and your screenshots. |
+| <img src="docs/img/pc_comunidad.webp" alt="Community goals in Greeny for Windows"> | <img src="docs/img/pc_rincon.webp" alt="My Room at night in Greeny for Windows"> |
+| Community goals that give coins to everyone. | My Room, on your PC too. |
+
 ## What we've achieved
 
 | | |

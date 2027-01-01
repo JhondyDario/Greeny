@@ -230,6 +230,8 @@ W otwartej grze naciśnij {L} + dół + {R3} i wybierz **Greeny**. Nakładka dzi
 ## Przygotowanie {emu-preparar}
 To osobny program, `greeny.exe`, który działa obok emulatora.
 
+![F1 pokazuje osiągnięcia nad grą, bez wychodzenia z niej](img/en/panel.jpg 440x248)
+
 1. Rozpakuj `greeny-pc-vX.Y.Z.zip` do dowolnego folderu.
 2. Otwórz **greeny.exe** i naciśnij zielony przycisk w lewym dolnym rogu. Za pierwszym razem wybierz program emulatora. Greeny sam włącza połączenie i wyłącza je, gdy go zamykasz.
 3. Uruchom grę. Połączy się sama.
@@ -419,7 +421,7 @@ Tak. Osiągnięcia na żywo liczą się od zainstalowania Greeny; to, co było j
 Częściowo. SDK jest na licencji MIT, a nakładka Tesla na GPL-2.0. Reszta jest zamknięta, żeby ranking był uczciwy.
 
 ## Czy działa na emulatorach? {emuladores}
-Tak, w systemie Windows, z Eden i Ryubing. Kroki są w [Na emulatorze](#emulador).
+Tak, w systemie Windows, z Eden, Citron, Citron Neo, Ryubing i Kenji-NX. Kroki są w [Na emulatorze](#emulador).
 
 ## Czy działa na Switchu 2? {switch2}
 Działa tam, gdzie działa Atmosphère, czyli dziś na rodzinie pierwszego Switcha: zwykłym, Lite i OLED.

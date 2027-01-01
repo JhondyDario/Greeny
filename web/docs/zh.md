@@ -230,6 +230,8 @@ Greeny 自带覆盖层。要使用它，主机上需要 **Tesla**（或兼容其
 ## 准备 {emu-preparar}
 它是一个单独的程序 `greeny.exe`，和模拟器一起运行。
 
+![按 F1 可在游戏上方查看成就，无需退出](img/en/panel.jpg 440x248)
+
 1. 把 `greeny-pc-vX.Y.Z.zip` 解压到任意文件夹。
 2. 打开 **greeny.exe**，按左下角的绿色按钮。第一次需要选择模拟器程序。Greeny 会替你开启连接，并在关闭时将其关闭。
 3. 启动游戏，会自动连接。
@@ -419,7 +421,7 @@ Greeny 不会改动你的游戏，但使用自制系统本身就有风险，不�
 部分开源。SDK 使用 MIT，Tesla 覆盖层使用 GPL-2.0。其余部分不公开，以保证排行榜公平。
 
 ## 能在模拟器上用吗？ {emuladores}
-可以，在 Windows 上通过 Eden 和 Ryubing。步骤见[在模拟器上](#emulador)。
+可以，在 Windows 上通过 Eden、Citron、Citron Neo、Ryubing 和 Kenji-NX。步骤见[在模拟器上](#emulador)。
 
 ## 能在 Switch 2 上用吗？ {switch2}
 Atmosphère 能用的地方就能用，目前是初代 Switch 系列：标准版、Lite 和 OLED。

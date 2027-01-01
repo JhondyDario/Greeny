@@ -230,8 +230,10 @@ With a game open, press {L} + down + {R3} and choose **Greeny**.
 ## Set it up {emu-preparar}
 It is a separate program, `greeny.exe`, that runs next to the emulator.
 
+![F1 shows your achievements over the game, without leaving it](img/en/panel.jpg 440x248)
+
 1. Extract `greeny-pc-vX.Y.Z.zip` to any folder.
-2. Open **greeny.exe** and press the green button at the bottom left. The first time, choose your emulator's program. Greeny turns the connection on for you and turns it off when you close Greeny.
+2. Open **greeny.exe** and press the green button at the bottom left. The first time, choose your emulator's program. Greeny turns the connection on for you and turns it off when you close the emulator.
 3. Start a game. It connects by itself.
 
 ! Prefer to do it by hand? Turn on the **GDB Stub**. In Eden and Citron: **Emulation → Configure → General → Debug**, port 6543. In Ryubing and Kenji-NX: **Options → Settings → Debug**, port 55555. With it on, games stay black until you open Greeny.
@@ -419,7 +421,7 @@ Yes. Live achievements count from when Greeny is installed; what you had already
 In part. The SDK is MIT and the Tesla overlay is GPL-2.0. The rest is closed so the ranking stays fair.
 
 ## Does it work on emulators? {emuladores}
-Yes, on Windows, with Eden and Ryubing. The steps are in [On an emulator](#emulador).
+Yes, on Windows, with Eden, Citron, Citron Neo, Ryubing and Kenji-NX. The steps are in [On an emulator](#emulador).
 
 ## Does it work on Switch 2? {switch2}
 It works where Atmosphère works, which today is the first Switch family: standard, Lite and OLED.
