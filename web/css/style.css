@@ -1640,14 +1640,18 @@ main.wrap h2:has(> img)::before { display: none; }
 .gh-meta .reviewed-by { margin: 0; }
 .game-stats { display: grid; grid-template-columns: repeat(3, auto); gap: 8px 22px; align-self: stretch; align-content: center;
   padding-left: 24px; border-left: 1px solid var(--line); }
-.gs-box b { display: block; font-size: 1.55rem; line-height: 1.05; }
-.gs-box span { color: var(--muted); font-size: .85rem; }
-.gs-tiers { grid-column: 1 / -1; display: flex; gap: 16px; padding-top: 10px; border-top: 1px solid var(--line); font-weight: 700; font-size: .9rem; }
+.gs-box { display: flex; align-items: center; gap: 10px; }
+.gs-box b { font-size: 1.4rem; line-height: 1.05; font-variant-numeric: tabular-nums; }
+.gs-tiers { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 8px 14px; padding-top: 10px; border-top: 1px solid var(--line); font-weight: 700; font-size: .9rem; }
 .game-stats .gs-pills { grid-column: 1 / -1; margin: 0; padding-top: 10px; border-top: 1px solid var(--line); flex-wrap: wrap; gap: 6px; }
 .game-stats .gs-pills:first-child { padding-top: 0; border-top: 0; } /* sin números arriba no hace falta la línea */
 .game-stats .gs-pills .ver-pill { font-size: .8rem; padding: 5px 10px; }
 .gs-tier { display: inline-flex; align-items: center; gap: 6px; }
+.gs-group { display: inline-flex; gap: 12px; }
+.gs-group + .gs-group { padding-left: 14px; border-left: 1px solid var(--line); }
 .gs-tier i { width: 10px; height: 10px; border-radius: 50%; }
+.gs-stamps .gs-tier i { width: 12px; height: 14px; border-radius: 1px; background: var(--tier-dot); /* estampilla: borde con dientes */
+  -webkit-mask: radial-gradient(circle at 50% 50%, transparent 1px, #000 1.3px) -2px -2px / 4px 4.67px; mask: radial-gradient(circle at 50% 50%, transparent 1px, #000 1.3px) -2px -2.33px / 4px 4.67px, linear-gradient(#000 0 0) center / 8px 10px no-repeat; }
 .gs-tier.t-bronce i { background: #c98a4b; }
 .gs-tier.t-plata i { background: #c9d2d8; }
 .gs-tier.t-oro i { background: #f7c91e; }
@@ -2428,6 +2432,7 @@ label.set-row { cursor: pointer; }
 .card.kind-logros.on { border-color: #46c257; background: rgba(47, 166, 59, .18); }
 .card.kind-sellos.on { border-color: #7f92f0; background: rgba(72, 96, 214, .2); }
 .kind-tab > img { flex: none; }
+.kind-text { min-width: 0; overflow-wrap: anywhere; } /* los nombres largos (ruso) no se salen en el celular */
 .kind-tab .stamp { width: 68px; height: 68px; margin: -6px; }
 .kind-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
 .kind-text strong { font-family: var(--display); font-size: 1.15rem; }
@@ -2460,6 +2465,7 @@ label.set-row { cursor: pointer; }
   .kind-note { display: none; } /* en el celular basta el nombre */
   .kind-text strong { font-size: 1rem; }
 }
+@media (max-width: 420px) { .card.kind-tab { gap: 8px; padding: 12px 8px; } .kind-text strong { font-size: .84rem; } .card.kind-tab > img { width: 32px; height: 32px; } .card.kind-tab .stamp { width: 42px; height: 42px; } }
 
 /* ---------- 1.0.8: la tele de Greeny (portada, js/tv.js) ---------- */
 .gtv-room { position: relative; display: grid; grid-template-columns: minmax(0, 1.95fr) minmax(0, 1fr); gap: 0 22px; padding: 0 30px 24px; border-radius: 28px; overflow: hidden;
