@@ -229,10 +229,10 @@ Greeny 自带覆盖层。要使用它，主机上需要 **Tesla**（或兼容其
 它是一个单独的程序 `greeny_pc.exe`，和模拟器一起运行。将随 Greeny 1.0.9 推出，目前是测试版。
 
 1. 把 `greeny-pc-vX.Y.Z.zip` 解压到任意文件夹。
-2. 打开模拟器的 **GDB Stub**，只需一次。Eden：**Emulation → Configure → General → Debug → Enable GDB Stub**，端口 6543。Ryubing：**Options → Settings → Debug → Enable GDB Stub**，端口 55555。
-3. 先打开 `greeny_pc.exe`，再打开游戏。
+2. 打开 **greeny_pc.exe**，按左下角的绿色按钮。第一次需要选择模拟器程序。Greeny 会替你开启连接，并在关闭时将其关闭。
+3. 启动游戏，会自动连接。
 
-! 开启 GDB Stub 后，在打开 Greeny 之前 Eden 会一直黑屏。不用 Greeny 时请把它关掉。
+! 想手动设置？打开 **GDB Stub**。Eden：**Emulation → Configure → General → Debug**，端口 6543。Ryubing：**Options → Settings → Debug**，端口 55555。开启后，在打开 Greeny 之前游戏会一直黑屏。
 
 ## 各模拟器支持的功能 {emu-trae}
 | | Eden | Ryubing |

@@ -229,10 +229,10 @@ With a game open, press {L} + down + {R3} and choose **Greeny**.
 It is a separate program, `greeny_pc.exe`, that runs next to the emulator. It arrives with Greeny 1.0.9, as a test version.
 
 1. Extract `greeny-pc-vX.Y.Z.zip` to any folder.
-2. Turn on the emulator's **GDB Stub**, only once. In Eden: **Emulation → Configure → General → Debug → Enable GDB Stub**, port 6543. In Ryubing: **Options → Settings → Debug → Enable GDB Stub**, port 55555.
-3. Open `greeny_pc.exe` and then the game.
+2. Open **greeny_pc.exe** and press the green button at the bottom left. The first time, choose your emulator's program. Greeny turns the connection on for you and turns it off when you close Greeny.
+3. Start a game. It connects by itself.
 
-! With the GDB Stub on, Eden stays black until you open Greeny. Turn it off when you aren't using Greeny.
+! Prefer to do it by hand? Turn on the **GDB Stub**. In Eden: **Emulation → Configure → General → Debug**, port 6543. In Ryubing: **Options → Settings → Debug**, port 55555. With it on, games stay black until you open Greeny.
 
 ## What works on each {emu-trae}
 | | Eden | Ryubing |
