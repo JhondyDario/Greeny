@@ -50,6 +50,8 @@ If the version changes the achievement system, the app will ask you to turn the 
 # The two kinds of achievements {logros}
 > Live and stamp: what they are, when they show and what each one gives.
 
+On the website and in the app you'll see them shortened: **LA** is Live Achievements and **SA** is Stamp Achievements.
+
 ## Live achievements {en-vivo}
 ![You collect 100 coins and the pop-up shows right then](img/en/vivo.jpg 440x265)
 They show **while you play**, the instant you reach the goal: collecting 100 coins, beating a boss, clearing a level without falling.

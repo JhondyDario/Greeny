@@ -50,6 +50,8 @@ Se a versão mudar o sistema de conquistas, o app vai pedir para desligar e liga
 # Os dois tipos de conquistas {logros}
 > Ao vivo e de selo: o que são, quando aparecem e o que cada uma dá.
 
+No site e no app eles aparecem abreviados: **LA** (Live Achievements) são as conquistas ao vivo e **SA** (Stamp Achievements), as de selo.
+
 ## Conquistas ao vivo {en-vivo}
 ![Você junta 100 moedas e o aviso aparece na hora](img/en/vivo.jpg 440x265)
 Aparecem **enquanto você joga**, no instante em que cumpre a meta: juntar 100 moedas, vencer um chefe, passar de fase sem cair.

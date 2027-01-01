@@ -50,6 +50,8 @@ Jeśli wersja zmienia system osiągnięć, aplikacja poprosi o wyłączenie i w�
 # Dwa rodzaje osiągnięć {logros}
 > Na żywo i znaczki: czym są, kiedy się pojawiają i co daje każdy z nich.
 
+Na stronie i w aplikacji zobaczysz skróty: **LA** (Live Achievements) to osiągnięcia na żywo, a **SA** (Stamp Achievements) to znaczki.
+
 ## Osiągnięcia na żywo {en-vivo}
 ![Zbierasz 100 monet i od razu widzisz powiadomienie](img/en/vivo.jpg 440x265)
 Pojawiają się **podczas gry**, w chwili spełnienia celu: zebranie 100 monet, pokonanie bossa, przejście poziomu bez upadku.

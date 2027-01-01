@@ -50,6 +50,8 @@ Si la version change le système de succès, l'app te demandera d'éteindre et d
 # Les deux types de succès {logros}
 > En direct et timbre : ce que c'est, quand ils sortent et ce que chacun donne.
 
+Sur le site et dans l'app, tu les verras abrégés : **LA** (Live Achievements) pour les succès en direct et **SA** (Stamp Achievements) pour les timbres.
+
 ## Succès en direct {en-vivo}
 ![Tu ramasses 100 pièces et le pop-up sort aussitôt](img/en/vivo.jpg 440x265)
 Ils sortent **pendant que tu joues**, à l'instant où tu atteins l'objectif : ramasser 100 pièces, battre un boss, finir un niveau sans tomber.

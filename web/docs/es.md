@@ -50,6 +50,8 @@ Si la versión trae cambios en el sistema de logros, la app te pedirá apagar y 
 # Los dos tipos de logros {logros}
 > En vivo y de estampilla: qué son, cuándo salen y qué da cada uno.
 
+En la web y en la app los verás abreviados: **LA** (Live Achievements) son los logros en vivo y **SA** (Stamp Achievements), los de estampilla.
+
 ## Logros en vivo {en-vivo}
 ![Juntas 100 monedas y el aviso sale en ese momento](img/es/vivo.jpg 440x265)
 Salen **mientras juegas**, en el instante en que cumples la meta: juntar 100 monedas, vencer a un jefe, pasar un nivel sin caer.
