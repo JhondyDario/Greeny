@@ -1,8 +1,8 @@
 # Greeny for emulators
 
-The same achievements as on the Switch, in **Eden** and **Ryubing** on Windows. It is a separate program, `greeny_pc.exe`, that runs next to the emulator. It never changes the game or your save file.
+The same achievements as on the Switch, in **Eden**, **Citron**, **Citron Neo**, **Ryubing** and **Kenji-NX** on Windows. It is a separate program, `greeny.exe`, that runs next to the emulator. It never changes the game or your save file.
 
-> Test version. Tested with Eden 0.2.1 and Ryubing 1.4.0.
+> Ryubing is the project that continues Ryujinx.
 
 ## Download
 
@@ -11,7 +11,7 @@ Get `greeny-pc-vX.Y.Z.zip` from the [releases page](https://github.com/JhondyDar
 ## Set up
 
 1. Unzip the folder anywhere.
-2. Open `greeny_pc.exe` and press the green button at the bottom left. The first time, choose your emulator's program.
+2. Open `greeny.exe` and press the green button at the bottom left. The first time, choose your emulator's program; you can add more than one.
 3. Start a game. It connects by itself.
 
 Greeny turns the emulator's connection (the **GDB Stub**) on for you, and turns it off when you close Greeny.
@@ -23,14 +23,14 @@ To do it by hand, turn on the GDB Stub and open Greeny before the game:
 
 | Emulator | Where | Port |
 |---|---|---|
-| Eden | Emulation > Configure > General > Debug > Enable GDB Stub | 6543 |
-| Ryubing | Options > Settings > Debug > Enable GDB Stub | 55555 |
+| Eden, Citron, Citron Neo | Emulation > Configure > General > Debug > Enable GDB Stub | 6543 |
+| Ryubing, Kenji-NX | Options > Settings > Debug > Enable GDB Stub | 55555 |
 
 With the GDB Stub on and Greeny closed, games stay black. Open Greeny or turn it off.
 
 ## What you get
 
-| | Eden | Ryubing |
+| | Eden, Citron, Citron Neo | Ryubing, Kenji-NX |
 |---|---|---|
 | Live achievements, with notice and sound | Yes | Yes |
 | Panel over the game (F1, or L + down + R3) | Yes | No |
@@ -48,8 +48,8 @@ Notices and the panel show in a window or in borderless full screen. In **exclus
 
 ## Another emulator
 
-If it has a GDB Stub, add its port and name to `emuladores.txt`. Only Eden and Ryubing have been tested.
+If it has a GDB Stub, add its port and name to `emuladores.txt`.
 
 ## Something fails
 
-Open an issue and attach `greeny_pc.log`.
+Open an issue and attach `greeny.log`.

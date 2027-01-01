@@ -225,19 +225,19 @@ Greeny 自带覆盖层。要使用它，主机上需要 **Tesla**（或兼容其
 - 数值查找器（**Value finder**），如果你开启了它。
 
 # 在模拟器上 {emulador}
-> 在 Windows 上通过 Eden 或 Ryubing 使用 Greeny。
+> 在 Windows 上通过 Eden、Citron、Citron Neo、Ryubing 或 Kenji-NX 使用 Greeny。
 
 ## 准备 {emu-preparar}
-它是一个单独的程序 `greeny_pc.exe`，和模拟器一起运行。将随 Greeny 1.0.9 推出，目前是测试版。
+它是一个单独的程序 `greeny.exe`，和模拟器一起运行。
 
 1. 把 `greeny-pc-vX.Y.Z.zip` 解压到任意文件夹。
-2. 打开 **greeny_pc.exe**，按左下角的绿色按钮。第一次需要选择模拟器程序。Greeny 会替你开启连接，并在关闭时将其关闭。
+2. 打开 **greeny.exe**，按左下角的绿色按钮。第一次需要选择模拟器程序。Greeny 会替你开启连接，并在关闭时将其关闭。
 3. 启动游戏，会自动连接。
 
-! 想手动设置？打开 **GDB Stub**。Eden：**Emulation → Configure → General → Debug**，端口 6543。Ryubing：**Options → Settings → Debug**，端口 55555。开启后，在打开 Greeny 之前游戏会一直黑屏。
+! 想手动设置？打开 **GDB Stub**。Eden 和 Citron：**Emulation → Configure → General → Debug**，端口 6543。Ryubing 和 Kenji-NX：**Options → Settings → Debug**，端口 55555。开启后，在打开 Greeny 之前游戏会一直黑屏。
 
 ## 各模拟器支持的功能 {emu-trae}
-| | Eden | Ryubing |
+| | Eden, Citron, Citron Neo | Ryubing, Kenji-NX |
 |---|---|---|
 | 实时成就，带提示和声音 | 支持 | 支持 |
 | 游戏上方的面板：F1，或 {L} + 下 + {R3} | 支持 | 不支持 |

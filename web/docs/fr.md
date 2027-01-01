@@ -225,19 +225,19 @@ Avec un jeu ouvert, appuie sur {L} + bas + {R3} et choisis **Greeny**. L'overlay
 - Le chercheur de valeurs (**Value finder**), si tu l'as activé.
 
 # Sur un émulateur {emulador}
-> Greeny sous Windows, avec Eden ou Ryubing.
+> Greeny sous Windows, avec Eden, Citron, Citron Neo, Ryubing ou Kenji-NX.
 
 ## Le préparer {emu-preparar}
-C'est un programme à part, `greeny_pc.exe`, qui s'ouvre à côté de l'émulateur. Il arrive avec Greeny 1.0.9, en version de test.
+C'est un programme à part, `greeny.exe`, qui s'ouvre à côté de l'émulateur.
 
 1. Extrais `greeny-pc-vX.Y.Z.zip` dans n'importe quel dossier.
-2. Ouvre **greeny_pc.exe** et appuie sur le bouton vert en bas à gauche. La première fois, choisis le programme de ton émulateur. Greeny active la connexion pour toi et la coupe quand tu le fermes.
+2. Ouvre **greeny.exe** et appuie sur le bouton vert en bas à gauche. La première fois, choisis le programme de ton émulateur. Greeny active la connexion pour toi et la coupe quand tu le fermes.
 3. Lance un jeu. La connexion se fait toute seule.
 
-! Tu préfères le faire à la main ? Active le **GDB Stub**. Dans Eden : **Emulation → Configure → General → Debug**, port 6543. Dans Ryubing : **Options → Settings → Debug**, port 55555. Une fois activé, les jeux restent noirs tant que Greeny n'est pas ouvert.
+! Tu préfères le faire à la main ? Active le **GDB Stub**. Dans Eden et Citron : **Emulation → Configure → General → Debug**, port 6543. Dans Ryubing et Kenji-NX : **Options → Settings → Debug**, port 55555. Une fois activé, les jeux restent noirs tant que Greeny n'est pas ouvert.
 
 ## Ce qui marche sur chacun {emu-trae}
-| | Eden | Ryubing |
+| | Eden, Citron, Citron Neo | Ryubing, Kenji-NX |
 |---|---|---|
 | Succès en direct, avec pop-up et son | Oui | Oui |
 | Panneau sur le jeu : F1, ou {L} + bas + {R3} | Oui | Non |

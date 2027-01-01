@@ -31,7 +31,7 @@ Greeny only reads. It never changes your games or your saves, and it never uploa
 
 ## Play where you want
 
-| | Nintendo Switch | Windows, with Eden | Windows, with Ryubing |
+| | Nintendo Switch | Windows, with Eden or Citron | Windows, with Ryubing or Kenji-NX |
 |---|:--:|:--:|:--:|
 | Live achievements, with pop-up and sound | ✓ | ✓ | ✓ |
 | Stamps from your save | ✓ | ✓ | |
@@ -39,7 +39,6 @@ Greeny only reads. It never changes your games or your saves, and it never uploa
 | Your account, rankings and Shop | ✓ | ✓ | ✓ |
 
 Same account everywhere. Emulator points and stamps are kept apart, each with its own ranking, so the console ones stay fair.
-The Windows program is a first test version.
 
 ## What we've achieved
 
@@ -69,10 +68,10 @@ See [every game and its state](https://jhondydario.github.io/Greeny/#/juegos).
 2. Extract it to the root of your SD card.
 3. Restart the console and open **Greeny** from the homebrew menu. After that, the app updates itself.
 
-**On Windows**, with Eden or Ryubing:
+**On Windows**, with Eden, Citron, Citron Neo, Ryubing or Kenji-NX:
 
 1. Download `greeny-pc-vX.Y.Z.zip` from the same page and extract it to any folder.
-2. Open `greeny_pc.exe` and press the green button: it opens your emulator, already connected.
+2. Open `greeny.exe` and press the green button: it opens your emulator, already connected.
 3. Start a game. [More about emulators](emulators/).
 
 **First time?** The [documentation](https://jhondydario.github.io/Greeny/docs/en/) explains everything
