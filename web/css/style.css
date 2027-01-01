@@ -1440,12 +1440,14 @@ main.wrap > section > h2:first-child::before {
 /* las dos columnas acaban en la misma linea: Descargar y Ver juegos a la izquierda, GitHub y Discord debajo de la consola */
 .hero-copy { display: flex; flex-direction: column; align-items: flex-start; }
 .hero::after { display: none; }
-.hero h1 { font-size: clamp(2.7rem, 6.6vw, 4.8rem); line-height: .96; margin: 0 0 18px; isolation: isolate; }
+.hero h1 { font-size: clamp(2.7rem, 6.2vw, 4.5rem); line-height: .96; margin: 0 0 18px; isolation: isolate; }
 .hero h1 > span:first-child { display: block; }
 .hero h1 .hl { position: relative; color: var(--yellow); white-space: nowrap; }
 .hero h1 .hl::after { content: ""; position: absolute; left: -3%; right: -3%; bottom: .06em; height: .24em; z-index: -1;
   border-radius: 999px; background: rgba(247, 201, 30, .26); transform: rotate(-1.5deg); }
 .hero .lead { font-size: 1.15rem; max-width: 46ch; }
+.hero-soon { margin: 0 0 18px; color: var(--muted); font-size: .95rem; }
+.hero-soon b { color: var(--text); font-weight: 600; }
 .hero-actions { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: auto; padding-top: 24px; }
 .hero-links { display: inline-flex; gap: 10px; margin-left: 2px; align-self: stretch; }
 /* GitHub y Discord: botones de su color, del mismo alto que Descargar y con el mismo relieve */
@@ -1732,18 +1734,50 @@ main.wrap h2:has(> img)::before { display: none; }
  * Portada: consola portatil en 3D con Greeny en la pantalla (todo en em: se escala cambiando el font-size)
  * ========================================================================== */
 html, body { overflow-x: clip; } /* los premios que flotan no deben abrir scroll de lado */
-.cs-scene { position: relative; font-size: 15px; width: 30em; height: 16.5em; perspective: 70em; perspective-origin: 50% 30%; z-index: 1; margin-top: -1em; }
-.cs-shadow { position: absolute; left: 14%; right: 14%; top: 13.4em; height: 2.6em; border-radius: 50%;
+.cs-scene { --rx: 8deg; --ry: -14deg; position: relative; font-size: 15px; width: 30em; height: 20em; perspective: 70em; perspective-origin: 50% 20%; z-index: 1; margin-top: -1em; }
+.cs-shadow { position: absolute; left: 4%; right: 8%; top: 17.6em; height: 2.6em; border-radius: 50%;
   background: radial-gradient(closest-side, rgba(0, 0, 0, .65), transparent); filter: blur(6px); }
-.cs-body { --rx: 10deg; --ry: -16deg; position: absolute; left: 1em; top: 3.4em; width: 28em; height: 11.6em; transform-style: preserve-3d;
+/* la consola va delante, abajo a la derecha: la misma de siempre, mas chica */
+.cs-hand { position: absolute; font-size: .62em; left: 20em; top: 19.4em; width: 28em; height: 11.6em; perspective: 70em; }
+.cs-body, .pc-body { transform-style: preserve-3d; }
+.cs-body { position: absolute; inset: 0;
   transform: rotateX(var(--rx)) rotateY(var(--ry)); transition: transform .5s cubic-bezier(.2, .8, .2, 1); }
-.cs-scene.tracking .cs-body { transition-duration: .12s; }
+.cs-scene.tracking :is(.cs-body, .pc-body) { transition-duration: .12s; }
 @media (prefers-reduced-motion: no-preference) {
   .cs-scene:not(.tracking) .cs-body { animation: cs-sway 9s ease-in-out infinite; }
+  .cs-scene:not(.tracking) .pc-body { animation: pc-sway 9s ease-in-out infinite; }
 }
+@keyframes pc-sway {
+  0%, 100% { transform: rotateX(var(--rx)) rotateY(14deg); }
+  50% { transform: rotateX(4deg) rotateY(5deg); }
+}
+/* la laptop: tapa con su escritorio, la ventana del emulador y el teclado hacia delante */
+.pc-body { position: absolute; left: 1.2em; top: 1.2em; width: 22em; height: 13.4em; transform: rotateX(var(--rx)) rotateY(calc(var(--ry) * -.7));
+  transition: transform .5s cubic-bezier(.2, .8, .2, 1); }
+.pc-lid { position: absolute; inset: 0; padding: .55em .55em .8em; border-radius: .9em .9em .2em .2em; background: #0b0e0d; box-shadow: 0 0 0 .14em #4b5753; }
+.pc-desk { position: relative; width: 100%; height: 100%; border-radius: .35em; overflow: hidden; background: #14532b; }
+.pc-win { position: absolute; inset: .55em .8em 1.55em; display: flex; flex-direction: column; border-radius: .35em; overflow: hidden; background: #1b2320; box-shadow: 0 0 0 .07em rgba(255, 255, 255, .22); }
+.pc-title { flex: none; display: flex; align-items: center; gap: .5em; height: 2.1em; padding: 0 .6em; font-size: .62em; font-weight: 600; color: #dbe6de; }
+.pc-title .clip { flex: 1; text-align: left; min-width: 0; }
+.hero .pc-title img { width: 1.3em; height: 1.3em; }
+.pc-btns { display: flex; gap: .7em; }
+.pc-btns i { width: .8em; height: .8em; border: .12em solid #aebbb2; }
+.pc-btns i:first-child { height: 0; border-width: .12em 0 0; margin-top: .4em; }
+.pc-btns i:last-child { border: 0; background: linear-gradient(45deg, transparent 44%, #aebbb2 44% 56%, transparent 56%), linear-gradient(-45deg, transparent 44%, #aebbb2 44% 56%, transparent 56%); }
+.pc-win .cs-display { flex: 1; height: auto; min-height: 0; border-radius: 0; }
+.pc-bar { position: absolute; left: 0; right: 0; bottom: 0; height: 1.05em; display: flex; justify-content: center; align-items: center; gap: .4em; background: #0d1a13; }
+.pc-bar i { width: .6em; height: .6em; border-radius: .14em; background: #5f7368; }
+.pc-bar i:nth-child(2) { background: #5fd26e; }
+.pc-base { position: absolute; left: 0; right: 0; top: 100%; height: 10.5em; border-radius: .2em .2em 1em 1em; background: #39433f; transform-origin: 50% 0; transform: rotateX(62deg);
+  box-shadow: inset 0 .5em 0 #222a27; }
+.pc-keys { position: absolute; left: 1.2em; right: 1.2em; top: 1.1em; height: 5em; border-radius: .3em; background:
+  repeating-linear-gradient(90deg, transparent 0 1.25em, #39433f 1.25em 1.5em), repeating-linear-gradient(180deg, #161b19 0 .8em, #39433f .8em 1.05em); }
+.pc-pad { position: absolute; left: 50%; bottom: .7em; width: 6.4em; height: 3em; margin-left: -3.2em; border-radius: .35em; background: #2c3531; }
+.pc-edge { position: absolute; left: 0; right: 0; top: 100%; height: .55em; border-radius: 0 0 .6em .6em; background: #222a27; transform-origin: 50% 0;
+  transform: rotateX(62deg) translateY(10.1em) rotateX(-62deg); }
 @keyframes cs-sway {
-  0%, 100% { transform: rotateX(10deg) rotateY(-16deg) translateY(0); }
-  50% { transform: rotateX(6deg) rotateY(12deg) translateY(-.5em); }
+  0%, 100% { transform: rotateX(8deg) rotateY(-16deg) translateY(0); }
+  50% { transform: rotateX(4deg) rotateY(6deg) translateY(-.6em); }
 }
 /* el grosor: copias de la silueta hacia atras, cada vez mas oscuras (mando verde claro, pantalla, mando verde) */
 .cs-layer, .cs-face { position: absolute; inset: 0; border-radius: 3.3em; }
@@ -1803,7 +1837,8 @@ html, body { overflow-x: clip; } /* los premios que flotan no deben abrir scroll
 .hero .cs-pop .icon img { width: 1.9em; height: 1.9em; flex: none; order: 0; justify-self: auto; }
 .cs-pop-text { display: grid; min-width: 0; line-height: 1.15; font-size: .58em; color: #f2f7f1; }
 .cs-pop-text small { font-size: .78em; color: #a9bfae; }
-.cs-scene[data-href] { cursor: pointer; }
+.cs-scene [data-href] { cursor: pointer; }
+.cs-hand .cs-pop { font-size: 1.3em; }
 .cs-pop-text b { font-size: .78em; white-space: nowrap; letter-spacing: .08em; text-transform: uppercase; color: #9be15d; }
 /* premios que salen de la pantalla hacia fuera */
 .cs-floats { position: absolute; left: 50%; top: 50%; transform-style: preserve-3d; pointer-events: none; }
@@ -1817,7 +1852,7 @@ html, body { overflow-x: clip; } /* los premios que flotan no deben abrir scroll
 }
 @media (max-width: 1100px) { .cs-scene { font-size: 13px; } }
 @media (max-width: 760px) {
-  .cs-scene { font-size: min(13px, calc((100vw - 32px) / 30)); margin: 0 auto -2em; }
+  .cs-scene { font-size: min(13px, calc((100vw - 32px) / 30)); margin: 1em auto 0; }
 }
 
 /* ---------- ranking con mas gancho: pestaña semanal, tu puesto, podio animado y el bloque de la portada ---------- */
@@ -2257,6 +2292,8 @@ label.set-row { cursor: pointer; }
 .dl-flow-head { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px 20px; }
 .dl-flow-head h1 { margin: 0; font-size: clamp(1.6rem, 3vw, 2.2rem); }
 .dl-flow-head p { margin: 4px 0 0; }
+.dl-flow-head h2 { margin: 0; }
+.dl-soon { padding: 12px 22px; border: 1px solid var(--line); border-radius: 14px; color: var(--muted); }
 .dl-flow-cta { display: grid; justify-items: center; gap: 4px; }
 .dl-flow { margin-top: 8px; padding: 22px 24px 24px; }
 .dl-flow-steps { margin-top: 26px !important; }

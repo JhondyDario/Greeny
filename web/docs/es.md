@@ -2,7 +2,7 @@
 > Instalar Greeny, ver que funciona y sacar tu primer logro.
 
 ## Qué es Greeny {que-es}
-Greeny añade logros a los juegos de tu Switch. Mientras juegas mira lo que pasa y, cuando cumples una meta, sale un aviso con su sonido. También lee tus partidas guardadas y reconoce lo que ya habías hecho.
+Greeny añade logros a los juegos de tu Switch. Mientras juegas mira lo que pasa y, cuando cumples una meta, sale un aviso con su sonido. También lee tus partidas guardadas y reconoce lo que ya habías hecho. También funciona en la PC, con un emulador: mira [En un emulador](#emulador).
 
 - **Solo mira.** No cambia tus juegos ni tus partidas.
 - **Es gratis.** Lo hace una sola persona, con ayuda de los jugadores.
@@ -158,6 +158,7 @@ Hay rankings separados para que cada uno compare lo suyo:
 - **Logros en vivo:** mundial, por país y entre amigos.
 - **Estampillas:** igual, con las estampillas que conseguiste jugando con Greeny.
 - **Ports y homebrew:** van aparte y no suman al ranking mundial.
+- **Emulador:** los logros en vivo y las estampillas de la PC tienen cada uno el suyo.
 
 # Juegos y versiones {juegos}
 > Qué significa el estado de cada juego y por qué importa la versión.
@@ -220,6 +221,34 @@ Con un juego abierto, pulsa {L} + abajo + {R3} y elige **Greeny**.
 - Las estampillas del juego. Con {X} pasas de los logros en vivo a las estampillas y al revés, si el juego tiene ambos.
 - Ajustes rápidos de los avisos.
 - El **Buscador de valores**, si lo encendiste.
+
+# En un emulador {emulador}
+> Greeny en Windows, con Eden o Ryubing.
+
+## Prepararlo {emu-preparar}
+Es un programa aparte, `greeny_pc.exe`, que se abre junto al emulador. Llega con Greeny 1.0.9, como versión de prueba.
+
+1. Descomprime `greeny-pc-vX.Y.Z.zip` en cualquier carpeta.
+2. Activa el **GDB Stub** del emulador, solo una vez. En Eden: **Emulation → Configure → General → Debug → Enable GDB Stub**, puerto 6543. En Ryubing: **Options → Settings → Debug → Enable GDB Stub**, puerto 55555.
+3. Abre `greeny_pc.exe` y después el juego.
+
+! Con el GDB Stub activado, Eden se queda en negro hasta que abras Greeny. Apágalo cuando no uses Greeny.
+
+## Qué funciona en cada uno {emu-trae}
+| | Eden | Ryubing |
+|---|---|---|
+| Logros en vivo, con aviso y sonido | Sí | Sí |
+| Panel sobre el juego: F1, o {L} + abajo + {R3} | Sí | No |
+| Estampillas de tu partida | Sí | No |
+| Tu cuenta de Greeny | Sí | Sí |
+
+Otros emuladores no se han probado.
+
+## Puntos y rankings {emu-puntos}
+Los puntos de emulador van aparte de los de consola y tienen su propio ranking. Las estampillas de emulador también: se cuentan, pero no dan puntos, porque una partida en la PC es fácil de editar.
+
+## No veo los avisos {emu-aviso}
+Juega en ventana o en pantalla completa sin bordes. En pantalla completa **exclusiva**, Windows no deja que otro programa dibuje encima: el logro se guarda y suena, pero no lo ves.
 
 # Crear logros con el buscador {buscador}
 > Ayuda a hacer los logros de un juego. No hace falta saber programar.
@@ -386,6 +415,9 @@ Sí. Los logros en vivo cuentan desde que Greeny está instalado; lo que ya hab�
 
 ## ¿Es de código abierto? {codigo}
 En parte. El SDK es MIT y el overlay de Tesla es GPL-2.0. El resto está cerrado para que el ranking sea justo.
+
+## ¿Funciona en emuladores? {emuladores}
+Sí, en Windows, con Eden y Ryubing. Los pasos están en [En un emulador](#emulador).
 
 ## ¿Funciona en Switch 2? {switch2}
 Funciona donde funciona Atmosphère, que hoy es la familia de la primera Switch: normal, Lite y OLED.

@@ -2,7 +2,7 @@
 > Installer Greeny, vérifier que ça marche et gagner ton premier succès.
 
 ## Greeny, c'est quoi {que-es}
-Greeny ajoute des succès aux jeux de ta Switch. Pendant que tu joues, il regarde ce qui se passe et, quand tu atteins un objectif, un pop-up s'affiche avec son son. Il lit aussi tes sauvegardes et reconnaît ce que tu avais déjà fait.
+Greeny ajoute des succès aux jeux de ta Switch. Pendant que tu joues, il regarde ce qui se passe et, quand tu atteins un objectif, un pop-up s'affiche avec son son. Il lit aussi tes sauvegardes et reconnaît ce que tu avais déjà fait. Il marche aussi sur PC, avec un émulateur : voir [Sur un émulateur](#emulador).
 
 - **Il ne fait que regarder.** Il ne change ni tes jeux ni tes parties.
 - **C'est gratuit.** Une seule personne le fait, avec l'aide des joueurs.
@@ -158,6 +158,7 @@ Il y a des classements séparés pour que chacun compare ce qui est comparable :
 - **Succès en direct :** mondial, par pays et entre amis.
 - **Timbres :** pareil, avec les timbres obtenus en jouant avec Greeny.
 - **Ports et homebrew :** ils sont à part et ne comptent pas dans le classement mondial.
+- **Émulateur :** les succès en direct et les timbres du PC ont chacun le leur.
 
 # Jeux et versions {juegos}
 > Ce que veut dire l'état de chaque jeu et pourquoi la version compte.
@@ -220,6 +221,34 @@ Avec un jeu ouvert, appuie sur {L} + bas + {R3} et choisis **Greeny**. L'overlay
 - Les timbres du jeu. Avec {X}, tu passes des succès en direct aux timbres et inversement, si le jeu a les deux.
 - Des réglages rapides pour les pop-ups.
 - Le chercheur de valeurs (**Value finder**), si tu l'as activé.
+
+# Sur un émulateur {emulador}
+> Greeny sous Windows, avec Eden ou Ryubing.
+
+## Le préparer {emu-preparar}
+C'est un programme à part, `greeny_pc.exe`, qui s'ouvre à côté de l'émulateur. Il arrive avec Greeny 1.0.9, en version de test.
+
+1. Extrais `greeny-pc-vX.Y.Z.zip` dans n'importe quel dossier.
+2. Active le **GDB Stub** de l'émulateur, une seule fois. Dans Eden : **Emulation → Configure → General → Debug → Enable GDB Stub**, port 6543. Dans Ryubing : **Options → Settings → Debug → Enable GDB Stub**, port 55555.
+3. Ouvre `greeny_pc.exe`, puis le jeu.
+
+! Avec le GDB Stub activé, Eden reste noir tant que Greeny n'est pas ouvert. Désactive-le quand tu n'utilises pas Greeny.
+
+## Ce qui marche sur chacun {emu-trae}
+| | Eden | Ryubing |
+|---|---|---|
+| Succès en direct, avec pop-up et son | Oui | Oui |
+| Panneau sur le jeu : F1, ou {L} + bas + {R3} | Oui | Non |
+| Timbres de ta sauvegarde | Oui | Non |
+| Ton compte Greeny | Oui | Oui |
+
+Les autres émulateurs n'ont pas été testés.
+
+## Points et classements {emu-puntos}
+Les points d'émulateur sont séparés de ceux de la console et ont leur propre classement. Les timbres d'émulateur aussi : ils comptent, mais ne donnent pas de points, car une sauvegarde sur PC est facile à modifier.
+
+## Je ne vois pas les pop-ups {emu-aviso}
+Joue en fenêtre ou en plein écran sans bordure. En plein écran **exclusif**, Windows n'autorise pas un autre programme à dessiner par-dessus : le succès est enregistré et tu l'entends, mais tu ne le vois pas.
 
 # Créer des succès avec le chercheur {buscador}
 > Aide à faire les succès d'un jeu. Pas besoin de savoir programmer.
@@ -386,6 +415,9 @@ Oui. Les succès en direct comptent depuis que Greeny est installé ; ce que tu 
 
 ## C'est open source ? {codigo}
 En partie. Le SDK est sous MIT et l'overlay de Tesla sous GPL-2.0. Le reste est fermé pour que le classement reste juste.
+
+## Ça marche sur émulateur ? {emuladores}
+Oui, sous Windows, avec Eden et Ryubing. Les étapes sont dans [Sur un émulateur](#emulador).
 
 ## Ça marche sur Switch 2 ? {switch2}
 Ça marche là où marche Atmosphère, c'est-à-dire aujourd'hui la famille de la première Switch : normale, Lite et OLED.

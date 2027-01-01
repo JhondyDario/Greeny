@@ -2,7 +2,7 @@
 > Install Greeny, check that it works and get your first achievement.
 
 ## What Greeny is {que-es}
-Greeny adds achievements to the games on your Switch. While you play it watches what happens and, when you reach a goal, a pop-up shows with its sound. It also reads your saves and recognizes what you had already done.
+Greeny adds achievements to the games on your Switch. While you play it watches what happens and, when you reach a goal, a pop-up shows with its sound. It also reads your saves and recognizes what you had already done. It also works on a PC, with an emulator: see [On an emulator](#emulador).
 
 - **It only watches.** It doesn't change your games or your saves.
 - **It's free.** One person makes it, with help from the players.
@@ -158,6 +158,7 @@ There are separate rankings so everyone compares like with like:
 - **Live achievements:** worldwide, by country and among friends.
 - **Stamps:** the same, with the stamps you got playing with Greeny.
 - **Ports and homebrew:** they're separate and don't add to the worldwide ranking.
+- **Emulator:** live achievements and stamps from the PC each have their own.
 
 # Games and versions {juegos}
 > What each game's status means and why the version matters.
@@ -220,6 +221,34 @@ With a game open, press {L} + down + {R3} and choose **Greeny**.
 - The game's stamps. Press {X} to switch between live achievements and stamps, if the game has both.
 - Quick settings for the pop-ups.
 - The **Value finder**, if you turned it on.
+
+# On an emulator {emulador}
+> Greeny on Windows, with Eden or Ryubing.
+
+## Set it up {emu-preparar}
+It is a separate program, `greeny_pc.exe`, that runs next to the emulator. It arrives with Greeny 1.0.9, as a test version.
+
+1. Extract `greeny-pc-vX.Y.Z.zip` to any folder.
+2. Turn on the emulator's **GDB Stub**, only once. In Eden: **Emulation → Configure → General → Debug → Enable GDB Stub**, port 6543. In Ryubing: **Options → Settings → Debug → Enable GDB Stub**, port 55555.
+3. Open `greeny_pc.exe` and then the game.
+
+! With the GDB Stub on, Eden stays black until you open Greeny. Turn it off when you aren't using Greeny.
+
+## What works on each {emu-trae}
+| | Eden | Ryubing |
+|---|---|---|
+| Live achievements, with pop-up and sound | Yes | Yes |
+| Panel over the game: F1, or {L} + down + {R3} | Yes | No |
+| Stamps from your save | Yes | No |
+| Your Greeny account | Yes | Yes |
+
+Other emulators have not been tested.
+
+## Points and rankings {emu-puntos}
+Emulator points are kept apart from console points and have their own ranking. So do emulator stamps: they are counted but give no points, because a save on a PC is easy to edit.
+
+## I can't see the pop-ups {emu-aviso}
+Play in a window or in borderless full screen. In **exclusive** full screen, Windows doesn't let another program draw on top: the achievement is saved and you hear it, but you don't see it.
 
 # Make achievements with the finder {buscador}
 > Help make a game's achievements. You don't need to know how to code.
@@ -386,6 +415,9 @@ Yes. Live achievements count from when Greeny is installed; what you had already
 
 ## Is it open source? {codigo}
 In part. The SDK is MIT and the Tesla overlay is GPL-2.0. The rest is closed so the ranking stays fair.
+
+## Does it work on emulators? {emuladores}
+Yes, on Windows, with Eden and Ryubing. The steps are in [On an emulator](#emulador).
 
 ## Does it work on Switch 2? {switch2}
 It works where Atmosphère works, which today is the first Switch family: standard, Lite and OLED.

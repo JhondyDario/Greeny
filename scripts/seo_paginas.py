@@ -279,7 +279,7 @@ def page(title, desc, path, body, image=None, ld=None, depth=1, lang="en", alts=
     lds = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in (ld or []))
     about = "" if alts else f"""<section class="about">
 <h2>What is Greeny?</h2>
-<p>Greeny is a free achievement system for the Nintendo Switch, made by fans. It runs on your console while you play, unlocks achievements in real time with a pop-up, and syncs them to your profile so you can compare with friends and climb the rankings.</p>
+<p>Greeny is a free achievement system for Nintendo Switch games, made by fans. It runs while you play, on the console or next to an emulator on Windows, unlocks achievements in real time with a pop-up, and syncs them to your profile so you can compare with friends and climb the rankings.</p>
 <p><a class="btn" href="https://github.com/JhondyDario/Greeny/releases/latest">Download Greeny</a><a class="btn alt" href="{up}docs/en/">Read the documentation</a></p>
 </section>
 """

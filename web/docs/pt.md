@@ -2,7 +2,7 @@
 > Instalar o Greeny, ver se funciona e ganhar sua primeira conquista.
 
 ## O que é o Greeny {que-es}
-O Greeny adiciona conquistas aos jogos do seu Switch. Enquanto você joga, ele observa o que acontece e, quando você cumpre uma meta, aparece um aviso com som. Ele também lê seus saves e reconhece o que você já tinha feito.
+O Greeny adiciona conquistas aos jogos do seu Switch. Enquanto você joga, ele observa o que acontece e, quando você cumpre uma meta, aparece um aviso com som. Ele também lê seus saves e reconhece o que você já tinha feito. Também funciona no PC, com um emulador: veja [Em um emulador](#emulador).
 
 - **Ele só observa.** Não muda seus jogos nem seus saves.
 - **É grátis.** Uma só pessoa faz, com a ajuda dos jogadores.
@@ -158,6 +158,7 @@ Os rankings são separados para que cada um compare a mesma coisa:
 - **Conquistas ao vivo:** mundial, por país e entre amigos.
 - **Selos:** igual, com os selos que você conseguiu jogando com o Greeny.
 - **Ports e homebrew:** ficam à parte e não somam no ranking mundial.
+- **Emulador:** as conquistas ao vivo e os selos do PC têm cada um o seu.
 
 # Jogos e versões {juegos}
 > O que significa o estado de cada jogo e por que a versão importa.
@@ -220,6 +221,34 @@ Com um jogo aberto, aperte {L} + baixo + {R3} e escolha **Greeny**. O overlay es
 - Os selos do jogo. Com {X} você alterna entre conquistas ao vivo e selos, se o jogo tiver os dois.
 - Ajustes rápidos dos avisos.
 - O buscador de valores (**Value finder**), se você o ligou.
+
+# Em um emulador {emulador}
+> O Greeny no Windows, com Eden ou Ryubing.
+
+## Preparar {emu-preparar}
+É um programa à parte, `greeny_pc.exe`, que abre junto com o emulador. Chega com o Greeny 1.0.9, como versão de teste.
+
+1. Extraia `greeny-pc-vX.Y.Z.zip` em qualquer pasta.
+2. Ative o **GDB Stub** do emulador, só uma vez. No Eden: **Emulation → Configure → General → Debug → Enable GDB Stub**, porta 6543. No Ryubing: **Options → Settings → Debug → Enable GDB Stub**, porta 55555.
+3. Abra `greeny_pc.exe` e depois o jogo.
+
+! Com o GDB Stub ativado, o Eden fica preto até você abrir o Greeny. Desative quando não estiver usando o Greeny.
+
+## O que funciona em cada um {emu-trae}
+| | Eden | Ryubing |
+|---|---|---|
+| Conquistas ao vivo, com aviso e som | Sim | Sim |
+| Painel sobre o jogo: F1, ou {L} + baixo + {R3} | Sim | Não |
+| Selos do seu save | Sim | Não |
+| Sua conta do Greeny | Sim | Sim |
+
+Outros emuladores não foram testados.
+
+## Pontos e rankings {emu-puntos}
+Os pontos de emulador ficam separados dos do console e têm seu próprio ranking. Os selos de emulador também: são contados, mas não dão pontos, porque um save no PC é fácil de editar.
+
+## Não vejo os avisos {emu-aviso}
+Jogue em janela ou em tela cheia sem bordas. Em tela cheia **exclusiva**, o Windows não deixa outro programa desenhar por cima: a conquista é salva e toca o som, mas você não a vê.
 
 # Criar conquistas com o buscador {buscador}
 > Ajude a fazer as conquistas de um jogo. Não precisa saber programar.
@@ -386,6 +415,9 @@ Sim. As conquistas ao vivo contam desde que o Greeny está instalado; o que voc�
 
 ## É código aberto? {codigo}
 Em parte. O SDK é MIT e o overlay do Tesla é GPL-2.0. O resto é fechado para que o ranking seja justo.
+
+## Funciona em emuladores? {emuladores}
+Sim, no Windows, com Eden e Ryubing. Os passos estão em [Em um emulador](#emulador).
 
 ## Funciona no Switch 2? {switch2}
 Funciona onde o Atmosphère funciona, que hoje é a família do primeiro Switch: normal, Lite e OLED.
