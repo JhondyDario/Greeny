@@ -35,7 +35,7 @@ With the GDB Stub on and Greeny closed, games stay black. Open Greeny or turn it
 | | Eden, Citron, Citron Neo | Ryubing, Kenji-NX |
 |---|---|---|
 | Live achievements, with notice and sound | Yes | Yes |
-| Panel over the game (F1, or L + down + R3) | Yes | No |
+| Panel over the game (F1, or L + down + R3) | Yes | Yes (Kenji-NX 2.0.5: F1 only) |
 | Stamps, read from your save file | Yes | No |
 | Your Greeny account | Yes | Yes |
 

@@ -35,7 +35,7 @@ Greeny only reads. It never changes your games or your saves, and it never uploa
 |---|:---:|:---:|:---:|
 | Live achievements | ✅ | ✅ | ✅ |
 | Stamps from your save | ✅ | ✅ | ⬜ |
-| Your achievements over the game | ✅ | ✅ | ⬜ |
+| Your achievements over the game | ✅ | ✅ | ✅ |
 | Your account, rankings and Shop | ✅ | ✅ | ✅ |
 
 Same account everywhere. Emulator points and stamps are kept apart, each with its own ranking, so the console ones stay fair.

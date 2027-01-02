@@ -242,7 +242,7 @@ C'est un programme à part, `greeny.exe`, qui s'ouvre à côté de l'émulateur.
 | | Eden, Citron, Citron Neo | Ryubing, Kenji-NX |
 |---|---|---|
 | Succès en direct, avec pop-up et son | Oui | Oui |
-| Panneau sur le jeu : F1, ou {L} + bas + {R3} | Oui | Non |
+| Panneau sur le jeu : F1, ou {L} + bas + {R3} | Oui | Oui (Kenji-NX 2.0.5: F1) |
 | Timbres de ta sauvegarde | Oui | Non |
 | Ton compte Greeny | Oui | Oui |
 

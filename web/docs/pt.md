@@ -242,7 +242,7 @@ Com um jogo aberto, aperte {L} + baixo + {R3} e escolha **Greeny**. O overlay es
 | | Eden, Citron, Citron Neo | Ryubing, Kenji-NX |
 |---|---|---|
 | Conquistas ao vivo, com aviso e som | Sim | Sim |
-| Painel sobre o jogo: F1, ou {L} + baixo + {R3} | Sim | Não |
+| Painel sobre o jogo: F1, ou {L} + baixo + {R3} | Sim | Sim (Kenji-NX 2.0.5: F1) |
 | Selos do seu save | Sim | Não |
 | Sua conta do Greeny | Sim | Sim |
 

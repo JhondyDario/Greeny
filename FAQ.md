@@ -81,8 +81,8 @@ count for rankings.
 
 ## Does it work on emulators (Ryubing, Eden, Citron…)?
 
-On Windows, with **Eden**, **Citron**, **Citron Neo**, **Ryubing** and **Kenji-NX**: a separate program shows the live achievements over the game.
-Eden and Citron also get a panel and stamps. The steps are in [emulators/](emulators/). Other emulators have not been tested.
+On Windows, with **Eden**, **Citron**, **Citron Neo**, **Ryubing** and **Kenji-NX**: a separate program shows the live achievements over the game and has a panel to check them.
+Eden and Citron also get stamps. The steps are in [emulators/](emulators/). Other emulators have not been tested.
 
 Points earned on an emulator are kept apart and have their own ranking.
 
