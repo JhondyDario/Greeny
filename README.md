@@ -31,12 +31,12 @@ Greeny only reads. It never changes your games or your saves, and it never uploa
 
 ## Play where you want
 
-| | Nintendo Switch | Windows, with Eden or Citron | Windows, with Ryubing or Kenji-NX |
-|---|:--:|:--:|:--:|
-| Live achievements, with pop-up and sound | ✓ | ✓ | ✓ |
-| Stamps from your save | ✓ | ✓ | |
-| Your achievements over the game | ✓ (Tesla) | ✓ (F1) | |
-| Your account, rankings and Shop | ✓ | ✓ | ✓ |
+| | Nintendo Switch | Eden, Citron | Ryubing, Kenji-NX |
+|---|:---:|:---:|:---:|
+| Live achievements | ✅ | ✅ | ✅ |
+| Stamps from your save | ✅ | ✅ | ⬜ |
+| Your achievements over the game | ✅ | ✅ | ⬜ |
+| Your account, rankings and Shop | ✅ | ✅ | ✅ |
 
 Same account everywhere. Emulator points and stamps are kept apart, each with its own ranking, so the console ones stay fair.
 
