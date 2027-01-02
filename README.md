@@ -54,7 +54,7 @@ Same account everywhere. Emulator points and stamps are kept apart, each with it
 
 <div align="center">
 
-| 29 | 83 | 7 | 8,000+ |
+| 29 | 91 | 7 | 8,000+ |
 |:---:|:---:|:---:|:---:|
 | games tested to the end,<br>1,092 achievements | more ready to play,<br>most thanks to stamps | languages,<br>achievements too | hours played,<br>in 26 countries |
 
