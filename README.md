@@ -64,7 +64,7 @@ Same account everywhere. Emulator points and stamps are kept apart, each with it
 - **1.0.2.** The first port with achievements, Super Mario 64.
 - **1.0.5.** A catalog of 150 games, and four more languages.
 - **1.0.7.** *My Room*: Greeny gets a room, gives you missions and celebrates with you.
-- **1.0.8.** *Stamps*: Greeny reads your saves while you play and counts what you did years ago. 4,434 stamp achievements in 95 games.
+- **1.0.8.** *Stamps*: Greeny reads your saves while you play and counts what you did years ago. Today, 4,765 stamp achievements in 103 games.
 - **1.0.9.** See who completed each game, read comments in your language, and earn achievements on Windows emulators.
 
 <p align="center"><img src="docs/img/my_room.webp" alt="Greeny celebrating in My Room" width="80%"></p>
