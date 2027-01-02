@@ -42,9 +42,8 @@ Same account everywhere. Emulator points and stamps are kept apart, each with it
 
 <p align="center"><img src="docs/img/pc_logro.webp" alt="An achievement unlocked in Mario Kart 8 Deluxe on Eden" width="80%"><br>Achievements show up over the emulator, right when you earn them.</p>
 
-| | |
-|---|---|
 | <img src="docs/img/pc_panel.webp" alt="Greeny's panel open over Mario Kart 8 Deluxe in Eden"> | <img src="docs/img/pc_logros.webp" alt="Achievement grid of Super Smash Bros. Ultimate in Greeny for Windows"> |
+|:---:|:---:|
 | Press F1 to see what you have and what is left without leaving the game. | Every achievement, with your progress. |
 | <img src="docs/img/pc_estampillas.webp" alt="Stamps of Super Smash Bros. Ultimate in Greeny for Windows"> | <img src="docs/img/pc_juego.webp" alt="Mario Kart 8 Deluxe page in Greeny for Windows, with what comes next and your screenshots"> |
 | Stamps read from your save. | Each game, with what comes next and your screenshots. |
@@ -53,12 +52,13 @@ Same account everywhere. Emulator points and stamps are kept apart, each with it
 
 ## What we've achieved
 
-| | |
-|--:|---|
-| **29** | games tested from start to end, with 1,092 achievements |
-| **83** | more ready to play, most of them thanks to stamps |
-| **7** | languages, achievements included |
-| **8,000+** | hours played with Greeny, in 26 countries |
+<div align="center">
+
+| 29 | 83 | 7 | 8,000+ |
+|:---:|:---:|:---:|:---:|
+| games tested to the end,<br>1,092 achievements | more ready to play,<br>most thanks to stamps | languages,<br>achievements too | hours played,<br>in 26 countries |
+
+</div>
 
 - **November 2026.** Greeny is born: pop-ups inside the game, points, levels, badges and rankings.
 - **1.0.2.** The first port with achievements, Super Mario 64.
@@ -94,9 +94,8 @@ Memory use, source code and other technical questions: [Technical FAQ](FAQ.md).
 
 <br>
 
-| | |
-|---|---|
 | <img src="docs/img/app_achievements.jpg" alt="Achievement grid for a game"> | <img src="docs/img/app_game.jpg" alt="Game page with rankings and comments"> |
+|:---:|:---:|
 | Every achievement, with its medal, points and progress. | World, country and friends rankings, plus comments. |
 | <img src="docs/img/tesla_in_game.jpg" alt="Greeny in Tesla over a game"> | <img src="docs/img/app_profile.jpg" alt="Player profile"> |
 | Check your progress mid-game with the Tesla overlay (optional). | Your profile: level, points, badges and friend code. |

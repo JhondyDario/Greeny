@@ -44,9 +44,8 @@ With the GDB Stub on and Greeny closed, games stay black. Open Greeny or turn it
 - Emulator points are kept apart from console points and have their own ranking.
 - Stamps earned on an emulator go to your account too, apart from the console ones: they are counted, but give no points, because a save file on a PC is easy to edit.
 
-| | |
-|---|---|
 | <img src="../docs/img/pc_panel.webp" alt="Greeny's panel open over Mario Kart 8 Deluxe in Eden"> | <img src="../docs/img/pc_logros.webp" alt="Achievement grid of Super Smash Bros. Ultimate in Greeny for Windows"> |
+|:---:|:---:|
 | Press F1 to see what you have and what is left without leaving the game. | Every achievement, with your progress. |
 | <img src="../docs/img/pc_estampillas.webp" alt="Stamps of Super Smash Bros. Ultimate in Greeny for Windows"> | <img src="../docs/img/pc_juego.webp" alt="Mario Kart 8 Deluxe page in Greeny for Windows, with what comes next and your screenshots"> |
 | Stamps read from your save. | Each game, with what comes next and your screenshots. |
